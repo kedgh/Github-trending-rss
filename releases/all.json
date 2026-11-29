@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-11-29 07:09",
+  "updated": "2026-11-29 12:49",
   "count": 15,
   "items": [
     {
@@ -121,21 +121,21 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.5.0-canary.72",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- [upgrade] Show a * for each character of a pasted secret: #102528\n- [upgrade] Support a Claude subscription in next upgrade --ci: #102521\n- [upgrade] Support Vercel AI Gateway keys in next upgrade --ci: #102515\n- [CC] Allow scheduling sequential tasks via MessagePort.postMessage: #102462\n- [CC] Allow scheduling sequential tasks via setImmediate: #102505\n- Enable turbopackMinifyBeforeChunking by default: #102377\n\n### Credits \n\nHuge thanks to @devjiwonchoi, @lubieowoce, and @lu",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.72",
+      "published_at": "2026-11-29 07:44",
+      "tag": "v16.5.0-canary.72",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.5.0-canary.71",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- [image-optimizer] Add request cancellation support when using nsio: #102405\n- [upgrade] Register the CI upgrade secrets from next upgrade --ci: #102422\n- [upgrade] Ask for the model and effort in next upgrade --ci: #102433\n- [upgrade] Set up CI upgrades with next upgrade --ci: #102432\n- [upgrade] Write handoff files for CI runs: #102427\n- Ship the error pages in the bundled docs: #102499\n- [CC] refactor: restructure sequential task scheduling: #102486\n\n### Misc Changes\n\n- doc",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.71",
       "published_at": "2026-11-28 08:04",
       "tag": "v16.5.0-canary.71",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.5.0-canary.70",
-      "repo": "vercel/next.js",
-      "description": "### Misc Changes\n\n- Use instant() to inspect a link on the dev server: #102453\n- test: rename externals-transitive fixture deps: #102464\n- Turbopack: return StaticImageData for images imported from node_modules: #102389\n\n### Credits \n\nHuge thanks to @aurorascharff and @mischnic for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.70",
-      "published_at": "2026-11-27 15:47",
-      "tag": "v16.5.0-canary.70",
       "source": "release"
     }
   ]
