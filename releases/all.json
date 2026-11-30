@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-11-30 13:23",
+  "updated": "2026-12-01 01:54",
   "count": 15,
   "items": [
     {
@@ -87,28 +87,46 @@
     {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [2.49.8](https://github.com/n8n-io/n8n/compare/n8n@2.49.7...n8n@2.49.8) (2026-11-27)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/45445?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-c",
+      "description": "## [2.49.9](https://github.com/n8n-io/n8n/compare/n8n@2.49.8...n8n@2.49.9) (2026-11-30)\n\n\n### Bug Fixes\n\n* **core:** Ask the caller to reconnect when the OAuth2 refresh token is rejected ([#45454](https://github.com/n8n-io/n8n/issues/45454)) ([f243df4](https://github.com/n8n-io/n8n/commit/f243df40d233a693ad6639a1911fcba14874d04c))\n* **core:** Assign binary data stored before its execution to that execution ([#45520](https://github.com/n8n-io/n8n/issues/45520)) ([a2a08c2](https://github.com/n8n-i",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-11-27 16:18",
+      "published_at": "2026-11-30 16:18",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@2.49.8",
+      "name": "n8n-io/n8n n8n@2.49.9",
       "repo": "n8n-io/n8n",
-      "description": "## [2.49.8](https://github.com/n8n-io/n8n/compare/n8n@2.49.7...n8n@2.49.8) (2026-11-27)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/45445?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-c",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.8",
-      "published_at": "2026-11-27 16:18",
-      "tag": "n8n@2.49.8",
+      "description": "## [2.49.9](https://github.com/n8n-io/n8n/compare/n8n@2.49.8...n8n@2.49.9) (2026-11-30)\n\n\n### Bug Fixes\n\n* **core:** Ask the caller to reconnect when the OAuth2 refresh token is rejected ([#45454](https://github.com/n8n-io/n8n/issues/45454)) ([f243df4](https://github.com/n8n-io/n8n/commit/f243df40d233a693ad6639a1911fcba14874d04c))\n* **core:** Assign binary data stored before its execution to that execution ([#45520](https://github.com/n8n-io/n8n/issues/45520)) ([a2a08c2](https://github.com/n8n-i",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.49.9",
+      "published_at": "2026-11-30 16:18",
+      "tag": "n8n@2.49.9",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@2.50.3",
+      "name": "n8n-io/n8n n8n@2.50.5",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.3](https://github.com/n8n-io/n8n/compare/n8n@2.50.2...n8n@2.50.3) (2026-11-27)\n\n\n### Bug Fixes\n\n* **editor:** Show a stopped agent chat run as a status line ([#45273](https://github.com/n8n-io/n8n/issues/45273)) ([a5310b6](https://github.com/n8n-io/n8n/commit/a5310b6e2540a01c181879a0b79ea2bbde7e35c9))\n\n\n### Features\n\n* **editor:** Show thinking and tool calls in one shared activity trace ([#45370](https://github.com/n8n-io/n8n/issues/45370)) ([3aff99e](https://github.com/n8n-io/n8n/comm",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.3",
-      "published_at": "2026-11-27 16:18",
-      "tag": "n8n@2.50.3",
+      "description": "## [2.50.5](https://github.com/n8n-io/n8n/compare/n8n@2.50.4...n8n@2.50.5) (2026-11-30)\n\n\n### Bug Fixes\n\n* **core:** Raise a pulled workflow redaction policy to the instance floor ([#45685](https://github.com/n8n-io/n8n/issues/45685)) ([045bbca](https://github.com/n8n-io/n8n/commit/045bbca0b38d2e24bba38097a3fb9193c75e819d))\n\n\n### Features\n\n* **core:** Enable workflow suggestions and self-healing by default ([#45796](https://github.com/n8n-io/n8n/issues/45796)) ([f978d7c](https://github.com/n8n-i",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.5",
+      "published_at": "2026-12-01 00:59",
+      "tag": "n8n@2.50.5",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.5.0-canary.75",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- fix(next/image): Cap upstream image cache ages at 2^31 seconds: #102517\n- Keep immutable static assets with output: standalone when an adapter is configured: #100674\n\n### Misc Changes\n\n- Fix static Go route rewrites in adapter deployments: #102589\n- test: keep custom-bots oversized pattern beyond adapter limit: #102574\n- docs: clarify Activity cleanup and hidden state: #102504\n\n### Credits \n\nHuge thanks to @timneutkens, @sokra, @aurorascharff, @styfle, and @vjeux for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.75",
+      "published_at": "2026-12-01 00:40",
+      "tag": "v16.5.0-canary.75",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.5.0-canary.74",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Improve Go route validation diagnostics: #102579\n- Go routes: compile all route.go handlers into one binary for production builds: #101985\n\n### Misc Changes\n\n- Use preload instead of deprecated priority in create-next-app templates: #102403\n\n### Credits \n\nHuge thanks to @timneutkens and @icyJoseph for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.74",
+      "published_at": "2026-11-30 20:29",
+      "tag": "v16.5.0-canary.74",
       "source": "release"
     },
     {
@@ -118,24 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.73",
       "published_at": "2026-11-30 07:47",
       "tag": "v16.5.0-canary.73",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.5.0-rc.0",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- [16.5] Enable turbopackMinifyBeforeChunking by default: #102520\n- [16.5] [upgrade] Register the CI upgrade secrets from next upgrade --ci: #102513\n- [16.5] [upgrade] Ask for the model and effort in next upgrade --ci: #102512\n- [16.5] [upgrade] Set up CI upgrades with next upgrade --ci: #102511\n- [16.5] [upgrade] Write handoff files for CI runs: #102510\n- [16.5] Mark @next/mcp as private: #102451\n\n### Misc Changes\n\n- [16.5] ci(trigger_release): print workflow inputs before the",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.0",
-      "published_at": "2026-11-29 00:13",
-      "tag": "v16.5.0-rc.0",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.5.0-canary.72",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- [upgrade] Show a * for each character of a pasted secret: #102528\n- [upgrade] Support a Claude subscription in next upgrade --ci: #102521\n- [upgrade] Support Vercel AI Gateway keys in next upgrade --ci: #102515\n- [CC] Allow scheduling sequential tasks via MessagePort.postMessage: #102462\n- [CC] Allow scheduling sequential tasks via setImmediate: #102505\n- Enable turbopackMinifyBeforeChunking by default: #102377\n\n### Credits \n\nHuge thanks to @devjiwonchoi, @lubieowoce, and @lu",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.72",
-      "published_at": "2026-11-29 07:44",
-      "tag": "v16.5.0-canary.72",
       "source": "release"
     }
   ]
