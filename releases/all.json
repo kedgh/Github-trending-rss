@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-02 17:51",
+  "updated": "2026-12-03 22:13",
   "count": 15,
   "items": [
     {
@@ -85,57 +85,57 @@
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n v2",
-      "repo": "n8n-io/n8n",
-      "description": "## [2.50.6](https://github.com/n8n-io/n8n/compare/n8n@2.50.5...n8n@2.50.6) (2026-12-02)\n\n\n### Bug Fixes\n\n* **core:** Check display value types when resolving active credentials ([#45873](https://github.com/n8n-io/n8n/issues/45873)) ([4cc14f1](https://github.com/n8n-io/n8n/commit/4cc14f1f0eeebd883da54a2c2277224115e0b16b))\n* **core:** Default NODE_ENV to production in the CLI ([#45867](https://github.com/n8n-io/n8n/issues/45867)) ([8e80c7d](https://github.com/n8n-io/n8n/commit/8e80c7d308ecae88c66a",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-02 16:19",
-      "tag": "v2",
-      "source": "release"
-    },
-    {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.4.2](https://github.com/n8n-io/n8n/compare/n8n@3.4.1...n8n@3.4.2) (2026-12-02)\n\n\n### Bug Fixes\n\n* **core:** Raise a pulled workflow redaction policy to the instance floor ([#45961](https://github.com/n8n-io/n8n/issues/45961)) ([70e7c69](https://github.com/n8n-io/n8n/commit/70e7c69ad7b1a0685d9dd0c4aa648be9d1442889))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46013?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-n",
+      "description": "## [3.4.3](https://github.com/n8n-io/n8n/compare/n8n@3.4.2...n8n@3.4.3) (2026-12-03)\n\n\n### Bug Fixes\n\n* **core:** Validate the resolved request target before dispatch ([#46079](https://github.com/n8n-io/n8n/issues/46079)) ([fe33a1f](https://github.com/n8n-io/n8n/commit/fe33a1f6d41c1ac701ccf05fb2557d21c8327852))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46165?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-di",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-02 16:19",
+      "published_at": "2026-12-03 17:05",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.4.2",
+      "name": "n8n-io/n8n n8n@3.4.3",
       "repo": "n8n-io/n8n",
-      "description": "## [3.4.2](https://github.com/n8n-io/n8n/compare/n8n@3.4.1...n8n@3.4.2) (2026-12-02)\n\n\n### Bug Fixes\n\n* **core:** Raise a pulled workflow redaction policy to the instance floor ([#45961](https://github.com/n8n-io/n8n/issues/45961)) ([70e7c69](https://github.com/n8n-io/n8n/commit/70e7c69ad7b1a0685d9dd0c4aa648be9d1442889))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46013?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-n",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.2",
-      "published_at": "2026-12-02 16:19",
-      "tag": "n8n@3.4.2",
+      "description": "## [3.4.3](https://github.com/n8n-io/n8n/compare/n8n@3.4.2...n8n@3.4.3) (2026-12-03)\n\n\n### Bug Fixes\n\n* **core:** Validate the resolved request target before dispatch ([#46079](https://github.com/n8n-io/n8n/issues/46079)) ([fe33a1f](https://github.com/n8n-io/n8n/commit/fe33a1f6d41c1ac701ccf05fb2557d21c8327852))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46165?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-di",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.3",
+      "published_at": "2026-12-03 17:05",
+      "tag": "n8n@3.4.3",
       "source": "release"
     },
     {
-      "name": "vercel/next.js v16.5.0-rc.5",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- [16.5] Backport Request Insights diagnostics and performance eval: #102675\n- [16.5] Backport diagnostics, bundled docs, image imports and DevTools fixes: #102668\n- [16.5] docs: prefetch=\"navigation\" follow-ups for ensureStatic and dynamicOnHover (#102652): #102673\n- [16.5] Fail next build early when NODE_ENV=development: #102671\n\n### Credits \n\nHuge thanks to @wbinnssmith, @aurorascharff, @icyJoseph, and @lukesandberg for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.5",
-      "published_at": "2026-12-02 14:02",
-      "tag": "v16.5.0-rc.5",
+      "name": "n8n-io/n8n n8n@3.5.2",
+      "repo": "n8n-io/n8n",
+      "description": "## [3.5.2](https://github.com/n8n-io/n8n/compare/n8n@3.5.1...n8n@3.5.2) (2026-12-03)\n\n\n### Bug Fixes\n\n* **core:** Validate the resolved request target before dispatch ([#46077](https://github.com/n8n-io/n8n/issues/46077)) ([fc63a08](https://github.com/n8n-io/n8n/commit/fc63a08e93789aef8a6db0335a3b9342bf83be4b))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46166?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-di",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.2",
+      "published_at": "2026-12-03 16:20",
+      "tag": "n8n@3.5.2",
       "source": "release"
     },
     {
-      "name": "vercel/next.js v16.5.0-rc.4",
+      "name": "vercel/next.js v16.6.0-canary.1",
       "repo": "vercel/next.js",
-      "description": "### Core Changes\r\n\r\n- [16.5] turbopack: document chunking defaults as minified sizes: #102558\r\n- [16.5] [image-optimizer] Update @next/safe-image-optimization to 0.0.5 (#102616): #102622\r\n- [16.5] Backport route.go and Switchyard direct routing: #102610\r\n- [16.5] chore(deps): bump sharp@0.35.6 (#102598): #102604\r\n\r\n### Example Changes\r\n\r\n- [16.5] docs: backport docs changes from canary: #102653\r\n\r\n### Misc Changes\r\n\r\n- [16.5] Handle npm's 409 'previously staged' error in publish-release retries:",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.4",
-      "published_at": "2026-12-02 05:18",
-      "tag": "v16.5.0-rc.4",
+      "description": "### Core Changes\n\n- Return 405 for Fetch-forbidden Route Handler methods: #102709\n\n### Misc Changes\n\n- docs: parallel routes named slots require default.js (v16): #102570\n- Turbopack: read package.json main and alias fields through typed projections: #100980\n- Turbopack: track named bindings and evaluation across fragments: #100897\n- Show source frames for Go route compiler errors: #102720\n- Invalidate Turbopack loader output when directory entries change: #101972\n- Process Turbopack rule-select",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.1",
+      "published_at": "2026-12-03 08:00",
+      "tag": "v16.6.0-canary.1",
       "source": "release"
     },
     {
-      "name": "vercel/next.js v16.5.0-canary.77",
+      "name": "vercel/next.js v16.6.0-canary.0",
       "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Add Next.js performance diagnostic skill and eval: #102097\n- Add eval effort gate: #102111\n- Document Request Insights diagnostics: #102159\n- Add PrerenderManifestRuntime type for runtime prerender manifest consumers: #102669\n- Turbopack: evict cached route entries on server HMR full re-evaluation: #102649\n- Keep hidden segments from remounting on an action redirect: #100933\n- Reuse resolved parent directories when mapping NFT files: #101190\n- turbopack: always minify chunk i",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-canary.77",
-      "published_at": "2026-12-02 07:51",
-      "tag": "v16.5.0-canary.77",
+      "description": "### Core Changes\n\n- Add `next start --experimental-new-server` for Switchyard: #102695\n- fix(dev): replace generated interception rewrites on route rescans: #102498\n- fix: hash canonical invariant: #96737\n\n### Misc Changes\n\n- ci: disable Turborepo verbose mode: #102641\n- docs: clarify that Image preload and fetchPriority can be combined: #102705\n- Docs: Fix links to missing Pages Router sections: #102703\n- Bump to swc 85.1.1: #102642\n\n### Credits \n\nHuge thanks to @mischnic, @jamiboym, @icyJoseph",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.0",
+      "published_at": "2026-12-02 22:34",
+      "tag": "v16.6.0-canary.0",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.5.0",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\r\n\r\n- Add more metadata to agent upgrade telemetry: #99925\r\n- perf: reduce build tree view allocations: #99930\r\n- fix: classify collapsed generated paths from child routes: #99864\r\n- Upgrade React from `d75b0697-20261006` to `b618bbb4-20261007`: #99879\r\n- Reland experimental custom webpack support: #99234\r\n- Don't parse error message lines as stack frames in the server error inspector: #99888\r\n- Turbopack: Remove webp feature flag, always build with webp enabled: #99964\r\n- Gate u",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
+      "published_at": "2026-12-03 00:19",
+      "tag": "v16.5.0",
       "source": "release"
     }
   ]
