@@ -1,33 +1,33 @@
 {
   "title": "Releases",
-  "updated": "2026-12-03 22:13",
+  "updated": "2026-12-04 17:25",
   "count": 15,
   "items": [
     {
-      "name": "langchain-ai/langchain langchain-core==1.8.5",
+      "name": "langchain-ai/langchain langchain-openai==1.8.6",
       "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-core==1.8.4\n\nrelease(core): 1.8.5 (#42103)\nfix(core): reuse provider message id on later stream chunks (#42050)\ndocs(core): clarify v3 runtime warning behavior (#42040)\ndocs(core): clarify supported streaming event APIs (#42038)\nrelease(standard-tests): 1.2.0 (#41996)\nrelease(text-splitters): 1.2.0 (#41998)\nchore(deps): bump mistune from 3.3.3 to 3.3.4 in /libs/core (#41968)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5",
-      "published_at": "2026-11-26 05:52",
-      "tag": "langchain-core==1.8.5",
+      "description": "Changes since langchain-openai==1.8.5\n\nrelease(openai): 1.8.6 (#42244)\nfix(openai): keep structured output refusal check in the parser step (#42224)\nchore(model-profiles): refresh model profile data (#42230)\nchore(model-profiles): refresh model profile data (#42214)\nfeat(core): expose prompt-cache policies in model profiles (#42204)\nchore(model-profiles): refresh model profile data (#42107)\nchore(model-profiles): refresh model profile data (#42062)\nrelease(standard-tests): 1.2.0 (#41996)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
+      "published_at": "2026-12-04 00:59",
+      "tag": "langchain-openai==1.8.6",
       "source": "release"
     },
     {
-      "name": "langchain-ai/langchain langchain-anthropic==1.7.13",
+      "name": "langchain-ai/langchain langchain-core==1.9.0",
       "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-anthropic==1.7.12\n\nrelease(anthropic): 1.7.13 (#42102)\nfeat(anthropic): accept custom HTTP and SDK clients (#42101)\nchore(model-profiles): refresh model profile data (#42085)\nchore(model-profiles): refresh model profile data (#42062)\nrelease(standard-tests): 1.2.0 (#41996)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13",
-      "published_at": "2026-11-26 05:41",
-      "tag": "langchain-anthropic==1.7.13",
+      "description": "Changes since langchain-core==1.8.5\n\nrelease(core): 1.9.0 (#42242)\nfeat(core): give every `BaseMessage` an id by default (#42073)\nfeat(core): prepare message ids for an auto-generated default (#42069)\nfix(core): standardize more content block shapes in content_blocks (#42205)\nfix(core): resolve block translators for hyphenated provider names (#42225)\nfeat(core): expose prompt-cache policies in model profiles (#42204)\nrelease(core): 1.8.6 (#42190)\nfix(core,langchain,langchain-classic,anthropic,op",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+      "published_at": "2026-12-04 00:25",
+      "tag": "langchain-core==1.9.0",
       "source": "release"
     },
     {
-      "name": "langchain-ai/langchain langchain-text-splitters==1.2.0",
+      "name": "langchain-ai/langchain langchain-anthropic==1.8.0",
       "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-text-splitters==1.1.3\n\nrelease(text-splitters): 1.2.0 (#41998)\nchore(text-splitters): bump mistune from 3.3.3 to 3.3.4 in /libs/text-splitters (#42006)\nchore(infra): update vulnerable development dependencies (#41933)\nfeat: Remove EOL'd Python 3.10 from text_splitters, model_profiles and standard-tests (#41343)\nbuild(text-splitters): constrain setuptools to patched releases (#41485)\nrevert: patch vulnerable integration dependencies (#41481)\nbuild(deps): patch vulnerable i",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-text-splitters%3D%3D1.2.0",
-      "published_at": "2026-11-24 00:11",
-      "tag": "langchain-text-splitters==1.2.0",
+      "description": "Changes since langchain-anthropic==1.7.13\n\nchore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245)\nrelease(anthropic): 1.8.0 (#42243)\nfeat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused turns (#41639)\nchore(model-profiles): refresh model profile data (#42214)\nfeat(core): expose prompt-cache policies in model profiles (#42204)\nfix(core,langchain,langchain-classic,anthropic,openrouter): replace retiring Claude 4.5 models (#42053)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
+      "published_at": "2026-12-04 01:02",
+      "tag": "langchain-anthropic==1.8.0",
       "source": "release"
     },
     {
@@ -58,12 +58,21 @@
       "source": "release"
     },
     {
-      "name": "ollama/ollama v0.40.20-rc1",
+      "name": "ollama/ollama v0.40.21",
       "repo": "ollama/ollama",
-      "description": "## What's Changed\r\n* bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19953\r\n\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.19...v0.40.20-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+      "description": "## Qwen4-35B-A3B \r\n\r\nAlibaba's new Qwen4-35B-A3B is now available. \r\n\r\n<img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" />\r\n\r\n## What's Changed\r\n* build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138\r\n* llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145\r\n* docs: document licenses field in show api by @mintlify[bot] in https://github",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "published_at": "2026-12-04 11:20",
+      "tag": "v0.40.21",
+      "source": "release"
+    },
+    {
+      "name": "ollama/ollama v0.40.20",
+      "repo": "ollama/ollama",
+      "description": "## Medgemma 2\r\n\r\nMedgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.\r\n\r\n```sh\r\nollama run medgemma2\r\n```\r\n\r\n## Molmo 3\r\n\r\nMolmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support for pointing and segmentation. By @pdevine in #20126 and #20131.\r\n\r\n```sh\r\nollama run molmo3\r\n```\r\n\r\nNote: Molmo 3 is supported on Apple silicon in this release. Support f",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
       "published_at": "2026-11-29 07:06",
-      "tag": "v0.40.20-rc1",
+      "tag": "v0.40.20",
       "source": "release"
     },
     {
@@ -76,39 +85,39 @@
       "source": "release"
     },
     {
-      "name": "ollama/ollama v0.40.18",
-      "repo": "ollama/ollama",
-      "description": "## What's Changed\r\n* mlx: fuse Inkling residual mixing on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/19808\r\n* mlxrunner: share tensor helpers and model setup across architectures by @jaingaurav in https://github.com/ollama/ollama/pull/19805\r\n* llama.cpp: version bump b12651 + remove jetpack5 support by @pdevine in https://github.com/ollama/ollama/pull/19865\r\n* inkling2: faster Metal decode, prefill and draft rounds by @dhiltgen in https://github.com/ollama/ollama/pull/19843\r\n\r\n\r",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
-      "published_at": "2026-11-24 12:18",
-      "tag": "v0.40.18",
+      "name": "n8n-io/n8n v2",
+      "repo": "n8n-io/n8n",
+      "description": "## [2.50.7](https://github.com/n8n-io/n8n/compare/n8n@2.50.6...n8n@2.50.7) (2026-12-04)\n\n\n### Bug Fixes\n\n* **core:** Catch throwing non-enumerable cause getters in Error transfer ([#46218](https://github.com/n8n-io/n8n/issues/46218)) ([3ea614a](https://github.com/n8n-io/n8n/commit/3ea614a970ed5549d1fc956bf6e6c0d1ddda822e))\n* **core:** Only clear leader key on shutdown if this instance still holds it ([#46044](https://github.com/n8n-io/n8n/issues/46044)) ([e5cf8a1](https://github.com/n8n-io/n8n/c",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+      "published_at": "2026-12-04 16:19",
+      "tag": "v2",
       "source": "release"
     },
     {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.4.3](https://github.com/n8n-io/n8n/compare/n8n@3.4.2...n8n@3.4.3) (2026-12-03)\n\n\n### Bug Fixes\n\n* **core:** Validate the resolved request target before dispatch ([#46079](https://github.com/n8n-io/n8n/issues/46079)) ([fe33a1f](https://github.com/n8n-io/n8n/commit/fe33a1f6d41c1ac701ccf05fb2557d21c8327852))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46165?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-di",
+      "description": "## [3.4.4](https://github.com/n8n-io/n8n/compare/n8n@3.4.3...n8n@3.4.4) (2026-12-04)\n\n\n### Bug Fixes\n\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46058](https://github.com/n8n-io/n8n/issues/46058)) ([cf1dbbc](https://github.com/n8n-io/n8n/commit/cf1dbbc85674426890041f485ffba4784df1c4b2))\n* **ai-builder:** Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ([#46127](https://github.com/n8n-io/n8n/issues/46127))",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-03 17:05",
+      "published_at": "2026-12-04 16:19",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.4.3",
+      "name": "n8n-io/n8n n8n@3.4.4",
       "repo": "n8n-io/n8n",
-      "description": "## [3.4.3](https://github.com/n8n-io/n8n/compare/n8n@3.4.2...n8n@3.4.3) (2026-12-03)\n\n\n### Bug Fixes\n\n* **core:** Validate the resolved request target before dispatch ([#46079](https://github.com/n8n-io/n8n/issues/46079)) ([fe33a1f](https://github.com/n8n-io/n8n/commit/fe33a1f6d41c1ac701ccf05fb2557d21c8327852))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46165?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-di",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.3",
-      "published_at": "2026-12-03 17:05",
-      "tag": "n8n@3.4.3",
+      "description": "## [3.4.4](https://github.com/n8n-io/n8n/compare/n8n@3.4.3...n8n@3.4.4) (2026-12-04)\n\n\n### Bug Fixes\n\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46058](https://github.com/n8n-io/n8n/issues/46058)) ([cf1dbbc](https://github.com/n8n-io/n8n/commit/cf1dbbc85674426890041f485ffba4784df1c4b2))\n* **ai-builder:** Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ([#46127](https://github.com/n8n-io/n8n/issues/46127))",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.4",
+      "published_at": "2026-12-04 16:19",
+      "tag": "n8n@3.4.4",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.5.2",
-      "repo": "n8n-io/n8n",
-      "description": "## [3.5.2](https://github.com/n8n-io/n8n/compare/n8n@3.5.1...n8n@3.5.2) (2026-12-03)\n\n\n### Bug Fixes\n\n* **core:** Validate the resolved request target before dispatch ([#46077](https://github.com/n8n-io/n8n/issues/46077)) ([fc63a08](https://github.com/n8n-io/n8n/commit/fc63a08e93789aef8a6db0335a3b9342bf83be4b))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46166?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-di",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.2",
-      "published_at": "2026-12-03 16:20",
-      "tag": "n8n@3.5.2",
+      "name": "vercel/next.js v16.6.0-canary.2",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- dev: skip source map URLs for server-side React fake functions: #101522\n- docs: add file uploads and file serving to backend-for-frontend guide: #100362\n- Ship the bundled docs as Markdown, not the website's MDX: #102509\n- Let Go route Vary override Proxy's Vary: #102603\n- fix(dev): serialize route watcher scans: #102735\n\n### Misc Changes\n\n- docs: explain case-insensitive source matching: #102779\n- Keep Node.js assets out of Go proxy adapter output: #102806\n- Use emitted sour",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.2",
+      "published_at": "2026-12-04 07:51",
+      "tag": "v16.6.0-canary.2",
       "source": "release"
     },
     {
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.0",
       "published_at": "2026-12-02 22:34",
       "tag": "v16.6.0-canary.0",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.5.0",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\r\n\r\n- Add more metadata to agent upgrade telemetry: #99925\r\n- perf: reduce build tree view allocations: #99930\r\n- fix: classify collapsed generated paths from child routes: #99864\r\n- Upgrade React from `d75b0697-20261006` to `b618bbb4-20261007`: #99879\r\n- Reland experimental custom webpack support: #99234\r\n- Don't parse error message lines as stack frames in the server error inspector: #99888\r\n- Turbopack: Remove webp feature flag, always build with webp enabled: #99964\r\n- Gate u",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0",
-      "published_at": "2026-12-03 00:19",
-      "tag": "v16.5.0",
       "source": "release"
     }
   ]
