@@ -1,16 +1,96 @@
 {
   "title": "GitHub All Weekly Trending",
-  "updated": "2026-12-04 17:24",
-  "count": 16,
+  "updated": "2026-12-05 04:08",
+  "count": 14,
   "items": [
+    {
+      "name": "stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars_text": "14,192 stars this week",
+      "stars_num": 14192,
+      "total_stars": "156284",
+      "url": "https://github.com/stablyai/orca",
+      "source": "trending:weekly"
+    },
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "stars_text": "10,237 stars this week",
+      "stars_num": 10237,
+      "total_stars": "35220",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "trending:weekly"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_text": "6,302 stars this week",
+      "stars_num": 6302,
+      "total_stars": "332771",
+      "url": "https://github.com/obra/superpowers",
+      "source": "trending:weekly"
+    },
+    {
+      "name": "cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "language": "HTML",
+      "stars_text": "4,878 stars this week",
+      "stars_num": 4878,
+      "total_stars": "79130",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "trending:weekly"
+    },
+    {
+      "name": "zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars_text": "4,778 stars this week",
+      "stars_num": 4778,
+      "total_stars": "22039",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "source": "trending:weekly"
+    },
     {
       "name": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "stars_text": "4,623 stars this week",
       "stars_num": 4623,
-      "total_stars": "80454",
+      "total_stars": "80633",
       "url": "https://github.com/mvanhorn/last30days-skill",
+      "source": "trending:weekly"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "language": "Python",
+      "stars_text": "4,253 stars this week",
+      "stars_num": 4253,
+      "total_stars": "70940",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source": "trending:weekly"
+    },
+    {
+      "name": "toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "stars_text": "3,284 stars this week",
+      "stars_num": 3284,
+      "total_stars": "82370",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "source": "trending:weekly"
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "stars_text": "3,096 stars this week",
+      "stars_num": 3096,
+      "total_stars": "133059",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
       "source": "trending:weekly"
     },
     {
@@ -19,148 +99,48 @@
       "language": "TypeScript",
       "stars_text": "2,852 stars this week",
       "stars_num": 2852,
-      "total_stars": "16320",
+      "total_stars": "16438",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "source": "trending:weekly"
     },
     {
-      "name": "n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "stars_text": "2,652 stars this week",
-      "stars_num": 2652,
-      "total_stars": "6655",
-      "url": "https://github.com/n8n-io/nod",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "name": "p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars_text": "2,577 stars this week",
-      "stars_num": 2577,
-      "total_stars": "14128",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "stars_text": "2,043 stars this week",
+      "stars_num": 2043,
+      "total_stars": "45458",
+      "url": "https://github.com/p-e-w/heretic",
       "source": "trending:weekly"
     },
     {
-      "name": "obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "stars_text": "2,175 stars this week",
-      "stars_num": 2175,
-      "total_stars": "56188",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "stars_text": "1,511 stars this week",
-      "stars_num": 1511,
-      "total_stars": "58147",
-      "url": "https://github.com/alibaba/open-code-review",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars_text": "1,409 stars this week",
-      "stars_num": 1409,
-      "total_stars": "34825",
-      "url": "https://github.com/meta/astryx",
+      "stars_text": "1,666 stars this week",
+      "stars_num": 1666,
+      "total_stars": "21615",
+      "url": "https://github.com/cursor/plugins",
       "source": "trending:weekly"
     },
     {
-      "name": "GoogleChrome/modern-web-guidance-src",
-      "description": "Keep your coding agent up to date with the latest web best practices",
+      "name": "anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "stars_text": "757 stars this week",
+      "stars_num": 757,
+      "total_stars": "1895",
+      "url": "https://github.com/anthropics/formal-math",
+      "source": "trending:weekly"
+    },
+    {
+      "name": "yc-software/qm",
+      "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
-      "stars_text": "1,319 stars this week",
-      "stars_num": 1319,
-      "total_stars": "12572",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "stars_text": "1,153 stars this week",
-      "stars_num": 1153,
-      "total_stars": "16434",
-      "url": "https://github.com/backnotprop/plannotator",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "stars_text": "1,089 stars this week",
-      "stars_num": 1089,
-      "total_stars": "9699",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "stars_text": "933 stars this week",
-      "stars_num": 933,
-      "total_stars": "60431",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "we-promise/sure",
-      "description": "The personal finance app for everyone (by everyone)",
-      "language": "Ruby",
-      "stars_text": "929 stars this week",
-      "stars_num": 929,
-      "total_stars": "19067",
-      "url": "https://github.com/we-promise/sure",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "stars_text": "753 stars this week",
-      "stars_num": 753,
-      "total_stars": "22596",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "dream-num/univer",
-      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "language": "TypeScript",
-      "stars_text": "675 stars this week",
-      "stars_num": 675,
-      "total_stars": "32527",
-      "url": "https://github.com/dream-num/univer",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "jiwoochris/artex-global",
-      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
-      "language": "Go",
-      "stars_text": "658 stars this week",
-      "stars_num": 658,
-      "total_stars": "5898",
-      "url": "https://github.com/jiwoochris/artex-global",
-      "source": "trending:weekly"
-    },
-    {
-      "name": "pookjw/HermesEnabler",
-      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
-      "language": "Objective-C",
-      "stars_text": "248 stars this week",
-      "stars_num": 248,
-      "total_stars": "2791",
-      "url": "https://github.com/pookjw/HermesEnabler",
+      "stars_text": "436 stars this week",
+      "stars_num": 436,
+      "total_stars": "16252",
+      "url": "https://github.com/yc-software/qm",
       "source": "trending:weekly"
     }
   ]

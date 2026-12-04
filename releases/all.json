@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-04 17:25",
+  "updated": "2026-12-05 04:08",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.3",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Fix Go module verification for the bundled Next.js SDK: #102830\n\n### Misc Changes\n\n- Split slowest e2e and dev tests across shards: #102832\n- test: cover SSR-logged Server Component errors with fake frames: #102470\n- Turbopack: tree-shake dependencies of unused local export-list exports: #102776\n- Turbopack: tree-shake imports re-exported through local export lists: #102777\n- docs: fix stale create-next-app flags and use cache timeout details: #102745\n- docs: fill reference g",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.3",
+      "published_at": "2026-12-04 21:25",
+      "tag": "v16.6.0-canary.3",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.2",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- dev: skip source map URLs for server-side React fake functions: #101522\n- docs: add file uploads and file serving to backend-for-frontend guide: #100362\n- Ship the bundled docs as Markdown, not the website's MDX: #102509\n- Let Go route Vary override Proxy's Vary: #102603\n- fix(dev): serialize route watcher scans: #102735\n\n### Misc Changes\n\n- docs: explain case-insensitive source matching: #102779\n- Keep Node.js assets out of Go proxy adapter output: #102806\n- Use emitted sour",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.1",
       "published_at": "2026-12-03 08:00",
       "tag": "v16.6.0-canary.1",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.0",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Add `next start --experimental-new-server` for Switchyard: #102695\n- fix(dev): replace generated interception rewrites on route rescans: #102498\n- fix: hash canonical invariant: #96737\n\n### Misc Changes\n\n- ci: disable Turborepo verbose mode: #102641\n- docs: clarify that Image preload and fetchPriority can be combined: #102705\n- Docs: Fix links to missing Pages Router sections: #102703\n- Bump to swc 85.1.1: #102642\n\n### Credits \n\nHuge thanks to @mischnic, @jamiboym, @icyJoseph",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.0",
-      "published_at": "2026-12-02 22:34",
-      "tag": "v16.6.0-canary.0",
       "source": "release"
     }
   ]
