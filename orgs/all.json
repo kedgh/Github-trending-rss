@@ -1,73 +1,73 @@
 {
   "title": "Orgs",
-  "updated": "2026-12-05 13:25",
+  "updated": "2026-12-05 22:57",
   "count": 30,
   "items": [
     {
       "name": "langchain-ai/langchain",
       "description": "The agent engineering platform.",
       "language": "Python",
-      "stars_num": 150399,
-      "total_stars": "150399",
+      "stars_num": 150411,
+      "total_stars": "150411",
       "url": "https://github.com/langchain-ai/langchain",
       "source": "org:langchain-ai",
       "org": "langchain-ai",
-      "updated_at": "2026-12-05 12:35"
+      "updated_at": "2026-12-05 22:30"
     },
     {
       "name": "langchain-ai/langgraph",
       "description": "Build resilient agents.",
       "language": "Python",
-      "stars_num": 45846,
-      "total_stars": "45846",
+      "stars_num": 45871,
+      "total_stars": "45871",
       "url": "https://github.com/langchain-ai/langgraph",
       "source": "org:langchain-ai",
       "org": "langchain-ai",
-      "updated_at": "2026-12-05 12:57"
+      "updated_at": "2026-12-05 22:53"
     },
     {
-      "name": "langchain-ai/deepagents",
-      "description": "The batteries-included agent harness.",
+      "name": "langchain-ai/langchainjs",
+      "description": "The agent engineering platform",
+      "language": "TypeScript",
+      "stars_num": 18383,
+      "total_stars": "18383",
+      "url": "https://github.com/langchain-ai/langchainjs",
+      "source": "org:langchain-ai",
+      "org": "langchain-ai",
+      "updated_at": "2026-12-05 22:57"
+    },
+    {
+      "name": "langchain-ai/open-swe",
+      "description": "An Open-Source Asynchronous Coding Agent",
       "language": "Python",
-      "stars_num": 31798,
-      "total_stars": "31798",
-      "url": "https://github.com/langchain-ai/deepagents",
+      "stars_num": 11287,
+      "total_stars": "11287",
+      "url": "https://github.com/langchain-ai/open-swe",
       "source": "org:langchain-ai",
       "org": "langchain-ai",
-      "updated_at": "2026-12-05 11:26"
+      "updated_at": "2026-12-05 22:25"
     },
     {
-      "name": "langchain-ai/design-agent",
-      "description": "Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.",
-      "language": "JavaScript",
-      "stars_num": 799,
-      "total_stars": "799",
-      "url": "https://github.com/langchain-ai/design-agent",
+      "name": "langchain-ai/deepagentsjs",
+      "description": "The batteries included agent harness.",
+      "language": "TypeScript",
+      "stars_num": 1663,
+      "total_stars": "1663",
+      "url": "https://github.com/langchain-ai/deepagentsjs",
       "source": "org:langchain-ai",
       "org": "langchain-ai",
-      "updated_at": "2026-12-05 11:37"
-    },
-    {
-      "name": "langchain-ai/langgraph-codeact",
-      "description": "",
-      "language": "Python",
-      "stars_num": 733,
-      "total_stars": "733",
-      "url": "https://github.com/langchain-ai/langgraph-codeact",
-      "source": "org:langchain-ai",
-      "org": "langchain-ai",
-      "updated_at": "2026-12-05 11:43"
+      "updated_at": "2026-12-05 22:41"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars_num": 162436,
-      "total_stars": "162436",
+      "stars_num": 162456,
+      "total_stars": "162456",
       "url": "https://github.com/langgenius/dify",
       "source": "org:langgenius",
       "org": "langgenius",
-      "updated_at": "2026-12-05 13:02"
+      "updated_at": "2026-12-05 22:37"
     },
     {
       "name": "langgenius/dify-sandbox",
@@ -117,34 +117,34 @@
       "name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
-      "stars_num": 189154,
-      "total_stars": "189154",
+      "stars_num": 189210,
+      "total_stars": "189210",
       "url": "https://github.com/ollama/ollama",
       "source": "org:ollama",
       "org": "ollama",
-      "updated_at": "2026-12-05 13:21"
+      "updated_at": "2026-12-05 22:48"
     },
     {
       "name": "ollama/ollama-python",
       "description": "Ollama Python library",
       "language": "Python",
-      "stars_num": 10764,
-      "total_stars": "10764",
+      "stars_num": 10767,
+      "total_stars": "10767",
       "url": "https://github.com/ollama/ollama-python",
       "source": "org:ollama",
       "org": "ollama",
-      "updated_at": "2026-12-05 08:58"
+      "updated_at": "2026-12-05 22:44"
     },
     {
       "name": "ollama/ollama-js",
       "description": "Ollama JavaScript library",
       "language": "TypeScript",
-      "stars_num": 4426,
-      "total_stars": "4426",
+      "stars_num": 4427,
+      "total_stars": "4427",
       "url": "https://github.com/ollama/ollama-js",
       "source": "org:ollama",
       "org": "ollama",
-      "updated_at": "2026-12-05 08:27"
+      "updated_at": "2026-12-05 18:41"
     },
     {
       "name": "ollama/ollama-vscode",
@@ -172,166 +172,166 @@
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stars_num": 213128,
-      "total_stars": "213128",
+      "stars_num": 213175,
+      "total_stars": "213175",
       "url": "https://github.com/n8n-io/n8n",
       "source": "org:n8n-io",
       "org": "n8n-io",
-      "updated_at": "2026-12-05 13:15"
+      "updated_at": "2026-12-05 22:57"
+    },
+    {
+      "name": "n8n-io/self-hosted-ai-starter-kit",
+      "description": "The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows.",
+      "language": "",
+      "stars_num": 15425,
+      "total_stars": "15425",
+      "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+      "source": "org:n8n-io",
+      "org": "n8n-io",
+      "updated_at": "2026-12-05 21:41"
     },
     {
       "name": "n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars_num": 6799,
-      "total_stars": "6799",
+      "stars_num": 6851,
+      "total_stars": "6851",
       "url": "https://github.com/n8n-io/nod",
       "source": "org:n8n-io",
       "org": "n8n-io",
-      "updated_at": "2026-12-05 13:24"
+      "updated_at": "2026-12-05 22:54"
     },
     {
-      "name": "n8n-io/n8n-hosting",
-      "description": "Example of self-hosting n8n in various environments like docker, kubernetes, etc.",
+      "name": "n8n-io/n8n-nodes-starter",
+      "description": "Example starter module for custom n8n nodes.",
+      "language": "TypeScript",
+      "stars_num": 1199,
+      "total_stars": "1199",
+      "url": "https://github.com/n8n-io/n8n-nodes-starter",
+      "source": "org:n8n-io",
+      "org": "n8n-io",
+      "updated_at": "2026-12-05 19:37"
+    },
+    {
+      "name": "n8n-io/skills",
+      "description": "",
       "language": "Shell",
-      "stars_num": 1780,
-      "total_stars": "1780",
-      "url": "https://github.com/n8n-io/n8n-hosting",
+      "stars_num": 652,
+      "total_stars": "652",
+      "url": "https://github.com/n8n-io/skills",
       "source": "org:n8n-io",
       "org": "n8n-io",
-      "updated_at": "2026-12-05 08:34"
+      "updated_at": "2026-12-05 21:53"
     },
     {
-      "name": "n8n-io/test-workflows",
-      "description": "n8n workflows used for testing nodes",
-      "language": "",
-      "stars_num": 91,
-      "total_stars": "91",
-      "url": "https://github.com/n8n-io/test-workflows",
-      "source": "org:n8n-io",
-      "org": "n8n-io",
-      "updated_at": "2026-12-05 07:35"
-    },
-    {
-      "name": "n8n-io/n8n-observability",
-      "description": "Reusable dashboards and tools for n8n metrics",
-      "language": "Python",
-      "stars_num": 29,
-      "total_stars": "29",
-      "url": "https://github.com/n8n-io/n8n-observability",
-      "source": "org:n8n-io",
-      "org": "n8n-io",
-      "updated_at": "2026-12-05 12:47"
+      "name": "openai/codex",
+      "description": "Lightweight coding agent that runs in your terminal",
+      "language": "Rust",
+      "stars_num": 137400,
+      "total_stars": "137400",
+      "url": "https://github.com/openai/codex",
+      "source": "org:openai",
+      "org": "openai",
+      "updated_at": "2026-12-05 22:56"
     },
     {
       "name": "openai/whisper",
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
-      "stars_num": 114189,
-      "total_stars": "114189",
+      "stars_num": 114224,
+      "total_stars": "114224",
       "url": "https://github.com/openai/whisper",
       "source": "org:openai",
       "org": "openai",
-      "updated_at": "2026-12-05 13:19"
+      "updated_at": "2026-12-05 22:56"
     },
     {
-      "name": "openai/openai-cookbook",
-      "description": "Examples and guides for using the OpenAI API",
+      "name": "openai/CLIP",
+      "description": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
       "language": "Jupyter Notebook",
-      "stars_num": 77652,
-      "total_stars": "77652",
-      "url": "https://github.com/openai/openai-cookbook",
+      "stars_num": 34695,
+      "total_stars": "34695",
+      "url": "https://github.com/openai/CLIP",
       "source": "org:openai",
       "org": "openai",
-      "updated_at": "2026-12-05 13:19"
-    },
-    {
-      "name": "openai/codex-plugin-cc",
-      "description": "Use Codex from Claude Code to review code or delegate tasks.",
-      "language": "JavaScript",
-      "stars_num": 35706,
-      "total_stars": "35706",
-      "url": "https://github.com/openai/codex-plugin-cc",
-      "source": "org:openai",
-      "org": "openai",
-      "updated_at": "2026-12-05 13:21"
+      "updated_at": "2026-12-05 22:48"
     },
     {
       "name": "openai/math",
       "description": "",
       "language": "Lean",
-      "stars_num": 18860,
-      "total_stars": "18860",
+      "stars_num": 18925,
+      "total_stars": "18925",
       "url": "https://github.com/openai/math",
       "source": "org:openai",
       "org": "openai",
-      "updated_at": "2026-12-05 13:21"
+      "updated_at": "2026-12-05 22:55"
     },
     {
       "name": "openai/mcpfs",
       "description": "MCP Filesystem Tools",
       "language": "Rust",
-      "stars_num": 365,
-      "total_stars": "365",
+      "stars_num": 783,
+      "total_stars": "783",
       "url": "https://github.com/openai/mcpfs",
       "source": "org:openai",
       "org": "openai",
-      "updated_at": "2026-12-05 13:24"
+      "updated_at": "2026-12-05 22:56"
     },
     {
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars_num": 204469,
-      "total_stars": "204469",
+      "stars_num": 204625,
+      "total_stars": "204625",
       "url": "https://github.com/anthropics/skills",
       "source": "org:anthropics",
       "org": "anthropics",
-      "updated_at": "2026-12-05 13:22"
+      "updated_at": "2026-12-05 22:55"
     },
     {
       "name": "anthropics/claude-code",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "language": "TypeScript",
-      "stars_num": 158147,
-      "total_stars": "158147",
+      "stars_num": 158192,
+      "total_stars": "158192",
       "url": "https://github.com/anthropics/claude-code",
       "source": "org:anthropics",
       "org": "anthropics",
-      "updated_at": "2026-12-05 13:14"
+      "updated_at": "2026-12-05 22:53"
     },
     {
-      "name": "anthropics/claude-quickstarts",
-      "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+      "name": "anthropics/claude-cookbooks",
+      "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
+      "language": "Jupyter Notebook",
+      "stars_num": 55694,
+      "total_stars": "55694",
+      "url": "https://github.com/anthropics/claude-cookbooks",
+      "source": "org:anthropics",
+      "org": "anthropics",
+      "updated_at": "2026-12-05 22:53"
+    },
+    {
+      "name": "anthropics/claude-plugins-official",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "language": "Python",
-      "stars_num": 22072,
-      "total_stars": "22072",
-      "url": "https://github.com/anthropics/claude-quickstarts",
+      "stars_num": 49195,
+      "total_stars": "49195",
+      "url": "https://github.com/anthropics/claude-plugins-official",
       "source": "org:anthropics",
       "org": "anthropics",
-      "updated_at": "2026-12-05 12:53"
+      "updated_at": "2026-12-05 22:56"
     },
     {
-      "name": "anthropics/formal-math",
-      "description": "",
-      "language": "Lean",
-      "stars_num": 1949,
-      "total_stars": "1949",
-      "url": "https://github.com/anthropics/formal-math",
+      "name": "anthropics/defending-code-reference-harness",
+      "description": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
+      "language": "Python",
+      "stars_num": 7882,
+      "total_stars": "7882",
+      "url": "https://github.com/anthropics/defending-code-reference-harness",
       "source": "org:anthropics",
       "org": "anthropics",
-      "updated_at": "2026-12-05 13:21"
-    },
-    {
-      "name": "anthropics/honeytokens",
-      "description": "Reference honeytoken implementation using inference hooks",
-      "language": "Rust",
-      "stars_num": 33,
-      "total_stars": "33",
-      "url": "https://github.com/anthropics/honeytokens",
-      "source": "org:anthropics",
-      "org": "anthropics",
-      "updated_at": "2026-12-05 13:02"
+      "updated_at": "2026-12-05 22:56"
     }
   ]
 }
