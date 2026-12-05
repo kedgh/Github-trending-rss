@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-05 22:57",
+  "updated": "2026-12-06 07:39",
   "count": 15,
   "items": [
     {
@@ -58,6 +58,15 @@
       "source": "release"
     },
     {
+      "name": "ollama/ollama v0.40.22-rc0",
+      "repo": "ollama/ollama",
+      "description": "## What's Changed\r\n* renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178\r\n* inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127\r\n* mlxrunner: persist inactive conversation caches by @dhiltgen in https://github.com/ollama/ollama/pull/19745\r\n* llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in https://github.com/ollama/ollama/pull/20157\r\n\r\n\r\n**Full Ch",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "published_at": "2026-12-06 00:41",
+      "tag": "v0.40.22-rc0",
+      "source": "release"
+    },
+    {
       "name": "ollama/ollama v0.40.21",
       "repo": "ollama/ollama",
       "description": "## Qwen4-35B-A3B \r\n\r\nAlibaba's new Qwen4-35B-A3B is now available. \r\n\r\n<img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" />\r\n\r\n## What's Changed\r\n* build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138\r\n* llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145\r\n* docs: document licenses field in show api by @mintlify[bot] in https://github",
@@ -73,15 +82,6 @@
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
       "published_at": "2026-11-29 07:06",
       "tag": "v0.40.20",
-      "source": "release"
-    },
-    {
-      "name": "ollama/ollama v0.40.19",
-      "repo": "ollama/ollama",
-      "description": "## What's Changed\r\n* inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881\r\n* mlxrunner: compact Engram history buffers by @pdevine in https://github.com/ollama/ollama/pull/19913\r\n* bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19917\r\n\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-      "published_at": "2026-11-27 01:52",
-      "tag": "v0.40.19",
       "source": "release"
     },
     {
