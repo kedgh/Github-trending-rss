@@ -1,33 +1,33 @@
 {
   "title": "Releases",
-  "updated": "2026-12-05 04:08",
+  "updated": "2026-12-05 13:25",
   "count": 15,
   "items": [
     {
-      "name": "langchain-ai/langchain langchain-openai==1.8.6",
+      "name": "langchain-ai/langchain langchain==1.5.3.dev1",
       "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-openai==1.8.5\n\nrelease(openai): 1.8.6 (#42244)\nfix(openai): keep structured output refusal check in the parser step (#42224)\nchore(model-profiles): refresh model profile data (#42230)\nchore(model-profiles): refresh model profile data (#42214)\nfeat(core): expose prompt-cache policies in model profiles (#42204)\nchore(model-profiles): refresh model profile data (#42107)\nchore(model-profiles): refresh model profile data (#42062)\nrelease(standard-tests): 1.2.0 (#41996)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
-      "published_at": "2026-12-04 00:59",
-      "tag": "langchain-openai==1.8.6",
+      "description": "Changes since langchain==1.5.2\n\nrelease(langchain): 1.5.3.dev1\nrelease(langchain): 1.6.0a1\nrefactor(langchain): drop loading=\"auto\" from tool search\nMerge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native\nMerge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools\nMerge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-only\nMerge byhow/langchain/tool-search-2-embeddings into byhow/langchain",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
+      "published_at": "2026-12-05 05:43",
+      "tag": "langchain==1.5.3.dev1",
       "source": "release"
     },
     {
-      "name": "langchain-ai/langchain langchain-core==1.9.0",
+      "name": "langchain-ai/langchain langchain-openai==1.8.7",
       "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-core==1.8.5\n\nrelease(core): 1.9.0 (#42242)\nfeat(core): give every `BaseMessage` an id by default (#42073)\nfeat(core): prepare message ids for an auto-generated default (#42069)\nfix(core): standardize more content block shapes in content_blocks (#42205)\nfix(core): resolve block translators for hyphenated provider names (#42225)\nfeat(core): expose prompt-cache policies in model profiles (#42204)\nrelease(core): 1.8.6 (#42190)\nfix(core,langchain,langchain-classic,anthropic,op",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
-      "published_at": "2026-12-04 00:25",
-      "tag": "langchain-core==1.9.0",
+      "description": "Changes since langchain-openai==1.8.6\n\nrelease(openai): 1.8.7 (#42275)\nfix(openai): bound stream open wait with `stream_chunk_timeout` (#42252)\nrefactor: cleanups after Python 3.10 removal (#41860)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
+      "published_at": "2026-12-05 05:18",
+      "tag": "langchain-openai==1.8.7",
       "source": "release"
     },
     {
-      "name": "langchain-ai/langchain langchain-anthropic==1.8.0",
+      "name": "langchain-ai/langchain langchain-core==1.9.1",
       "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-anthropic==1.7.13\n\nchore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245)\nrelease(anthropic): 1.8.0 (#42243)\nfeat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused turns (#41639)\nchore(model-profiles): refresh model profile data (#42214)\nfeat(core): expose prompt-cache policies in model profiles (#42204)\nfix(core,langchain,langchain-classic,anthropic,openrouter): replace retiring Claude 4.5 models (#42053)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
-      "published_at": "2026-12-04 01:02",
-      "tag": "langchain-anthropic==1.8.0",
+      "description": "Changes since langchain-core==1.9.0\n\nrelease(core): 1.9.1 (#42274)\nfix(core): compare `RemoveMessage` target ids (#42273)\nrefactor: cleanups after Python 3.10 removal (#41860)\nfeat(core): send explicit cancelled/interrupted run status from tracer (#41785)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
+      "published_at": "2026-12-05 05:00",
+      "tag": "langchain-core==1.9.1",
       "source": "release"
     },
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.4",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Show a migration error for legacy Go proxy SDK imports: #102837\n- next-code-frame: basic Go syntax highlighting: #102859\n- Don't report lazy import activations as changes in dev: #102369\n- Run unit tests on Node.js 24: #100560\n\n### Misc Changes\n\n- Keep the prewarmed Storm starter for Rust source edits: #102847\n- [turbopack] Shrink ValueToStringify futures by dropping async-fn envelopes: #94215\n- create-next-app: recognize --no-linter in the assumed defaults summary: #102844\n-",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.4",
+      "published_at": "2026-12-05 07:43",
+      "tag": "v16.6.0-canary.4",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.3",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Fix Go module verification for the bundled Next.js SDK: #102830\n\n### Misc Changes\n\n- Split slowest e2e and dev tests across shards: #102832\n- test: cover SSR-logged Server Component errors with fake frames: #102470\n- Turbopack: tree-shake dependencies of unused local export-list exports: #102776\n- Turbopack: tree-shake imports re-exported through local export lists: #102777\n- docs: fix stale create-next-app flags and use cache timeout details: #102745\n- docs: fill reference g",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.2",
       "published_at": "2026-12-04 07:51",
       "tag": "v16.6.0-canary.2",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.1",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Return 405 for Fetch-forbidden Route Handler methods: #102709\n\n### Misc Changes\n\n- docs: parallel routes named slots require default.js (v16): #102570\n- Turbopack: read package.json main and alias fields through typed projections: #100980\n- Turbopack: track named bindings and evaluation across fragments: #100897\n- Show source frames for Go route compiler errors: #102720\n- Invalidate Turbopack loader output when directory entries change: #101972\n- Process Turbopack rule-select",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.1",
-      "published_at": "2026-12-03 08:00",
-      "tag": "v16.6.0-canary.1",
       "source": "release"
     }
   ]
