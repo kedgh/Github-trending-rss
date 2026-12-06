@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-06 22:56",
+  "updated": "2026-12-07 07:46",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.6",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Explain missing default exports in metadata image routes: #102835\n\n### Credits \n\nHuge thanks to @aurorascharff for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.6",
+      "published_at": "2026-12-07 07:43",
+      "tag": "v16.6.0-canary.6",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.5",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Show the MCP endpoint in next dev startup output: #102923\n- MCP: report config warnings without a connected browser: #102895\n- Enable turbopackSeedCacheFromWorktree by default on canary: #102870\n- Update font data: #102876\n\n### Misc Changes\n\n- create-next-app: render templates in Geist instead of Arial: #102900\n- next-code-frame: treat // as plain text in CSS: #102878\n- docs: mark remaining TS/JS sample pairs as switcher pairs in bundled docs: #102891\n- Turbopack: order idle ",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.4",
       "published_at": "2026-12-05 07:43",
       "tag": "v16.6.0-canary.4",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.3",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Fix Go module verification for the bundled Next.js SDK: #102830\n\n### Misc Changes\n\n- Split slowest e2e and dev tests across shards: #102832\n- test: cover SSR-logged Server Component errors with fake frames: #102470\n- Turbopack: tree-shake dependencies of unused local export-list exports: #102776\n- Turbopack: tree-shake imports re-exported through local export lists: #102777\n- docs: fix stale create-next-app flags and use cache timeout details: #102745\n- docs: fill reference g",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.3",
-      "published_at": "2026-12-04 21:25",
-      "tag": "v16.6.0-canary.3",
       "source": "release"
     }
   ]
