@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-06 07:39",
+  "updated": "2026-12-06 13:01",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.5",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Show the MCP endpoint in next dev startup output: #102923\n- MCP: report config warnings without a connected browser: #102895\n- Enable turbopackSeedCacheFromWorktree by default on canary: #102870\n- Update font data: #102876\n\n### Misc Changes\n\n- create-next-app: render templates in Geist instead of Arial: #102900\n- next-code-frame: treat // as plain text in CSS: #102878\n- docs: mark remaining TS/JS sample pairs as switcher pairs in bundled docs: #102891\n- Turbopack: order idle ",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.5",
+      "published_at": "2026-12-06 07:42",
+      "tag": "v16.6.0-canary.5",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.4",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Show a migration error for legacy Go proxy SDK imports: #102837\n- next-code-frame: basic Go syntax highlighting: #102859\n- Don't report lazy import activations as changes in dev: #102369\n- Run unit tests on Node.js 24: #100560\n\n### Misc Changes\n\n- Keep the prewarmed Storm starter for Rust source edits: #102847\n- [turbopack] Shrink ValueToStringify futures by dropping async-fn envelopes: #94215\n- create-next-app: recognize --no-linter in the assumed defaults summary: #102844\n-",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.3",
       "published_at": "2026-12-04 21:25",
       "tag": "v16.6.0-canary.3",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.2",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- dev: skip source map URLs for server-side React fake functions: #101522\n- docs: add file uploads and file serving to backend-for-frontend guide: #100362\n- Ship the bundled docs as Markdown, not the website's MDX: #102509\n- Let Go route Vary override Proxy's Vary: #102603\n- fix(dev): serialize route watcher scans: #102735\n\n### Misc Changes\n\n- docs: explain case-insensitive source matching: #102779\n- Keep Node.js assets out of Go proxy adapter output: #102806\n- Use emitted sour",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.2",
-      "published_at": "2026-12-04 07:51",
-      "tag": "v16.6.0-canary.2",
       "source": "release"
     }
   ]
