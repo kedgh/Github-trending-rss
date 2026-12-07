@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-07 13:26",
+  "updated": "2026-12-08 01:58",
   "count": 15,
   "items": [
     {
@@ -87,28 +87,46 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.7](https://github.com/n8n-io/n8n/compare/n8n@2.50.6...n8n@2.50.7) (2026-12-04)\n\n\n### Bug Fixes\n\n* **core:** Catch throwing non-enumerable cause getters in Error transfer ([#46218](https://github.com/n8n-io/n8n/issues/46218)) ([3ea614a](https://github.com/n8n-io/n8n/commit/3ea614a970ed5549d1fc956bf6e6c0d1ddda822e))\n* **core:** Only clear leader key on shutdown if this instance still holds it ([#46044](https://github.com/n8n-io/n8n/issues/46044)) ([e5cf8a1](https://github.com/n8n-io/n8n/c",
+      "description": "## [2.50.8](https://github.com/n8n-io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Check move permissions when a project is deleted with a transfer target ([#46364](https://github.com/n8n-io/n8n/issues/46364)) ([0f655e8](https://github.com/n8n-io/n8n/commit/0f655e88630cd28df2164256279350cb2cea4373))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46476](https://github.com/n8n-io/n8n/issues/46476)) ([e406fd1](https://github.com/n",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-04 16:19",
+      "published_at": "2026-12-07 16:20",
       "tag": "v2",
       "source": "release"
     },
     {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.4.4](https://github.com/n8n-io/n8n/compare/n8n@3.4.3...n8n@3.4.4) (2026-12-04)\n\n\n### Bug Fixes\n\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46058](https://github.com/n8n-io/n8n/issues/46058)) ([cf1dbbc](https://github.com/n8n-io/n8n/commit/cf1dbbc85674426890041f485ffba4784df1c4b2))\n* **ai-builder:** Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ([#46127](https://github.com/n8n-io/n8n/issues/46127))",
+      "description": "## [3.4.5](https://github.com/n8n-io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Count only declared outputs for Always Output Data ([#46362](https://github.com/n8n-io/n8n/issues/46362)) ([c1f8127](https://github.com/n8n-io/n8n/commit/c1f8127143cd027b872bb5f403392590d860c7d7))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46475](https://github.com/n8n-io/n8n/issues/46475)) ([1cd6e40](https://github.com/n8n-io/n8n/commit/1cd6e40",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-04 16:19",
+      "published_at": "2026-12-07 16:19",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.4.4",
+      "name": "n8n-io/n8n n8n@3.4.5",
       "repo": "n8n-io/n8n",
-      "description": "## [3.4.4](https://github.com/n8n-io/n8n/compare/n8n@3.4.3...n8n@3.4.4) (2026-12-04)\n\n\n### Bug Fixes\n\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46058](https://github.com/n8n-io/n8n/issues/46058)) ([cf1dbbc](https://github.com/n8n-io/n8n/commit/cf1dbbc85674426890041f485ffba4784df1c4b2))\n* **ai-builder:** Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ([#46127](https://github.com/n8n-io/n8n/issues/46127))",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.4",
-      "published_at": "2026-12-04 16:19",
-      "tag": "n8n@3.4.4",
+      "description": "## [3.4.5](https://github.com/n8n-io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Count only declared outputs for Always Output Data ([#46362](https://github.com/n8n-io/n8n/issues/46362)) ([c1f8127](https://github.com/n8n-io/n8n/commit/c1f8127143cd027b872bb5f403392590d860c7d7))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46475](https://github.com/n8n-io/n8n/issues/46475)) ([1cd6e40](https://github.com/n8n-io/n8n/commit/1cd6e40",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5",
+      "published_at": "2026-12-07 16:19",
+      "tag": "n8n@3.4.5",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.8",
+      "repo": "vercel/next.js",
+      "description": "### Misc Changes\n\n- docs: Inspect React components with agent-browser: #102990\n- evals: Accept the per-link prefetch alias in the project eval: #102993\n- Revert \"Turbopack: tree-shake imports re-exported through local export lists\" (#102777, #102776): #102989\n\n### Credits \n\nHuge thanks to @aurorascharff and @mischnic for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.8",
+      "published_at": "2026-12-08 01:24",
+      "tag": "v16.6.0-canary.8",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.7",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Enable lazy dynamic imports by default in development: #102863\n- Keep HMR working when a page reconnects before its old socket closes: #102853\n- Fix --debug-build-paths for dynamic segments on Windows: #102941\n- Avoid unused route handler imports in generated validators: #100045\n- docs: add an API reference page for next/dynamic: #102647\n- Add preload() to next/dynamic components: #102571\n- fix: include deployment ID on Server Action responses: #102634\n\n### Misc Changes\n\n- Se",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.7",
+      "published_at": "2026-12-08 00:04",
+      "tag": "v16.6.0-canary.7",
       "source": "release"
     },
     {
@@ -118,24 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.6",
       "published_at": "2026-12-07 07:43",
       "tag": "v16.6.0-canary.6",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.5",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Show the MCP endpoint in next dev startup output: #102923\n- MCP: report config warnings without a connected browser: #102895\n- Enable turbopackSeedCacheFromWorktree by default on canary: #102870\n- Update font data: #102876\n\n### Misc Changes\n\n- create-next-app: render templates in Geist instead of Arial: #102900\n- next-code-frame: treat // as plain text in CSS: #102878\n- docs: mark remaining TS/JS sample pairs as switcher pairs in bundled docs: #102891\n- Turbopack: order idle ",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.5",
-      "published_at": "2026-12-06 07:42",
-      "tag": "v16.6.0-canary.5",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.4",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Show a migration error for legacy Go proxy SDK imports: #102837\n- next-code-frame: basic Go syntax highlighting: #102859\n- Don't report lazy import activations as changes in dev: #102369\n- Run unit tests on Node.js 24: #100560\n\n### Misc Changes\n\n- Keep the prewarmed Storm starter for Rust source edits: #102847\n- [turbopack] Shrink ValueToStringify futures by dropping async-fn envelopes: #94215\n- create-next-app: recognize --no-linter in the assumed defaults summary: #102844\n-",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.4",
-      "published_at": "2026-12-05 07:43",
-      "tag": "v16.6.0-canary.4",
       "source": "release"
     }
   ]
