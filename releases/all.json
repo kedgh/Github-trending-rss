@@ -1,8 +1,17 @@
 {
   "title": "Releases",
-  "updated": "2026-12-07 07:46",
+  "updated": "2026-12-07 13:26",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain-core==1.9.2",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-core==1.9.1\n\nrelease(core): 1.9.2 (#42297)\ntest(core): wait for every batch run to end in the abatch cancellation test (#42298)\nfix(core): end chat model runs when `ainvoke` is cancelled (#42294)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+      "published_at": "2026-12-07 10:05",
+      "tag": "langchain-core==1.9.2",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain==1.5.3.dev1",
       "repo": "langchain-ai/langchain",
@@ -19,15 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
       "published_at": "2026-12-05 05:18",
       "tag": "langchain-openai==1.8.7",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-core==1.9.1",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-core==1.9.0\n\nrelease(core): 1.9.1 (#42274)\nfix(core): compare `RemoveMessage` target ids (#42273)\nrefactor: cleanups after Python 3.10 removal (#41860)\nfeat(core): send explicit cancelled/interrupted run status from tracer (#41785)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
-      "published_at": "2026-12-05 05:00",
-      "tag": "langchain-core==1.9.1",
       "source": "release"
     },
     {
