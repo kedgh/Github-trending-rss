@@ -1,8 +1,17 @@
 {
   "title": "Releases",
-  "updated": "2026-12-08 13:59",
+  "updated": "2026-12-09 01:51",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain==1.5.3.dev2",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain==1.5.2\n\nrelease(langchain): 1.5.3.dev2\nMerge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native\nMerge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools\nMerge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-only\nMerge byhow/langchain/tool-search-2-embeddings into byhow/langchain/tool-search-3-dispatch\nMerge byhow/langchain/tool-search-1-core into byhow/langchain/",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2",
+      "published_at": "2026-12-08 23:52",
+      "tag": "langchain==1.5.3.dev2",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain-openai==1.8.8",
       "repo": "langchain-ai/langchain",
@@ -19,15 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
       "published_at": "2026-12-07 10:05",
       "tag": "langchain-core==1.9.2",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain==1.5.3.dev1",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain==1.5.2\n\nrelease(langchain): 1.5.3.dev1\nrelease(langchain): 1.6.0a1\nrefactor(langchain): drop loading=\"auto\" from tool search\nMerge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native\nMerge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools\nMerge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-only\nMerge byhow/langchain/tool-search-2-embeddings into byhow/langchain",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
-      "published_at": "2026-12-05 05:43",
-      "tag": "langchain==1.5.3.dev1",
       "source": "release"
     },
     {
@@ -85,30 +85,30 @@
       "source": "release"
     },
     {
+      "name": "n8n-io/n8n n8n@3.6.0",
+      "repo": "n8n-io/n8n",
+      "description": "# [3.6.0](https://github.com/n8n-io/n8n/compare/n8n@3.5.0...n8n@3.6.0) (2026-12-08)\n\n\n### Bug Fixes\n\n* **AI Agent Node:** Fix chat memory save after human-in-the-loop approval ([#45781](https://github.com/n8n-io/n8n/issues/45781)) ([6f6c543](https://github.com/n8n-io/n8n/commit/6f6c543b51f6db5859cc4283b8ab243e74697c92))\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46032](https://github.com/n8n-io/n8n/issues/46032)) ([6ef994a](https://github.com/n8n-io/n",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
+      "published_at": "2026-12-08 18:16",
+      "tag": "n8n@3.6.0",
+      "source": "release"
+    },
+    {
+      "name": "n8n-io/n8n beta",
+      "repo": "n8n-io/n8n",
+      "description": "# [3.6.0](https://github.com/n8n-io/n8n/compare/n8n@3.5.0...n8n@3.6.0) (2026-12-08)\n\n\n### Bug Fixes\n\n* **AI Agent Node:** Fix chat memory save after human-in-the-loop approval ([#45781](https://github.com/n8n-io/n8n/issues/45781)) ([6f6c543](https://github.com/n8n-io/n8n/commit/6f6c543b51f6db5859cc4283b8ab243e74697c92))\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46032](https://github.com/n8n-io/n8n/issues/46032)) ([6ef994a](https://github.com/n8n-io/n",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
+      "published_at": "2026-12-08 18:16",
+      "tag": "beta",
+      "source": "release"
+    },
+    {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
       "description": "## [2.50.8](https://github.com/n8n-io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Check move permissions when a project is deleted with a transfer target ([#46364](https://github.com/n8n-io/n8n/issues/46364)) ([0f655e8](https://github.com/n8n-io/n8n/commit/0f655e88630cd28df2164256279350cb2cea4373))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46476](https://github.com/n8n-io/n8n/issues/46476)) ([e406fd1](https://github.com/n",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "published_at": "2026-12-07 16:20",
       "tag": "v2",
-      "source": "release"
-    },
-    {
-      "name": "n8n-io/n8n stable",
-      "repo": "n8n-io/n8n",
-      "description": "## [3.4.5](https://github.com/n8n-io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Count only declared outputs for Always Output Data ([#46362](https://github.com/n8n-io/n8n/issues/46362)) ([c1f8127](https://github.com/n8n-io/n8n/commit/c1f8127143cd027b872bb5f403392590d860c7d7))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46475](https://github.com/n8n-io/n8n/issues/46475)) ([1cd6e40](https://github.com/n8n-io/n8n/commit/1cd6e40",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-07 16:19",
-      "tag": "stable",
-      "source": "release"
-    },
-    {
-      "name": "n8n-io/n8n n8n@3.4.5",
-      "repo": "n8n-io/n8n",
-      "description": "## [3.4.5](https://github.com/n8n-io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Count only declared outputs for Always Output Data ([#46362](https://github.com/n8n-io/n8n/issues/46362)) ([c1f8127](https://github.com/n8n-io/n8n/commit/c1f8127143cd027b872bb5f403392590d860c7d7))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46475](https://github.com/n8n-io/n8n/issues/46475)) ([1cd6e40](https://github.com/n8n-io/n8n/commit/1cd6e40",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5",
-      "published_at": "2026-12-07 16:19",
-      "tag": "n8n@3.4.5",
       "source": "release"
     },
     {

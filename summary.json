@@ -1,24 +1,8 @@
 {
-  "title": "GitHub Trending 日报 - 2026-12-08",
-  "date": "2026-12-08",
-  "updated": "2026-12-08 13:59",
+  "title": "GitHub Trending 日报 - 2026-12-09",
+  "date": "2026-12-09",
+  "updated": "2026-12-09 01:51",
   "consecutive": [
-    {
-      "name": "elementalsouls/Claude-BugHunter",
-      "boards": [
-        "📈本月",
-        "📊本周"
-      ],
-      "max_stars": 31033
-    },
-    {
-      "name": "obra/superpowers",
-      "boards": [
-        "📈本月",
-        "📊本周"
-      ],
-      "max_stars": 24541
-    },
     {
       "name": "mvanhorn/last30days-skill",
       "boards": [
@@ -26,14 +10,6 @@
         "📊本周"
       ],
       "max_stars": 15187
-    },
-    {
-      "name": "google-labs-code/stitch-skills",
-      "boards": [
-        "📈本月",
-        "📊本周"
-      ],
-      "max_stars": 8521
     },
     {
       "name": "p-e-w/heretic",
@@ -44,12 +20,20 @@
       "max_stars": 6560
     },
     {
-      "name": "thesysdev/openui",
+      "name": "andrewyng/openworker",
       "boards": [
         "📊本周",
         "🔥今日"
       ],
-      "max_stars": 4419
+      "max_stars": 2146
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "boards": [
+        "📊本周",
+        "🔥今日"
+      ],
+      "max_stars": 2079
     },
     {
       "name": "jesdga95/basalt",
@@ -63,42 +47,12 @@
   "trending": {
     "daily": [
       {
-        "name": "Niko1221/Strata",
-        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-        "language": "C++",
-        "stars_text": "2,852 stars today",
-        "stars_num": 2852,
-        "total_stars": "56647",
-        "url": "https://github.com/Niko1221/Strata",
-        "source": "trending:daily"
-      },
-      {
-        "name": "lukasz-madon/awesome-remote-job",
-        "description": "A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python",
-        "language": "",
-        "stars_text": "1,780 stars today",
-        "stars_num": 1780,
-        "total_stars": "54624",
-        "url": "https://github.com/lukasz-madon/awesome-remote-job",
-        "source": "trending:daily"
-      },
-      {
-        "name": "thesysdev/openui",
-        "description": "The Open Standard for Generative UI",
-        "language": "TypeScript",
-        "stars_text": "1,306 stars today",
-        "stars_num": 1306,
-        "total_stars": "20882",
-        "url": "https://github.com/thesysdev/openui",
-        "source": "trending:daily"
-      },
-      {
         "name": "RinDig/icm-architect",
         "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
         "language": "Python",
-        "stars_text": "1,293 stars today",
-        "stars_num": 1293,
-        "total_stars": "9197",
+        "stars_text": "1,704 stars today",
+        "stars_num": 1704,
+        "total_stars": "9836",
         "url": "https://github.com/RinDig/icm-architect",
         "source": "trending:daily"
       },
@@ -106,60 +60,90 @@
         "name": "magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "stars_text": "1,026 stars today",
-        "stars_num": 1026,
-        "total_stars": "12084",
+        "stars_text": "1,416 stars today",
+        "stars_num": 1416,
+        "total_stars": "12814",
         "url": "https://github.com/magnitudedev/magnitude",
         "source": "trending:daily"
       },
       {
-        "name": "tt-a1i/archify",
-        "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "language": "JavaScript",
-        "stars_text": "712 stars today",
-        "stars_num": 712,
-        "total_stars": "105743",
-        "url": "https://github.com/tt-a1i/archify",
+        "name": "thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "stars_text": "1,182 stars today",
+        "stars_num": 1182,
+        "total_stars": "21354",
+        "url": "https://github.com/thesysdev/openui",
         "source": "trending:daily"
       },
       {
         "name": "BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars_text": "684 stars today",
-        "stars_num": 684,
-        "total_stars": "8701",
+        "stars_text": "713 stars today",
+        "stars_num": 713,
+        "total_stars": "9065",
         "url": "https://github.com/BitterSecurity/Decepticon",
-        "source": "trending:daily"
-      },
-      {
-        "name": "Infisical/infisical",
-        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "language": "TypeScript",
-        "stars_text": "582 stars today",
-        "stars_num": 582,
-        "total_stars": "33171",
-        "url": "https://github.com/Infisical/infisical",
-        "source": "trending:daily"
-      },
-      {
-        "name": "bitcoin/bitcoin",
-        "description": "Bitcoin Core integration/staging tree",
-        "language": "C++",
-        "stars_text": "573 stars today",
-        "stars_num": 573,
-        "total_stars": "92125",
-        "url": "https://github.com/bitcoin/bitcoin",
         "source": "trending:daily"
       },
       {
         "name": "jesdga95/basalt",
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
-        "stars_text": "523 stars today",
-        "stars_num": 523,
-        "total_stars": "4176",
+        "stars_text": "616 stars today",
+        "stars_num": 616,
+        "total_stars": "4499",
         "url": "https://github.com/jesdga95/basalt",
+        "source": "trending:daily"
+      },
+      {
+        "name": "jackwener/OpenCLI",
+        "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "language": "JavaScript",
+        "stars_text": "576 stars today",
+        "stars_num": 576,
+        "total_stars": "32664",
+        "url": "https://github.com/jackwener/OpenCLI",
+        "source": "trending:daily"
+      },
+      {
+        "name": "unslothai/unsloth",
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "stars_text": "464 stars today",
+        "stars_num": 464,
+        "total_stars": "82447",
+        "url": "https://github.com/unslothai/unsloth",
+        "source": "trending:daily"
+      },
+      {
+        "name": "ChromeDevTools/chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "stars_text": "400 stars today",
+        "stars_num": 400,
+        "total_stars": "62132",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "source": "trending:daily"
+      },
+      {
+        "name": "andrewyng/openworker",
+        "description": "",
+        "language": "Python",
+        "stars_text": "241 stars today",
+        "stars_num": 241,
+        "total_stars": "22086",
+        "url": "https://github.com/andrewyng/openworker",
+        "source": "trending:daily"
+      },
+      {
+        "name": "ruvnet/ruflo",
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
+        "stars_text": "222 stars today",
+        "stars_num": 222,
+        "total_stars": "83299",
+        "url": "https://github.com/ruvnet/ruflo",
         "source": "trending:daily"
       }
     ],
@@ -170,18 +154,8 @@
         "language": "TypeScript",
         "stars_text": "15,894 stars this week",
         "stars_num": 15894,
-        "total_stars": "164192",
+        "total_stars": "166059",
         "url": "https://github.com/stablyai/orca",
-        "source": "trending:weekly"
-      },
-      {
-        "name": "elementalsouls/Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "stars_text": "6,959 stars this week",
-        "stars_num": 6959,
-        "total_stars": "36450",
-        "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "source": "trending:weekly"
       },
       {
@@ -190,28 +164,8 @@
         "language": "",
         "stars_text": "6,680 stars this week",
         "stars_num": 6680,
-        "total_stars": "136985",
+        "total_stars": "137383",
         "url": "https://github.com/VoltAgent/awesome-design-md",
-        "source": "trending:weekly"
-      },
-      {
-        "name": "obra/superpowers",
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "stars_text": "5,405 stars this week",
-        "stars_num": 5405,
-        "total_stars": "334572",
-        "url": "https://github.com/obra/superpowers",
-        "source": "trending:weekly"
-      },
-      {
-        "name": "thesysdev/openui",
-        "description": "The Open Standard for Generative UI",
-        "language": "TypeScript",
-        "stars_text": "4,419 stars this week",
-        "stars_num": 4419,
-        "total_stars": "20882",
-        "url": "https://github.com/thesysdev/openui",
         "source": "trending:weekly"
       },
       {
@@ -220,7 +174,7 @@
         "language": "HTML",
         "stars_text": "4,403 stars this week",
         "stars_num": 4403,
-        "total_stars": "80482",
+        "total_stars": "80733",
         "url": "https://github.com/cathrynlavery/diagram-design",
         "source": "trending:weekly"
       },
@@ -230,7 +184,7 @@
         "language": "Python",
         "stars_text": "3,959 stars this week",
         "stars_num": 3959,
-        "total_stars": "82038",
+        "total_stars": "82296",
         "url": "https://github.com/mvanhorn/last30days-skill",
         "source": "trending:weekly"
       },
@@ -240,7 +194,7 @@
         "language": "Python",
         "stars_text": "3,834 stars this week",
         "stars_num": 3834,
-        "total_stars": "23108",
+        "total_stars": "23309",
         "url": "https://github.com/zhouxiaoka/autoclip",
         "source": "trending:weekly"
       },
@@ -250,18 +204,48 @@
         "language": "C++",
         "stars_text": "2,738 stars this week",
         "stars_num": 2738,
-        "total_stars": "12506",
+        "total_stars": "12719",
         "url": "https://github.com/kunkundi/crossdesk",
         "source": "trending:weekly"
       },
       {
-        "name": "google-labs-code/stitch-skills",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "name": "p-e-w/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "language": "Python",
+        "stars_text": "2,245 stars this week",
+        "stars_num": 2245,
+        "total_stars": "46398",
+        "url": "https://github.com/p-e-w/heretic",
+        "source": "trending:weekly"
+      },
+      {
+        "name": "andrewyng/openworker",
+        "description": "",
+        "language": "Python",
+        "stars_text": "2,146 stars this week",
+        "stars_num": 2146,
+        "total_stars": "22086",
+        "url": "https://github.com/andrewyng/openworker",
+        "source": "trending:weekly"
+      },
+      {
+        "name": "magnitudedev/magnitude",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "stars_text": "2,079 stars this week",
+        "stars_num": 2079,
+        "total_stars": "12814",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "source": "trending:weekly"
+      },
+      {
+        "name": "Infisical/infisical",
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
         "language": "TypeScript",
-        "stars_text": "2,534 stars this week",
-        "stars_num": 2534,
-        "total_stars": "17231",
-        "url": "https://github.com/google-labs-code/stitch-skills",
+        "stars_text": "1,977 stars this week",
+        "stars_num": 1977,
+        "total_stars": "33331",
+        "url": "https://github.com/Infisical/infisical",
         "source": "trending:weekly"
       }
     ],
@@ -272,7 +256,7 @@
         "language": "TypeScript",
         "stars_text": "42,034 stars this month",
         "stars_num": 42034,
-        "total_stars": "92662",
+        "total_stars": "93312",
         "url": "https://github.com/pingdotgg/t3code",
         "source": "trending:monthly"
       },
@@ -282,7 +266,7 @@
         "language": "Python",
         "stars_text": "31,033 stars this month",
         "stars_num": 31033,
-        "total_stars": "36450",
+        "total_stars": "36657",
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "source": "trending:monthly"
       },
@@ -292,18 +276,18 @@
         "language": "Shell",
         "stars_text": "24,541 stars this month",
         "stars_num": 24541,
-        "total_stars": "334572",
+        "total_stars": "334905",
         "url": "https://github.com/obra/superpowers",
         "source": "trending:monthly"
       },
       {
-        "name": "Nutlope/hallmark",
-        "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-        "language": "CSS",
-        "stars_text": "18,533 stars this month",
-        "stars_num": 18533,
-        "total_stars": "68376",
-        "url": "https://github.com/Nutlope/hallmark",
+        "name": "meta/astryx",
+        "description": "An open source design system that's fully customizable and agent ready",
+        "language": "TypeScript",
+        "stars_text": "20,751 stars this month",
+        "stars_num": 20751,
+        "total_stars": "35522",
+        "url": "https://github.com/meta/astryx",
         "source": "trending:monthly"
       },
       {
@@ -312,18 +296,8 @@
         "language": "Python",
         "stars_text": "17,676 stars this month",
         "stars_num": 17676,
-        "total_stars": "205617",
+        "total_stars": "205826",
         "url": "https://github.com/anthropics/skills",
-        "source": "trending:monthly"
-      },
-      {
-        "name": "milind-soni/OpenMausBot",
-        "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
-        "language": "TypeScript",
-        "stars_text": "15,264 stars this month",
-        "stars_num": 15264,
-        "total_stars": "31290",
-        "url": "https://github.com/milind-soni/OpenMausBot",
         "source": "trending:monthly"
       },
       {
@@ -332,18 +306,8 @@
         "language": "Python",
         "stars_text": "15,187 stars this month",
         "stars_num": 15187,
-        "total_stars": "82038",
+        "total_stars": "82296",
         "url": "https://github.com/mvanhorn/last30days-skill",
-        "source": "trending:monthly"
-      },
-      {
-        "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "language": "Python",
-        "stars_text": "14,411 stars this month",
-        "stars_num": 14411,
-        "total_stars": "160731",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "source": "trending:monthly"
       },
       {
@@ -352,7 +316,7 @@
         "language": "Python",
         "stars_text": "13,558 stars this month",
         "stars_num": 13558,
-        "total_stars": "71817",
+        "total_stars": "71937",
         "url": "https://github.com/HKUDS/CLI-Anything",
         "source": "trending:monthly"
       },
@@ -362,8 +326,28 @@
         "language": "Python",
         "stars_text": "11,195 stars this month",
         "stars_num": 11195,
-        "total_stars": "76000",
+        "total_stars": "76085",
         "url": "https://github.com/jingyaogong/minimind",
+        "source": "trending:monthly"
+      },
+      {
+        "name": "kajisho5/ffmpeg-skill",
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+        "language": "Python",
+        "stars_text": "10,248 stars this month",
+        "stars_num": 10248,
+        "total_stars": "15165",
+        "url": "https://github.com/kajisho5/ffmpeg-skill",
+        "source": "trending:monthly"
+      },
+      {
+        "name": "ZhuLinsen/daily_stock_analysis",
+        "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "language": "Python",
+        "stars_text": "9,253 stars this month",
+        "stars_num": 9253,
+        "total_stars": "76855",
+        "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
         "source": "trending:monthly"
       }
     ]
@@ -374,111 +358,111 @@
         "name": "morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "language": "TypeScript",
-        "stars_num": 492780,
-        "total_stars": "492780",
+        "stars_num": 493467,
+        "total_stars": "493467",
         "url": "https://github.com/morluto/rea",
         "source": "topic:ai",
         "created_at": "2026-04-14 08:51",
-        "updated_at": "2026-12-08 13:58"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "openclaw/openclaw",
         "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
         "language": "TypeScript",
-        "stars_num": 395830,
-        "total_stars": "395830",
+        "stars_num": 395860,
+        "total_stars": "395860",
         "url": "https://github.com/openclaw/openclaw",
         "source": "topic:ai",
         "created_at": "2025-11-24 18:16",
-        "updated_at": "2026-12-08 13:44"
+        "updated_at": "2026-12-09 01:18"
       },
       {
         "name": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
-        "stars_num": 334572,
-        "total_stars": "334572",
+        "stars_num": 334905,
+        "total_stars": "334905",
         "url": "https://github.com/obra/superpowers",
         "source": "topic:ai",
         "created_at": "2025-10-10 03:45",
-        "updated_at": "2026-12-08 13:58"
+        "updated_at": "2026-12-09 01:47"
       },
       {
         "name": "NousResearch/hermes-agent",
         "description": "The agent that grows with you",
         "language": "Python",
-        "stars_num": 269079,
-        "total_stars": "269079",
+        "stars_num": 269250,
+        "total_stars": "269250",
         "url": "https://github.com/NousResearch/hermes-agent",
         "source": "topic:ai",
         "created_at": "2025-07-23 06:22",
-        "updated_at": "2026-12-08 13:55"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "stars_num": 218067,
-        "total_stars": "218067",
+        "stars_num": 218288,
+        "total_stars": "218288",
         "url": "https://github.com/firecrawl/firecrawl",
         "source": "topic:ai",
         "created_at": "2024-04-16 05:02",
-        "updated_at": "2026-12-08 13:59"
+        "updated_at": "2026-12-09 01:39"
       },
       {
         "name": "n8n-io/n8n",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "language": "TypeScript",
-        "stars_num": 213435,
-        "total_stars": "213435",
+        "stars_num": 213513,
+        "total_stars": "213513",
         "url": "https://github.com/n8n-io/n8n",
         "source": "topic:ai",
         "created_at": "2019-06-22 17:24",
-        "updated_at": "2026-12-08 13:44"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
         "language": "Python",
-        "stars_num": 188351,
-        "total_stars": "188351",
+        "stars_num": 188364,
+        "total_stars": "188364",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "source": "topic:ai",
         "created_at": "2023-03-16 17:21",
-        "updated_at": "2026-12-08 13:52"
+        "updated_at": "2026-12-09 00:59"
       },
       {
         "name": "f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
         "language": "MDX",
-        "stars_num": 179446,
-        "total_stars": "179446",
+        "stars_num": 179538,
+        "total_stars": "179538",
         "url": "https://github.com/f/prompts.chat",
         "source": "topic:ai",
         "created_at": "2022-12-05 21:54",
-        "updated_at": "2026-12-08 13:55"
+        "updated_at": "2026-12-09 01:38"
       },
       {
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "description": "Stable Diffusion web UI",
         "language": "Python",
-        "stars_num": 165412,
-        "total_stars": "165412",
+        "stars_num": 165411,
+        "total_stars": "165411",
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
         "source": "topic:ai",
         "created_at": "2022-08-22 22:05",
-        "updated_at": "2026-12-08 13:23"
+        "updated_at": "2026-12-09 00:59"
       },
       {
         "name": "langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
         "language": "Python",
-        "stars_num": 162608,
-        "total_stars": "162608",
+        "stars_num": 162656,
+        "total_stars": "162656",
         "url": "https://github.com/langgenius/dify",
         "source": "topic:ai",
         "created_at": "2023-04-12 15:40",
-        "updated_at": "2026-12-08 13:18"
+        "updated_at": "2026-12-09 01:45"
       }
     ],
     "llm": [
@@ -486,111 +470,111 @@
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "language": "JavaScript",
-        "stars_num": 318726,
-        "total_stars": "318726",
+        "stars_num": 319306,
+        "total_stars": "319306",
         "url": "https://github.com/affaan-m/ECC",
         "source": "topic:llm",
         "created_at": "2026-01-18 08:51",
-        "updated_at": "2026-12-08 13:58"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "NousResearch/hermes-agent",
         "description": "The agent that grows with you",
         "language": "Python",
-        "stars_num": 269080,
-        "total_stars": "269080",
+        "stars_num": 269250,
+        "total_stars": "269250",
         "url": "https://github.com/NousResearch/hermes-agent",
         "source": "topic:llm",
         "created_at": "2025-07-23 06:22",
-        "updated_at": "2026-12-08 13:59"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "stars_num": 218067,
-        "total_stars": "218067",
+        "stars_num": 218288,
+        "total_stars": "218288",
         "url": "https://github.com/firecrawl/firecrawl",
         "source": "topic:llm",
         "created_at": "2024-04-16 05:02",
-        "updated_at": "2026-12-08 13:59"
+        "updated_at": "2026-12-09 01:39"
       },
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "language": "JavaScript",
-        "stars_num": 206775,
-        "total_stars": "206775",
+        "stars_num": 207124,
+        "total_stars": "207124",
         "url": "https://github.com/DietrichGebert/ponytail",
         "source": "topic:llm",
         "created_at": "2026-06-12 08:52",
-        "updated_at": "2026-12-08 13:53"
+        "updated_at": "2026-12-09 01:46"
       },
       {
         "name": "ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
         "language": "Go",
-        "stars_num": 189541,
-        "total_stars": "189541",
+        "stars_num": 189610,
+        "total_stars": "189610",
         "url": "https://github.com/ollama/ollama",
         "source": "topic:llm",
         "created_at": "2023-06-27 03:39",
-        "updated_at": "2026-12-08 13:57"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
         "language": "Python",
-        "stars_num": 188351,
-        "total_stars": "188351",
+        "stars_num": 188364,
+        "total_stars": "188364",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
         "source": "topic:llm",
         "created_at": "2023-03-16 17:21",
-        "updated_at": "2026-12-08 13:52"
+        "updated_at": "2026-12-09 00:59"
       },
       {
         "name": "f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
         "language": "MDX",
-        "stars_num": 179446,
-        "total_stars": "179446",
+        "stars_num": 179538,
+        "total_stars": "179538",
         "url": "https://github.com/f/prompts.chat",
         "source": "topic:llm",
         "created_at": "2022-12-05 21:54",
-        "updated_at": "2026-12-08 13:55"
+        "updated_at": "2026-12-09 01:38"
       },
       {
         "name": "huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
         "language": "Python",
-        "stars_num": 169737,
-        "total_stars": "169737",
+        "stars_num": 169752,
+        "total_stars": "169752",
         "url": "https://github.com/huggingface/transformers",
         "source": "topic:llm",
         "created_at": "2018-10-29 21:56",
-        "updated_at": "2026-12-08 13:55"
+        "updated_at": "2026-12-09 01:34"
       },
       {
         "name": "langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
         "language": "Python",
-        "stars_num": 162608,
-        "total_stars": "162608",
+        "stars_num": 162656,
+        "total_stars": "162656",
         "url": "https://github.com/langgenius/dify",
         "source": "topic:llm",
         "created_at": "2023-04-12 15:40",
-        "updated_at": "2026-12-08 13:18"
+        "updated_at": "2026-12-09 01:45"
       },
       {
         "name": "open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
         "language": "Svelte",
-        "stars_num": 160500,
-        "total_stars": "160500",
+        "stars_num": 160539,
+        "total_stars": "160539",
         "url": "https://github.com/open-webui/open-webui",
         "source": "topic:llm",
         "created_at": "2023-10-07 06:08",
-        "updated_at": "2026-12-08 13:51"
+        "updated_at": "2026-12-09 01:48"
       }
     ],
     "machine-learning": [
@@ -598,111 +582,111 @@
         "name": "tensorflow/tensorflow",
         "description": "An Open Source Machine Learning Framework for Everyone",
         "language": "C++",
-        "stars_num": 201444,
-        "total_stars": "201444",
+        "stars_num": 201449,
+        "total_stars": "201449",
         "url": "https://github.com/tensorflow/tensorflow",
         "source": "topic:machine-learning",
         "created_at": "2015-11-07 09:19",
-        "updated_at": "2026-12-08 13:35"
+        "updated_at": "2026-12-08 23:58"
       },
       {
         "name": "f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
         "language": "MDX",
-        "stars_num": 179446,
-        "total_stars": "179446",
+        "stars_num": 179538,
+        "total_stars": "179538",
         "url": "https://github.com/f/prompts.chat",
         "source": "topic:machine-learning",
         "created_at": "2022-12-05 21:54",
-        "updated_at": "2026-12-08 13:55"
+        "updated_at": "2026-12-09 01:38"
       },
       {
         "name": "huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
         "language": "Python",
-        "stars_num": 169737,
-        "total_stars": "169737",
+        "stars_num": 169752,
+        "total_stars": "169752",
         "url": "https://github.com/huggingface/transformers",
         "source": "topic:machine-learning",
         "created_at": "2018-10-29 21:56",
-        "updated_at": "2026-12-08 13:55"
+        "updated_at": "2026-12-09 01:34"
       },
       {
         "name": "rasbt/LLMs-from-scratch",
         "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
         "language": "Jupyter Notebook",
-        "stars_num": 109697,
-        "total_stars": "109697",
+        "stars_num": 109721,
+        "total_stars": "109721",
         "url": "https://github.com/rasbt/LLMs-from-scratch",
         "source": "topic:machine-learning",
         "created_at": "2023-07-24 02:15",
-        "updated_at": "2026-12-08 13:40"
+        "updated_at": "2026-12-09 01:38"
       },
       {
         "name": "pytorch/pytorch",
         "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "language": "Python",
-        "stars_num": 106026,
-        "total_stars": "106026",
+        "stars_num": 106037,
+        "total_stars": "106037",
         "url": "https://github.com/pytorch/pytorch",
         "source": "topic:machine-learning",
         "created_at": "2016-08-13 13:26",
-        "updated_at": "2026-12-08 13:59"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "microsoft/ML-For-Beginners",
         "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
         "language": "Jupyter Notebook",
-        "stars_num": 92668,
-        "total_stars": "92668",
+        "stars_num": 92677,
+        "total_stars": "92677",
         "url": "https://github.com/microsoft/ML-For-Beginners",
         "source": "topic:machine-learning",
         "created_at": "2021-03-03 09:34",
-        "updated_at": "2026-12-08 12:52"
+        "updated_at": "2026-12-09 00:50"
       },
       {
         "name": "mlabonne/llm-course",
         "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
         "language": "",
-        "stars_num": 85592,
-        "total_stars": "85592",
+        "stars_num": 85605,
+        "total_stars": "85605",
         "url": "https://github.com/mlabonne/llm-course",
         "source": "topic:machine-learning",
         "created_at": "2023-06-18 06:16",
-        "updated_at": "2026-12-08 13:09"
+        "updated_at": "2026-12-09 01:42"
       },
       {
         "name": "Developer-Y/cs-video-courses",
         "description": "List of Computer Science courses with video lectures.",
         "language": "",
-        "stars_num": 85141,
-        "total_stars": "85141",
+        "stars_num": 85144,
+        "total_stars": "85144",
         "url": "https://github.com/Developer-Y/cs-video-courses",
         "source": "topic:machine-learning",
         "created_at": "2016-10-22 01:02",
-        "updated_at": "2026-12-08 07:50"
+        "updated_at": "2026-12-08 23:52"
       },
       {
         "name": "d2l-ai/d2l-zh",
         "description": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
         "language": "Python",
-        "stars_num": 82943,
-        "total_stars": "82943",
+        "stars_num": 82951,
+        "total_stars": "82951",
         "url": "https://github.com/d2l-ai/d2l-zh",
         "source": "topic:machine-learning",
         "created_at": "2017-08-23 12:40",
-        "updated_at": "2026-12-08 13:35"
+        "updated_at": "2026-12-08 23:16"
       },
       {
         "name": "rohitg00/ai-engineering-from-scratch",
         "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
         "language": "Python",
-        "stars_num": 82101,
-        "total_stars": "82101",
+        "stars_num": 82289,
+        "total_stars": "82289",
         "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
         "source": "topic:machine-learning",
         "created_at": "2026-03-19 02:38",
-        "updated_at": "2026-12-08 13:56"
+        "updated_at": "2026-12-09 01:43"
       }
     ],
     "deep-learning": [
@@ -710,111 +694,111 @@
         "name": "tensorflow/tensorflow",
         "description": "An Open Source Machine Learning Framework for Everyone",
         "language": "C++",
-        "stars_num": 201444,
-        "total_stars": "201444",
+        "stars_num": 201449,
+        "total_stars": "201449",
         "url": "https://github.com/tensorflow/tensorflow",
         "source": "topic:deep-learning",
         "created_at": "2015-11-07 09:19",
-        "updated_at": "2026-12-08 13:35"
+        "updated_at": "2026-12-08 23:58"
       },
       {
         "name": "huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
         "language": "Python",
-        "stars_num": 169737,
-        "total_stars": "169737",
+        "stars_num": 169752,
+        "total_stars": "169752",
         "url": "https://github.com/huggingface/transformers",
         "source": "topic:deep-learning",
         "created_at": "2018-10-29 21:56",
-        "updated_at": "2026-12-08 13:55"
+        "updated_at": "2026-12-09 01:34"
       },
       {
         "name": "AUTOMATIC1111/stable-diffusion-webui",
         "description": "Stable Diffusion web UI",
         "language": "Python",
-        "stars_num": 165412,
-        "total_stars": "165412",
+        "stars_num": 165411,
+        "total_stars": "165411",
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
         "source": "topic:deep-learning",
         "created_at": "2022-08-22 22:05",
-        "updated_at": "2026-12-08 13:23"
+        "updated_at": "2026-12-09 00:59"
       },
       {
         "name": "rasbt/LLMs-from-scratch",
         "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
         "language": "Jupyter Notebook",
-        "stars_num": 109697,
-        "total_stars": "109697",
+        "stars_num": 109721,
+        "total_stars": "109721",
         "url": "https://github.com/rasbt/LLMs-from-scratch",
         "source": "topic:deep-learning",
         "created_at": "2023-07-24 02:15",
-        "updated_at": "2026-12-08 13:40"
+        "updated_at": "2026-12-09 01:38"
       },
       {
         "name": "pytorch/pytorch",
         "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
         "language": "Python",
-        "stars_num": 106026,
-        "total_stars": "106026",
+        "stars_num": 106037,
+        "total_stars": "106037",
         "url": "https://github.com/pytorch/pytorch",
         "source": "topic:deep-learning",
         "created_at": "2016-08-13 13:26",
-        "updated_at": "2026-12-08 13:59"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "opencv/opencv",
         "description": "Open Source Computer Vision Library",
         "language": "C++",
-        "stars_num": 91884,
-        "total_stars": "91884",
+        "stars_num": 91905,
+        "total_stars": "91905",
         "url": "https://github.com/opencv/opencv",
         "source": "topic:deep-learning",
         "created_at": "2012-07-19 17:40",
-        "updated_at": "2026-12-08 13:53"
+        "updated_at": "2026-12-09 01:37"
       },
       {
         "name": "Developer-Y/cs-video-courses",
         "description": "List of Computer Science courses with video lectures.",
         "language": "",
-        "stars_num": 85141,
-        "total_stars": "85141",
+        "stars_num": 85144,
+        "total_stars": "85144",
         "url": "https://github.com/Developer-Y/cs-video-courses",
         "source": "topic:deep-learning",
         "created_at": "2016-10-22 01:02",
-        "updated_at": "2026-12-08 07:50"
+        "updated_at": "2026-12-08 23:52"
       },
       {
         "name": "d2l-ai/d2l-zh",
         "description": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
         "language": "Python",
-        "stars_num": 82943,
-        "total_stars": "82943",
+        "stars_num": 82951,
+        "total_stars": "82951",
         "url": "https://github.com/d2l-ai/d2l-zh",
         "source": "topic:deep-learning",
         "created_at": "2017-08-23 12:40",
-        "updated_at": "2026-12-08 13:35"
+        "updated_at": "2026-12-08 23:16"
       },
       {
         "name": "rohitg00/ai-engineering-from-scratch",
         "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
         "language": "Python",
-        "stars_num": 82101,
-        "total_stars": "82101",
+        "stars_num": 82289,
+        "total_stars": "82289",
         "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
         "source": "topic:deep-learning",
         "created_at": "2026-03-19 02:38",
-        "updated_at": "2026-12-08 13:56"
+        "updated_at": "2026-12-09 01:43"
       },
       {
         "name": "dair-ai/Prompt-Engineering-Guide",
         "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
         "language": "MDX",
-        "stars_num": 80640,
-        "total_stars": "80640",
+        "stars_num": 80648,
+        "total_stars": "80648",
         "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
         "source": "topic:deep-learning",
         "created_at": "2022-12-17 00:04",
-        "updated_at": "2026-12-08 13:35"
+        "updated_at": "2026-12-09 00:42"
       }
     ],
     "devops": [
@@ -822,111 +806,111 @@
         "name": "trimstray/the-book-of-secret-knowledge",
         "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
         "language": "",
-        "stars_num": 264410,
-        "total_stars": "264410",
+        "stars_num": 264536,
+        "total_stars": "264536",
         "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
         "source": "topic:devops",
         "created_at": "2018-06-23 18:43",
-        "updated_at": "2026-12-08 13:54"
+        "updated_at": "2026-12-09 01:47"
       },
       {
         "name": "bregman-arie/devops-exercises",
         "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
         "language": "Python",
-        "stars_num": 87092,
-        "total_stars": "87092",
+        "stars_num": 87099,
+        "total_stars": "87099",
         "url": "https://github.com/bregman-arie/devops-exercises",
         "source": "topic:devops",
         "created_at": "2019-10-04 01:31",
-        "updated_at": "2026-12-08 12:21"
+        "updated_at": "2026-12-09 01:26"
       },
       {
         "name": "netdata/netdata",
         "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
         "language": "Go",
-        "stars_num": 81822,
-        "total_stars": "81822",
+        "stars_num": 81829,
+        "total_stars": "81829",
         "url": "https://github.com/netdata/netdata",
         "source": "topic:devops",
         "created_at": "2013-06-18 02:39",
-        "updated_at": "2026-12-08 13:10"
+        "updated_at": "2026-12-09 01:43"
       },
       {
         "name": "binhnguyennus/awesome-scalability",
         "description": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems",
         "language": "",
-        "stars_num": 76299,
-        "total_stars": "76299",
+        "stars_num": 76308,
+        "total_stars": "76308",
         "url": "https://github.com/binhnguyennus/awesome-scalability",
         "source": "topic:devops",
         "created_at": "2017-12-27 11:46",
-        "updated_at": "2026-12-08 12:42"
+        "updated_at": "2026-12-09 00:54"
       },
       {
         "name": "nektos/act",
         "description": "Run your GitHub Actions locally 🚀",
         "language": "Go",
-        "stars_num": 72902,
-        "total_stars": "72902",
+        "stars_num": 72907,
+        "total_stars": "72907",
         "url": "https://github.com/nektos/act",
         "source": "topic:devops",
         "created_at": "2019-01-03 03:53",
-        "updated_at": "2026-12-08 11:16"
+        "updated_at": "2026-12-08 23:28"
       },
       {
         "name": "go-gitea/gitea",
         "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
         "language": "Go",
-        "stars_num": 59533,
-        "total_stars": "59533",
+        "stars_num": 59544,
+        "total_stars": "59544",
         "url": "https://github.com/go-gitea/gitea",
         "source": "topic:devops",
         "created_at": "2016-11-01 10:13",
-        "updated_at": "2026-12-08 12:46"
+        "updated_at": "2026-12-09 00:11"
       },
       {
         "name": "getsentry/sentry",
         "description": "Developer-first error tracking and performance monitoring",
         "language": "Python",
-        "stars_num": 45954,
-        "total_stars": "45954",
+        "stars_num": 45956,
+        "total_stars": "45956",
         "url": "https://github.com/getsentry/sentry",
         "source": "topic:devops",
         "created_at": "2010-08-31 06:06",
-        "updated_at": "2026-12-08 12:19"
+        "updated_at": "2026-12-09 01:38"
       },
       {
         "name": "Kong/kong",
         "description": "🦍 The API and AI Gateway",
         "language": "Lua",
-        "stars_num": 44463,
-        "total_stars": "44463",
+        "stars_num": 44469,
+        "total_stars": "44469",
         "url": "https://github.com/Kong/kong",
         "source": "topic:devops",
         "created_at": "2014-11-18 07:56",
-        "updated_at": "2026-12-08 12:40"
+        "updated_at": "2026-12-09 00:40"
       },
       {
         "name": "Dokploy/dokploy",
         "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
         "language": "TypeScript",
-        "stars_num": 38949,
-        "total_stars": "38949",
+        "stars_num": 38960,
+        "total_stars": "38960",
         "url": "https://github.com/Dokploy/dokploy",
         "source": "topic:devops",
         "created_at": "2024-04-19 15:49",
-        "updated_at": "2026-12-08 13:10"
+        "updated_at": "2026-12-09 00:35"
       },
       {
         "name": "httpie/cli",
         "description": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
         "language": "Python",
-        "stars_num": 38828,
-        "total_stars": "38828",
+        "stars_num": 38830,
+        "total_stars": "38830",
         "url": "https://github.com/httpie/cli",
         "source": "topic:devops",
         "created_at": "2012-02-25 20:39",
-        "updated_at": "2026-12-07 14:58"
+        "updated_at": "2026-12-09 00:29"
       }
     ],
     "docker": [
@@ -934,111 +918,111 @@
         "name": "Stirling-Tools/Stirling-PDF",
         "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
         "language": "TypeScript",
-        "stars_num": 98354,
-        "total_stars": "98354",
+        "stars_num": 98412,
+        "total_stars": "98412",
         "url": "https://github.com/Stirling-Tools/Stirling-PDF",
         "source": "topic:docker",
         "created_at": "2023-01-28 02:22",
-        "updated_at": "2026-12-08 13:16"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "louislam/uptime-kuma",
         "description": "A fancy self-hosted monitoring tool",
         "language": "JavaScript",
-        "stars_num": 95333,
-        "total_stars": "95333",
+        "stars_num": 95353,
+        "total_stars": "95353",
         "url": "https://github.com/louislam/uptime-kuma",
         "source": "topic:docker",
         "created_at": "2021-07-03 09:02",
-        "updated_at": "2026-12-08 13:53"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "bregman-arie/devops-exercises",
         "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
         "language": "Python",
-        "stars_num": 87092,
-        "total_stars": "87092",
+        "stars_num": 87099,
+        "total_stars": "87099",
         "url": "https://github.com/bregman-arie/devops-exercises",
         "source": "topic:docker",
         "created_at": "2019-10-04 01:31",
-        "updated_at": "2026-12-08 12:21"
+        "updated_at": "2026-12-09 01:26"
       },
       {
         "name": "macrozheng/mall",
         "description": "mall项目是一套电商系统，包括前台商城系统及后台管理系统，基于Spring Boot+MyBatis实现，采用Docker容器化部署。 前台商城系统包含首页门户、商品推荐、商品搜索、商品展示、购物车、订单流程、会员中心、客户服务、帮助中心等模块。 后台管理系统包含商品管理、订单管理、会员管理、促销管理、运营管理、内容管理、统计报表、财务管理、权限管理、设置等模块。",
         "language": "Java",
-        "stars_num": 85101,
-        "total_stars": "85101",
+        "stars_num": 85103,
+        "total_stars": "85103",
         "url": "https://github.com/macrozheng/mall",
         "source": "topic:docker",
         "created_at": "2018-04-04 09:11",
-        "updated_at": "2026-12-08 12:50"
+        "updated_at": "2026-12-09 01:32"
       },
       {
         "name": "netdata/netdata",
         "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
         "language": "Go",
-        "stars_num": 81822,
-        "total_stars": "81822",
+        "stars_num": 81829,
+        "total_stars": "81829",
         "url": "https://github.com/netdata/netdata",
         "source": "topic:docker",
         "created_at": "2013-06-18 02:39",
-        "updated_at": "2026-12-08 13:10"
+        "updated_at": "2026-12-09 01:43"
       },
       {
         "name": "moby/moby",
         "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
         "language": "Go",
-        "stars_num": 72379,
-        "total_stars": "72379",
+        "stars_num": 72381,
+        "total_stars": "72381",
         "url": "https://github.com/moby/moby",
         "source": "topic:docker",
         "created_at": "2013-01-19 02:10",
-        "updated_at": "2026-12-08 13:15"
+        "updated_at": "2026-12-08 19:36"
       },
       {
         "name": "dani-garcia/vaultwarden",
         "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
         "language": "Rust",
-        "stars_num": 72267,
-        "total_stars": "72267",
+        "stars_num": 72298,
+        "total_stars": "72298",
         "url": "https://github.com/dani-garcia/vaultwarden",
         "source": "topic:docker",
         "created_at": "2018-02-18 06:40",
-        "updated_at": "2026-12-08 13:51"
+        "updated_at": "2026-12-09 01:39"
       },
       {
         "name": "coollabsio/coolify",
         "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
         "language": "PHP",
-        "stars_num": 68032,
-        "total_stars": "68032",
+        "stars_num": 68064,
+        "total_stars": "68064",
         "url": "https://github.com/coollabsio/coolify",
         "source": "topic:docker",
         "created_at": "2021-01-26 04:54",
-        "updated_at": "2026-12-08 13:33"
+        "updated_at": "2026-12-09 01:49"
       },
       {
         "name": "traefik/traefik",
         "description": "The Cloud Native Application Proxy",
         "language": "Go",
-        "stars_num": 66042,
-        "total_stars": "66042",
+        "stars_num": 66059,
+        "total_stars": "66059",
         "url": "https://github.com/traefik/traefik",
         "source": "topic:docker",
         "created_at": "2015-09-14 03:04",
-        "updated_at": "2026-12-08 10:54"
+        "updated_at": "2026-12-09 01:40"
       },
       {
         "name": "usememos/memos",
         "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
         "language": "TypeScript",
-        "stars_num": 64942,
-        "total_stars": "64942",
+        "stars_num": 64964,
+        "total_stars": "64964",
         "url": "https://github.com/usememos/memos",
         "source": "topic:docker",
         "created_at": "2021-12-08 23:30",
-        "updated_at": "2026-12-08 13:56"
+        "updated_at": "2026-12-09 01:38"
       }
     ],
     "kubernetes": [
@@ -1046,115 +1030,124 @@
         "name": "kubernetes/kubernetes",
         "description": "Production-Grade Container Scheduling and Management",
         "language": "Go",
-        "stars_num": 128990,
-        "total_stars": "128990",
+        "stars_num": 128995,
+        "total_stars": "128995",
         "url": "https://github.com/kubernetes/kubernetes",
         "source": "topic:kubernetes",
         "created_at": "2014-06-07 06:56",
-        "updated_at": "2026-12-08 12:45"
+        "updated_at": "2026-12-09 01:50"
       },
       {
         "name": "bregman-arie/devops-exercises",
         "description": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualization. DevOps Interview Questions",
         "language": "Python",
-        "stars_num": 87092,
-        "total_stars": "87092",
+        "stars_num": 87099,
+        "total_stars": "87099",
         "url": "https://github.com/bregman-arie/devops-exercises",
         "source": "topic:kubernetes",
         "created_at": "2019-10-04 01:31",
-        "updated_at": "2026-12-08 12:21"
+        "updated_at": "2026-12-09 01:26"
       },
       {
         "name": "netdata/netdata",
         "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
         "language": "Go",
-        "stars_num": 81822,
-        "total_stars": "81822",
+        "stars_num": 81829,
+        "total_stars": "81829",
         "url": "https://github.com/netdata/netdata",
         "source": "topic:kubernetes",
         "created_at": "2013-06-18 02:39",
-        "updated_at": "2026-12-08 13:10"
+        "updated_at": "2026-12-09 01:43"
       },
       {
         "name": "traefik/traefik",
         "description": "The Cloud Native Application Proxy",
         "language": "Go",
-        "stars_num": 66042,
-        "total_stars": "66042",
+        "stars_num": 66059,
+        "total_stars": "66059",
         "url": "https://github.com/traefik/traefik",
         "source": "topic:kubernetes",
         "created_at": "2015-09-14 03:04",
-        "updated_at": "2026-12-08 10:54"
+        "updated_at": "2026-12-09 01:40"
       },
       {
         "name": "minio/minio",
         "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.",
         "language": "Go",
-        "stars_num": 61310,
-        "total_stars": "61310",
+        "stars_num": 61308,
+        "total_stars": "61308",
         "url": "https://github.com/minio/minio",
         "source": "topic:kubernetes",
         "created_at": "2015-01-15 03:23",
-        "updated_at": "2026-12-08 11:33"
+        "updated_at": "2026-12-08 23:59"
       },
       {
         "name": "etcd-io/etcd",
         "description": "Distributed reliable key-value store for the most critical data of a distributed system",
         "language": "Go",
-        "stars_num": 52712,
-        "total_stars": "52712",
+        "stars_num": 52713,
+        "total_stars": "52713",
         "url": "https://github.com/etcd-io/etcd",
         "source": "topic:kubernetes",
         "created_at": "2013-07-07 05:57",
-        "updated_at": "2026-12-08 05:34"
+        "updated_at": "2026-12-09 00:46"
       },
       {
         "name": "GitHubDaily/GitHubDaily",
         "description": "坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",
         "language": "",
-        "stars_num": 48646,
-        "total_stars": "48646",
+        "stars_num": 48653,
+        "total_stars": "48653",
         "url": "https://github.com/GitHubDaily/GitHubDaily",
         "source": "topic:kubernetes",
         "created_at": "2018-12-30 21:56",
-        "updated_at": "2026-12-08 13:27"
+        "updated_at": "2026-12-08 23:45"
       },
       {
         "name": "gogs/gogs",
         "description": "The painless way to host your own Git service",
         "language": "Go",
-        "stars_num": 48036,
-        "total_stars": "48036",
+        "stars_num": 48040,
+        "total_stars": "48040",
         "url": "https://github.com/gogs/gogs",
         "source": "topic:kubernetes",
         "created_at": "2014-02-12 09:57",
-        "updated_at": "2026-12-08 06:30"
+        "updated_at": "2026-12-08 22:26"
       },
       {
         "name": "LeCoupa/awesome-cheatsheets",
         "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
         "language": "JavaScript",
-        "stars_num": 46750,
-        "total_stars": "46750",
+        "stars_num": 46755,
+        "total_stars": "46755",
         "url": "https://github.com/LeCoupa/awesome-cheatsheets",
         "source": "topic:kubernetes",
         "created_at": "2017-11-09 10:47",
-        "updated_at": "2026-12-08 11:49"
+        "updated_at": "2026-12-09 00:22"
       },
       {
         "name": "Kong/kong",
         "description": "🦍 The API and AI Gateway",
         "language": "Lua",
-        "stars_num": 44463,
-        "total_stars": "44463",
+        "stars_num": 44469,
+        "total_stars": "44469",
         "url": "https://github.com/Kong/kong",
         "source": "topic:kubernetes",
         "created_at": "2014-11-18 07:56",
-        "updated_at": "2026-12-08 12:40"
+        "updated_at": "2026-12-09 00:40"
       }
     ]
   },
   "releases": [
+    {
+      "name": "langchain-ai/langchain langchain==1.5.3.dev2",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain==1.5.2\n\nrelease(langchain): 1.5.3.dev2\nMerge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native\nMerge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools\nMerge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-only\nMerge byhow/langchain/tool-search-2-embeddings into byhow/langchain/tool-search-3-dispatch\nMerge byhow/langchain/tool-search-1-core into byhow/langchain/",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2",
+      "published_at": "2026-12-08 23:52",
+      "tag": "langchain==1.5.3.dev2",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain-openai==1.8.8",
       "repo": "langchain-ai/langchain",
@@ -1171,15 +1164,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
       "published_at": "2026-12-07 10:05",
       "tag": "langchain-core==1.9.2",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain==1.5.3.dev1",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain==1.5.2\n\nrelease(langchain): 1.5.3.dev1\nrelease(langchain): 1.6.0a1\nrefactor(langchain): drop loading=\"auto\" from tool search\nMerge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native\nMerge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools\nMerge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-only\nMerge byhow/langchain/tool-search-2-embeddings into byhow/langchain",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
-      "published_at": "2026-12-05 05:43",
-      "tag": "langchain==1.5.3.dev1",
       "source": "release"
     },
     {
@@ -1237,30 +1221,30 @@
       "source": "release"
     },
     {
+      "name": "n8n-io/n8n n8n@3.6.0",
+      "repo": "n8n-io/n8n",
+      "description": "# [3.6.0](https://github.com/n8n-io/n8n/compare/n8n@3.5.0...n8n@3.6.0) (2026-12-08)\n\n\n### Bug Fixes\n\n* **AI Agent Node:** Fix chat memory save after human-in-the-loop approval ([#45781](https://github.com/n8n-io/n8n/issues/45781)) ([6f6c543](https://github.com/n8n-io/n8n/commit/6f6c543b51f6db5859cc4283b8ab243e74697c92))\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46032](https://github.com/n8n-io/n8n/issues/46032)) ([6ef994a](https://github.com/n8n-io/n",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
+      "published_at": "2026-12-08 18:16",
+      "tag": "n8n@3.6.0",
+      "source": "release"
+    },
+    {
+      "name": "n8n-io/n8n beta",
+      "repo": "n8n-io/n8n",
+      "description": "# [3.6.0](https://github.com/n8n-io/n8n/compare/n8n@3.5.0...n8n@3.6.0) (2026-12-08)\n\n\n### Bug Fixes\n\n* **AI Agent Node:** Fix chat memory save after human-in-the-loop approval ([#45781](https://github.com/n8n-io/n8n/issues/45781)) ([6f6c543](https://github.com/n8n-io/n8n/commit/6f6c543b51f6db5859cc4283b8ab243e74697c92))\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46032](https://github.com/n8n-io/n8n/issues/46032)) ([6ef994a](https://github.com/n8n-io/n",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
+      "published_at": "2026-12-08 18:16",
+      "tag": "beta",
+      "source": "release"
+    },
+    {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
       "description": "## [2.50.8](https://github.com/n8n-io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Check move permissions when a project is deleted with a transfer target ([#46364](https://github.com/n8n-io/n8n/issues/46364)) ([0f655e8](https://github.com/n8n-io/n8n/commit/0f655e88630cd28df2164256279350cb2cea4373))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46476](https://github.com/n8n-io/n8n/issues/46476)) ([e406fd1](https://github.com/n",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
       "published_at": "2026-12-07 16:20",
       "tag": "v2",
-      "source": "release"
-    },
-    {
-      "name": "n8n-io/n8n stable",
-      "repo": "n8n-io/n8n",
-      "description": "## [3.4.5](https://github.com/n8n-io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Count only declared outputs for Always Output Data ([#46362](https://github.com/n8n-io/n8n/issues/46362)) ([c1f8127](https://github.com/n8n-io/n8n/commit/c1f8127143cd027b872bb5f403392590d860c7d7))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46475](https://github.com/n8n-io/n8n/issues/46475)) ([1cd6e40](https://github.com/n8n-io/n8n/commit/1cd6e40",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-07 16:19",
-      "tag": "stable",
-      "source": "release"
-    },
-    {
-      "name": "n8n-io/n8n n8n@3.4.5",
-      "repo": "n8n-io/n8n",
-      "description": "## [3.4.5](https://github.com/n8n-io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Count only declared outputs for Always Output Data ([#46362](https://github.com/n8n-io/n8n/issues/46362)) ([c1f8127](https://github.com/n8n-io/n8n/commit/c1f8127143cd027b872bb5f403392590d860c7d7))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46475](https://github.com/n8n-io/n8n/issues/46475)) ([1cd6e40](https://github.com/n8n-io/n8n/commit/1cd6e40",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5",
-      "published_at": "2026-12-07 16:19",
-      "tag": "n8n@3.4.5",
       "source": "release"
     },
     {
@@ -1296,67 +1280,78 @@
       "name": "langchain-ai/langchain",
       "description": "The agent engineering platform.",
       "language": "Python",
-      "stars_num": 150501,
-      "total_stars": "150501",
+      "stars_num": 150532,
+      "total_stars": "150532",
       "url": "https://github.com/langchain-ai/langchain",
       "source": "org:langchain-ai",
       "org": "langchain-ai",
-      "updated_at": "2026-12-08 13:57"
+      "updated_at": "2026-12-09 01:50"
     },
     {
       "name": "langchain-ai/langgraph",
       "description": "Build resilient agents.",
       "language": "Python",
-      "stars_num": 45976,
-      "total_stars": "45976",
+      "stars_num": 46002,
+      "total_stars": "46002",
       "url": "https://github.com/langchain-ai/langgraph",
       "source": "org:langchain-ai",
       "org": "langchain-ai",
-      "updated_at": "2026-12-08 13:50"
+      "updated_at": "2026-12-09 01:48"
     },
     {
-      "name": "langchain-ai/langchainjs",
-      "description": "The agent engineering platform",
+      "name": "langchain-ai/openwiki",
+      "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
       "language": "TypeScript",
-      "stars_num": 18389,
-      "total_stars": "18389",
-      "url": "https://github.com/langchain-ai/langchainjs",
+      "stars_num": 18297,
+      "total_stars": "18297",
+      "url": "https://github.com/langchain-ai/openwiki",
       "source": "org:langchain-ai",
       "org": "langchain-ai",
-      "updated_at": "2026-12-08 13:14"
+      "updated_at": "2026-12-09 01:39"
     },
     {
       "name": "langchain-ai/rag-from-scratch",
       "description": "",
       "language": "Jupyter Notebook",
-      "stars_num": 10238,
-      "total_stars": "10238",
+      "stars_num": 10260,
+      "total_stars": "10260",
       "url": "https://github.com/langchain-ai/rag-from-scratch",
       "source": "org:langchain-ai",
       "org": "langchain-ai",
-      "updated_at": "2026-12-08 13:05"
+      "updated_at": "2026-12-09 01:47"
     },
     {
-      "name": "langchain-ai/design-agent",
-      "description": "Open-source design agent: on-brand stills, decks, diagrams, charts and motion graphics from a chat thread, built on Deep Agents.",
-      "language": "JavaScript",
-      "stars_num": 808,
-      "total_stars": "808",
-      "url": "https://github.com/langchain-ai/design-agent",
+      "name": "langchain-ai/langsmith-agent-lifecycle-workshop",
+      "description": "Workshop series teaching the AI Engineering Lifecycle using LangChain, LangGraph, and LangSmith",
+      "language": "Python",
+      "stars_num": 58,
+      "total_stars": "58",
+      "url": "https://github.com/langchain-ai/langsmith-agent-lifecycle-workshop",
       "source": "org:langchain-ai",
       "org": "langchain-ai",
-      "updated_at": "2026-12-08 13:58"
+      "updated_at": "2026-12-09 01:49"
     },
     {
       "name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars_num": 162608,
-      "total_stars": "162608",
+      "stars_num": 162656,
+      "total_stars": "162656",
       "url": "https://github.com/langgenius/dify",
       "source": "org:langgenius",
       "org": "langgenius",
-      "updated_at": "2026-12-08 13:18"
+      "updated_at": "2026-12-09 01:45"
+    },
+    {
+      "name": "langgenius/dify-sandbox",
+      "description": "A lightweight, fast, and secure code execution environment that supports multiple programming languages",
+      "language": "Go",
+      "stars_num": 1282,
+      "total_stars": "1282",
+      "url": "https://github.com/langgenius/dify-sandbox",
+      "source": "org:langgenius",
+      "org": "langgenius",
+      "updated_at": "2026-12-08 22:28"
     },
     {
       "name": "langgenius/dify-official-plugins",
@@ -1370,81 +1365,70 @@
       "updated_at": "2026-12-08 12:42"
     },
     {
-      "name": "langgenius/dify-plugins",
-      "description": "All Dify Plugins listed in Dify Marketplace, plus illustrated plugin examples.",
-      "language": "Python",
-      "stars_num": 566,
-      "total_stars": "566",
-      "url": "https://github.com/langgenius/dify-plugins",
+      "name": "langgenius/dify-docs",
+      "description": "",
+      "language": "MDX",
+      "stars_num": 183,
+      "total_stars": "183",
+      "url": "https://github.com/langgenius/dify-docs",
       "source": "org:langgenius",
       "org": "langgenius",
-      "updated_at": "2026-12-07 11:20"
+      "updated_at": "2026-12-08 22:27"
     },
     {
       "name": "langgenius/mosoo",
       "description": "Open-source managed runtime for OpenAI Codex, Claude Agent SDK, OpenCode, and Pi Agent. Run coding agents through one Agents API with isolated cloud sandboxes, durable sessions, tool streaming, and managed files.",
       "language": "TypeScript",
-      "stars_num": 168,
-      "total_stars": "168",
+      "stars_num": 169,
+      "total_stars": "169",
       "url": "https://github.com/langgenius/mosoo",
       "source": "org:langgenius",
       "org": "langgenius",
-      "updated_at": "2026-12-07 17:34"
-    },
-    {
-      "name": "langgenius/graphon",
-      "description": "Graphon is a Python graph execution engine for agentic AI workflows.",
-      "language": "Python",
-      "stars_num": 92,
-      "total_stars": "92",
-      "url": "https://github.com/langgenius/graphon",
-      "source": "org:langgenius",
-      "org": "langgenius",
-      "updated_at": "2026-12-07 11:37"
+      "updated_at": "2026-12-08 15:22"
     },
     {
       "name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
-      "stars_num": 189541,
-      "total_stars": "189541",
+      "stars_num": 189610,
+      "total_stars": "189610",
       "url": "https://github.com/ollama/ollama",
       "source": "org:ollama",
       "org": "ollama",
-      "updated_at": "2026-12-08 13:57"
+      "updated_at": "2026-12-09 01:50"
     },
     {
       "name": "ollama/ollama-python",
       "description": "Ollama Python library",
       "language": "Python",
-      "stars_num": 10777,
-      "total_stars": "10777",
+      "stars_num": 10778,
+      "total_stars": "10778",
       "url": "https://github.com/ollama/ollama-python",
       "source": "org:ollama",
       "org": "ollama",
-      "updated_at": "2026-12-08 13:49"
+      "updated_at": "2026-12-09 01:36"
     },
     {
       "name": "ollama/ollama-js",
       "description": "Ollama JavaScript library",
       "language": "TypeScript",
-      "stars_num": 4433,
-      "total_stars": "4433",
+      "stars_num": 4434,
+      "total_stars": "4434",
       "url": "https://github.com/ollama/ollama-js",
       "source": "org:ollama",
       "org": "ollama",
-      "updated_at": "2026-12-08 04:28"
+      "updated_at": "2026-12-08 19:05"
     },
     {
       "name": "ollama/ollama-vscode",
       "description": "Official Ollama Extension for VS Code",
       "language": "JavaScript",
-      "stars_num": 84,
-      "total_stars": "84",
+      "stars_num": 85,
+      "total_stars": "85",
       "url": "https://github.com/ollama/ollama-vscode",
       "source": "org:ollama",
       "org": "ollama",
-      "updated_at": "2026-12-07 10:31"
+      "updated_at": "2026-12-08 14:19"
     },
     {
       "name": "ollama/ollama-claude-mod",
@@ -1461,166 +1445,166 @@
       "name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stars_num": 213435,
-      "total_stars": "213435",
+      "stars_num": 213513,
+      "total_stars": "213513",
       "url": "https://github.com/n8n-io/n8n",
       "source": "org:n8n-io",
       "org": "n8n-io",
-      "updated_at": "2026-12-08 13:44"
+      "updated_at": "2026-12-09 01:50"
     },
     {
       "name": "n8n-io/self-hosted-ai-starter-kit",
       "description": "The Self-hosted AI Starter Kit is an open-source template that quickly sets up a local AI environment. Curated by n8n, it provides essential tools for creating secure, self-hosted AI workflows.",
       "language": "",
-      "stars_num": 15432,
-      "total_stars": "15432",
+      "stars_num": 15434,
+      "total_stars": "15434",
       "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
       "source": "org:n8n-io",
       "org": "n8n-io",
-      "updated_at": "2026-12-08 12:29"
+      "updated_at": "2026-12-08 22:33"
     },
     {
       "name": "n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars_num": 7128,
-      "total_stars": "7128",
+      "stars_num": 7183,
+      "total_stars": "7183",
       "url": "https://github.com/n8n-io/nod",
       "source": "org:n8n-io",
       "org": "n8n-io",
-      "updated_at": "2026-12-08 13:53"
-    },
-    {
-      "name": "n8n-io/n8n-docs",
-      "description": "Documentation for n8n, a fair-code licensed automation tool with a free community edition and powerful enterprise options. Build AI functionality into your workflows.",
-      "language": "",
-      "stars_num": 1879,
-      "total_stars": "1879",
-      "url": "https://github.com/n8n-io/n8n-docs",
-      "source": "org:n8n-io",
-      "org": "n8n-io",
-      "updated_at": "2026-12-08 12:29"
+      "updated_at": "2026-12-09 01:15"
     },
     {
       "name": "n8n-io/n8n-hosting",
       "description": "Example of self-hosting n8n in various environments like docker, kubernetes, etc.",
       "language": "Shell",
-      "stars_num": 1782,
-      "total_stars": "1782",
+      "stars_num": 1783,
+      "total_stars": "1783",
       "url": "https://github.com/n8n-io/n8n-hosting",
       "source": "org:n8n-io",
       "org": "n8n-io",
-      "updated_at": "2026-12-08 12:29"
+      "updated_at": "2026-12-08 22:32"
+    },
+    {
+      "name": "n8n-io/n8n-docker-caddy",
+      "description": "Get up and running with n8n on DigitalOcean",
+      "language": "",
+      "stars_num": 135,
+      "total_stars": "135",
+      "url": "https://github.com/n8n-io/n8n-docker-caddy",
+      "source": "org:n8n-io",
+      "org": "n8n-io",
+      "updated_at": "2026-12-09 01:26"
     },
     {
       "name": "openai/codex",
       "description": "Lightweight coding agent that runs in your terminal",
       "language": "Rust",
-      "stars_num": 137576,
-      "total_stars": "137576",
+      "stars_num": 137643,
+      "total_stars": "137643",
       "url": "https://github.com/openai/codex",
       "source": "org:openai",
       "org": "openai",
-      "updated_at": "2026-12-08 13:57"
+      "updated_at": "2026-12-09 01:39"
     },
     {
-      "name": "openai/skills",
-      "description": "Skills Catalog for Codex",
+      "name": "openai/swarm",
+      "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
       "language": "Python",
-      "stars_num": 29374,
-      "total_stars": "29374",
-      "url": "https://github.com/openai/skills",
+      "stars_num": 22242,
+      "total_stars": "22242",
+      "url": "https://github.com/openai/swarm",
       "source": "org:openai",
       "org": "openai",
-      "updated_at": "2026-12-08 13:55"
+      "updated_at": "2026-12-09 01:48"
     },
     {
-      "name": "openai/tiktoken",
-      "description": "tiktoken is a fast BPE tokeniser for use with OpenAI's models.",
+      "name": "openai/evals",
+      "description": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
       "language": "Python",
-      "stars_num": 19799,
-      "total_stars": "19799",
-      "url": "https://github.com/openai/tiktoken",
+      "stars_num": 19855,
+      "total_stars": "19855",
+      "url": "https://github.com/openai/evals",
       "source": "org:openai",
       "org": "openai",
-      "updated_at": "2026-12-08 13:57"
-    },
-    {
-      "name": "openai/openai-cs-agents-demo",
-      "description": "Demo of a customer service use case implemented with the OpenAI Agents SDK",
-      "language": "Python",
-      "stars_num": 6636,
-      "total_stars": "6636",
-      "url": "https://github.com/openai/openai-cs-agents-demo",
-      "source": "org:openai",
-      "org": "openai",
-      "updated_at": "2026-12-08 13:58"
+      "updated_at": "2026-12-09 01:43"
     },
     {
       "name": "openai/mcpfs",
       "description": "MCP Filesystem Tools",
       "language": "Rust",
-      "stars_num": 3051,
-      "total_stars": "3051",
+      "stars_num": 3157,
+      "total_stars": "3157",
       "url": "https://github.com/openai/mcpfs",
       "source": "org:openai",
       "org": "openai",
-      "updated_at": "2026-12-08 13:55"
+      "updated_at": "2026-12-09 01:49"
+    },
+    {
+      "name": "openai/openai-guardrails-python",
+      "description": "OpenAI Guardrails - Python",
+      "language": "Python",
+      "stars_num": 277,
+      "total_stars": "277",
+      "url": "https://github.com/openai/openai-guardrails-python",
+      "source": "org:openai",
+      "org": "openai",
+      "updated_at": "2026-12-09 01:44"
     },
     {
       "name": "anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars_num": 205617,
-      "total_stars": "205617",
+      "stars_num": 205826,
+      "total_stars": "205826",
       "url": "https://github.com/anthropics/skills",
       "source": "org:anthropics",
       "org": "anthropics",
-      "updated_at": "2026-12-08 13:58"
+      "updated_at": "2026-12-09 01:50"
     },
     {
       "name": "anthropics/claude-code",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "language": "TypeScript",
-      "stars_num": 158463,
-      "total_stars": "158463",
+      "stars_num": 158508,
+      "total_stars": "158508",
       "url": "https://github.com/anthropics/claude-code",
       "source": "org:anthropics",
       "org": "anthropics",
-      "updated_at": "2026-12-08 13:51"
+      "updated_at": "2026-12-09 01:41"
     },
     {
-      "name": "anthropics/financial-services",
-      "description": "",
+      "name": "anthropics/claude-plugins-official",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
       "language": "Python",
-      "stars_num": 41738,
-      "total_stars": "41738",
-      "url": "https://github.com/anthropics/financial-services",
+      "stars_num": 49426,
+      "total_stars": "49426",
+      "url": "https://github.com/anthropics/claude-plugins-official",
       "source": "org:anthropics",
       "org": "anthropics",
-      "updated_at": "2026-12-08 13:55"
+      "updated_at": "2026-12-09 01:38"
     },
     {
-      "name": "anthropics/claude-quickstarts",
-      "description": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-      "language": "Python",
-      "stars_num": 22194,
-      "total_stars": "22194",
-      "url": "https://github.com/anthropics/claude-quickstarts",
-      "source": "org:anthropics",
-      "org": "anthropics",
-      "updated_at": "2026-12-08 13:54"
-    },
-    {
-      "name": "anthropics/oss-scanner",
+      "name": "anthropics/formal-math",
       "description": "",
-      "language": "Dockerfile",
-      "stars_num": 1928,
-      "total_stars": "1928",
-      "url": "https://github.com/anthropics/oss-scanner",
+      "language": "Lean",
+      "stars_num": 2297,
+      "total_stars": "2297",
+      "url": "https://github.com/anthropics/formal-math",
       "source": "org:anthropics",
       "org": "anthropics",
-      "updated_at": "2026-12-08 13:58"
+      "updated_at": "2026-12-09 01:47"
+    },
+    {
+      "name": "anthropics/claude-code-base-action",
+      "description": "This repo is a mirror of the contents of base-action in https://github.com/anthropics/claude-code-action.",
+      "language": "TypeScript",
+      "stars_num": 1091,
+      "total_stars": "1091",
+      "url": "https://github.com/anthropics/claude-code-base-action",
+      "source": "org:anthropics",
+      "org": "anthropics",
+      "updated_at": "2026-12-09 01:23"
     }
   ]
 }
