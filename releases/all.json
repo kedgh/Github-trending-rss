@@ -1,8 +1,17 @@
 {
   "title": "Releases",
-  "updated": "2026-12-08 01:58",
+  "updated": "2026-12-08 13:59",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain-openai==1.8.8",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-openai==1.8.7\n\nrelease(openai): 1.8.8 (#42313)\nfix(openai): send `strict: false` on Responses tools when `strict` is unset (#42311)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8",
+      "published_at": "2026-12-08 02:27",
+      "tag": "langchain-openai==1.8.8",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain-core==1.9.2",
       "repo": "langchain-ai/langchain",
@@ -19,15 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
       "published_at": "2026-12-05 05:43",
       "tag": "langchain==1.5.3.dev1",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-openai==1.8.7",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-openai==1.8.6\n\nrelease(openai): 1.8.7 (#42275)\nfix(openai): bound stream open wait with `stream_chunk_timeout` (#42252)\nrefactor: cleanups after Python 3.10 removal (#41860)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
-      "published_at": "2026-12-05 05:18",
-      "tag": "langchain-openai==1.8.7",
       "source": "release"
     },
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.9",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Retire experimental.cachedNavigations: #103017\n- Accept bundler-specific config in Request Insights dev server discovery: #103007\n- Avoid another next/image preload for an already-loaded candidate: #102874\n\n### Misc Changes\n\n- [turbopack] Shrink SourceMaps::try_map_async futures: #102922\n- turbo-tasks: move cold generic failure paths out of line to reduce binary size: #103011\n- docs: document experimental.turbopackSeedCacheFromWorktree: #102869\n- Humanize the Request Insights",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.9",
+      "published_at": "2026-12-08 07:48",
+      "tag": "v16.6.0-canary.9",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.8",
       "repo": "vercel/next.js",
       "description": "### Misc Changes\n\n- docs: Inspect React components with agent-browser: #102990\n- evals: Accept the per-link prefetch alias in the project eval: #102993\n- Revert \"Turbopack: tree-shake imports re-exported through local export lists\" (#102777, #102776): #102989\n\n### Credits \n\nHuge thanks to @aurorascharff and @mischnic for helping!",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.7",
       "published_at": "2026-12-08 00:04",
       "tag": "v16.6.0-canary.7",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.6",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Explain missing default exports in metadata image routes: #102835\n\n### Credits \n\nHuge thanks to @aurorascharff for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.6",
-      "published_at": "2026-12-07 07:43",
-      "tag": "v16.6.0-canary.6",
       "source": "release"
     }
   ]
