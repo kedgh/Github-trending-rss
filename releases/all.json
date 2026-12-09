@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-09 11:06",
+  "updated": "2026-12-10 03:45",
   "count": 15,
   "items": [
     {
@@ -13,21 +13,21 @@
       "source": "release"
     },
     {
+      "name": "langchain-ai/langchain langchain-core==1.9.3",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-core==1.9.2\n\nrelease(core): 1.9.3 (#42369)\ndocs(core): mark finish-signal APIs as added in `langchain-core` 1.9.3 (#42364)\nfeat(core): raise `IncompleteStreamError` when a stream ends without a finish signal (#42321)\nfix(core): keep cancel message when ending cancelled `agenerate` runs (#42312)\nfix(core): forward image `detail` in `convert_to_openai_image_block` (#42290)\nfeat(core): accept a single message as model input (#42301)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
+      "published_at": "2026-12-10 03:30",
+      "tag": "langchain-core==1.9.3",
+      "source": "release"
+    },
+    {
       "name": "langchain-ai/langchain langchain==1.5.3.dev2",
       "repo": "langchain-ai/langchain",
       "description": "Changes since langchain==1.5.2\n\nrelease(langchain): 1.5.3.dev2\nMerge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native\nMerge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools\nMerge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-only\nMerge byhow/langchain/tool-search-2-embeddings into byhow/langchain/tool-search-3-dispatch\nMerge byhow/langchain/tool-search-1-core into byhow/langchain/",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2",
       "published_at": "2026-12-08 23:52",
       "tag": "langchain==1.5.3.dev2",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-openai==1.8.8",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-openai==1.8.7\n\nrelease(openai): 1.8.8 (#42313)\nfix(openai): send `strict: false` on Responses tools when `strict` is unset (#42311)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8",
-      "published_at": "2026-12-08 02:27",
-      "tag": "langchain-openai==1.8.8",
       "source": "release"
     },
     {
@@ -85,30 +85,30 @@
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.6.0",
+      "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "# [3.6.0](https://github.com/n8n-io/n8n/compare/n8n@3.5.0...n8n@3.6.0) (2026-12-08)\n\n\n### Bug Fixes\n\n* **AI Agent Node:** Fix chat memory save after human-in-the-loop approval ([#45781](https://github.com/n8n-io/n8n/issues/45781)) ([6f6c543](https://github.com/n8n-io/n8n/commit/6f6c543b51f6db5859cc4283b8ab243e74697c92))\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46032](https://github.com/n8n-io/n8n/issues/46032)) ([6ef994a](https://github.com/n8n-io/n",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
-      "published_at": "2026-12-08 18:16",
-      "tag": "n8n@3.6.0",
+      "description": "## [3.5.5](https://github.com/n8n-io/n8n/compare/n8n@3.5.4...n8n@3.5.5) (2026-12-09)\n\n\n### Bug Fixes\n\n* **editor:** Collapse resolved rules in the migration report by default ([#46704](https://github.com/n8n-io/n8n/issues/46704)) ([b8b1d2b](https://github.com/n8n-io/n8n/commit/b8b1d2b636d09dd1d0bfa3ce3300ff340ff376d6))\n* **editor:** Leave hidden archived workflows out of migration rule quick filter counts ([#46554](https://github.com/n8n-io/n8n/issues/46554)) ([315e9bc](https://github.com/n8n-io",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+      "published_at": "2026-12-09 16:33",
+      "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n beta",
+      "name": "n8n-io/n8n n8n@3.5.5",
       "repo": "n8n-io/n8n",
-      "description": "# [3.6.0](https://github.com/n8n-io/n8n/compare/n8n@3.5.0...n8n@3.6.0) (2026-12-08)\n\n\n### Bug Fixes\n\n* **AI Agent Node:** Fix chat memory save after human-in-the-loop approval ([#45781](https://github.com/n8n-io/n8n/issues/45781)) ([6f6c543](https://github.com/n8n-io/n8n/commit/6f6c543b51f6db5859cc4283b8ab243e74697c92))\n* **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46032](https://github.com/n8n-io/n8n/issues/46032)) ([6ef994a](https://github.com/n8n-io/n",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
-      "published_at": "2026-12-08 18:16",
-      "tag": "beta",
+      "description": "## [3.5.5](https://github.com/n8n-io/n8n/compare/n8n@3.5.4...n8n@3.5.5) (2026-12-09)\n\n\n### Bug Fixes\n\n* **editor:** Collapse resolved rules in the migration report by default ([#46704](https://github.com/n8n-io/n8n/issues/46704)) ([b8b1d2b](https://github.com/n8n-io/n8n/commit/b8b1d2b636d09dd1d0bfa3ce3300ff340ff376d6))\n* **editor:** Leave hidden archived workflows out of migration rule quick filter counts ([#46554](https://github.com/n8n-io/n8n/issues/46554)) ([315e9bc](https://github.com/n8n-io",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5",
+      "published_at": "2026-12-09 16:33",
+      "tag": "n8n@3.5.5",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n v2",
+      "name": "n8n-io/n8n n8n@1.123.105",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.8](https://github.com/n8n-io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026-12-07)\n\n\n### Bug Fixes\n\n* **core:** Check move permissions when a project is deleted with a transfer target ([#46364](https://github.com/n8n-io/n8n/issues/46364)) ([0f655e8](https://github.com/n8n-io/n8n/commit/0f655e88630cd28df2164256279350cb2cea4373))\n* **core:** Point the Docker deployment notices to the one-line Docker install ([#46476](https://github.com/n8n-io/n8n/issues/46476)) ([e406fd1](https://github.com/n",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-07 16:20",
-      "tag": "v2",
+      "description": "## [1.123.105](https://github.com/n8n-io/n8n/compare/n8n@1.123.104...n8n@1.123.105) (2026-12-09)\n\n\n### Bug Fixes\n\n* Bump mysql2, alasql, brace-expansion, domutils and markdown-it ([#46678](https://github.com/n8n-io/n8n/issues/46678)) ([2deff5b](https://github.com/n8n-io/n8n/commit/2deff5b919db6b84e6ca5db59fb56c0ac3f0901a))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46814?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.105",
+      "published_at": "2026-12-09 16:38",
+      "tag": "n8n@1.123.105",
       "source": "release"
     },
     {
