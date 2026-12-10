@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-10 03:45",
+  "updated": "2026-12-10 20:16",
   "count": 15,
   "items": [
     {
@@ -85,30 +85,39 @@
       "source": "release"
     },
     {
+      "name": "n8n-io/n8n v2",
+      "repo": "n8n-io/n8n",
+      "description": "## [2.50.9](https://github.com/n8n-io/n8n/compare/n8n@2.50.8...n8n@2.50.9) (2026-12-10)\n\n\n### Bug Fixes\n\n* Bump mysql2, alasql, brace-expansion, domutils and markdown-it ([#46677](https://github.com/n8n-io/n8n/issues/46677)) ([c7a93c1](https://github.com/n8n-io/n8n/commit/c7a93c1813ec284123abccbe38f2282b3635a1a1))\n* **core:** Invalidate project-owner cache when global roles change ([#46933](https://github.com/n8n-io/n8n/issues/46933)) ([1b2d22a](https://github.com/n8n-io/n8n/commit/1b2d22af193a0",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
+      "published_at": "2026-12-10 16:11",
+      "tag": "v2",
+      "source": "release"
+    },
+    {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.5.5](https://github.com/n8n-io/n8n/compare/n8n@3.5.4...n8n@3.5.5) (2026-12-09)\n\n\n### Bug Fixes\n\n* **editor:** Collapse resolved rules in the migration report by default ([#46704](https://github.com/n8n-io/n8n/issues/46704)) ([b8b1d2b](https://github.com/n8n-io/n8n/commit/b8b1d2b636d09dd1d0bfa3ce3300ff340ff376d6))\n* **editor:** Leave hidden archived workflows out of migration rule quick filter counts ([#46554](https://github.com/n8n-io/n8n/issues/46554)) ([315e9bc](https://github.com/n8n-io",
+      "description": "## [3.5.6](https://github.com/n8n-io/n8n/compare/n8n@3.5.5...n8n@3.5.6) (2026-12-10)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46984?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubi",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-09 16:33",
+      "published_at": "2026-12-10 16:42",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.5.5",
+      "name": "n8n-io/n8n n8n@3.5.6",
       "repo": "n8n-io/n8n",
-      "description": "## [3.5.5](https://github.com/n8n-io/n8n/compare/n8n@3.5.4...n8n@3.5.5) (2026-12-09)\n\n\n### Bug Fixes\n\n* **editor:** Collapse resolved rules in the migration report by default ([#46704](https://github.com/n8n-io/n8n/issues/46704)) ([b8b1d2b](https://github.com/n8n-io/n8n/commit/b8b1d2b636d09dd1d0bfa3ce3300ff340ff376d6))\n* **editor:** Leave hidden archived workflows out of migration rule quick filter counts ([#46554](https://github.com/n8n-io/n8n/issues/46554)) ([315e9bc](https://github.com/n8n-io",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.5",
-      "published_at": "2026-12-09 16:33",
-      "tag": "n8n@3.5.5",
+      "description": "## [3.5.6](https://github.com/n8n-io/n8n/compare/n8n@3.5.5...n8n@3.5.6) (2026-12-10)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46984?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubi",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.6",
+      "published_at": "2026-12-10 16:42",
+      "tag": "n8n@3.5.6",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@1.123.105",
-      "repo": "n8n-io/n8n",
-      "description": "## [1.123.105](https://github.com/n8n-io/n8n/compare/n8n@1.123.104...n8n@1.123.105) (2026-12-09)\n\n\n### Bug Fixes\n\n* Bump mysql2, alasql, brace-expansion, domutils and markdown-it ([#46678](https://github.com/n8n-io/n8n/issues/46678)) ([2deff5b](https://github.com/n8n-io/n8n/commit/2deff5b919db6b84e6ca5db59fb56c0ac3f0901a))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46814?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.105",
-      "published_at": "2026-12-09 16:38",
-      "tag": "n8n@1.123.105",
+      "name": "vercel/next.js v16.6.0-canary.11",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- docs: add <AgentsOnly> for guidance written for coding agents: #103132\n- Turbopack cache seeding: compare worktree paths by filesystem identity: #103032\n- Make every new segment a scroll target on navigation: #102084\n- Allow loopback IP origins in dev and explain blocked HMR connections: #102896\n- Fix Turbopack lazy dynamic imports owned by Pages Router _app: #103006\n- Don't announce a dev server that loses the lock, and name the process on a busy port: #101903\n- Fix DevTools",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.11",
+      "published_at": "2026-12-10 07:44",
+      "tag": "v16.6.0-canary.11",
       "source": "release"
     },
     {
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.9",
       "published_at": "2026-12-08 07:48",
       "tag": "v16.6.0-canary.9",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.8",
-      "repo": "vercel/next.js",
-      "description": "### Misc Changes\n\n- docs: Inspect React components with agent-browser: #102990\n- evals: Accept the per-link prefetch alias in the project eval: #102993\n- Revert \"Turbopack: tree-shake imports re-exported through local export lists\" (#102777, #102776): #102989\n\n### Credits \n\nHuge thanks to @aurorascharff and @mischnic for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.8",
-      "published_at": "2026-12-08 01:24",
-      "tag": "v16.6.0-canary.8",
       "source": "release"
     }
   ]
