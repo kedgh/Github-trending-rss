@@ -1,8 +1,26 @@
 {
   "title": "Releases",
-  "updated": "2026-12-10 20:16",
+  "updated": "2026-12-11 16:46",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain==1.6.0",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain==1.5.3\n\nrelease(langchain): 1.6.0 (#42378)\nchore(core): bump LangSmith and LangGraph SDK minimums (#42383)\nfeat(langchain): add native tool search mode (#42248)\nfeat(langchain): search tools added per user in `ToolSearchMiddleware` (#42213)\nfeat(langchain): add search-only loading to tool search (#42208)\nfeat(langchain): add dispatch loading to tool search (#42057)\nfeat(langchain): add embedding retriever for tool search (#42056)\nfeat(langchain): add client-side tool sear",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
+      "published_at": "2026-12-11 05:20",
+      "tag": "langchain==1.6.0",
+      "source": "release"
+    },
+    {
+      "name": "langchain-ai/langchain langchain-core==1.9.4",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-core==1.9.3\n\nrelease(core): 1.9.4 (#42386)\nchore(core): bump LangSmith and LangGraph SDK minimums (#42383)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4",
+      "published_at": "2026-12-11 05:01",
+      "tag": "langchain-core==1.9.4",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain==1.5.3",
       "repo": "langchain-ai/langchain",
@@ -13,21 +31,12 @@
       "source": "release"
     },
     {
-      "name": "langchain-ai/langchain langchain-core==1.9.3",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-core==1.9.2\n\nrelease(core): 1.9.3 (#42369)\ndocs(core): mark finish-signal APIs as added in `langchain-core` 1.9.3 (#42364)\nfeat(core): raise `IncompleteStreamError` when a stream ends without a finish signal (#42321)\nfix(core): keep cancel message when ending cancelled `agenerate` runs (#42312)\nfix(core): forward image `detail` in `convert_to_openai_image_block` (#42290)\nfeat(core): accept a single message as model input (#42301)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
-      "published_at": "2026-12-10 03:30",
-      "tag": "langchain-core==1.9.3",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain==1.5.3.dev2",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain==1.5.2\n\nrelease(langchain): 1.5.3.dev2\nMerge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native\nMerge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools\nMerge byhow/langchain/tool-search-3-dispatch into byhow/langchain/tool-search-4-search-only\nMerge byhow/langchain/tool-search-2-embeddings into byhow/langchain/tool-search-3-dispatch\nMerge byhow/langchain/tool-search-1-core into byhow/langchain/",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2",
-      "published_at": "2026-12-08 23:52",
-      "tag": "langchain==1.5.3.dev2",
+      "name": "langgenius/dify 1.21.0",
+      "repo": "langgenius/dify",
+      "description": "**Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.\n\n\n[Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvem",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
+      "published_at": "2026-12-11 15:49",
+      "tag": "1.21.0",
       "source": "release"
     },
     {
@@ -49,21 +58,12 @@
       "source": "release"
     },
     {
-      "name": "langgenius/dify 1.18.0",
-      "repo": "langgenius/dify",
-      "description": "Dify 1.18.0 brings **Agents that route workflows**, **portable app packages**, **deeper visibility into nested workflow runs**, and the opt-in **Agent Knowledge Base** experience. OpenAPI and the new difyctl expand how you build and manage apps from the command line.\r\n\r\n> [!IMPORTANT]\r\n> **Read the upgrade guide below before deploying.** Upgrade the API, workers, Agent Backend, and Agent runtime images together. Local Agent sandboxes require a non-empty authentication token, and Agent Backend us",
-      "url": "https://github.com/langgenius/dify/releases/tag/1.18.0",
-      "published_at": "2026-10-23 14:33",
-      "tag": "1.18.0",
-      "source": "release"
-    },
-    {
-      "name": "ollama/ollama v0.40.22-rc1",
+      "name": "ollama/ollama v0.40.22",
       "repo": "ollama/ollama",
       "description": "## What's Changed\r\n* renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178\r\n* inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127\r\n* mlxrunner: persist inactive conversation caches by @dhiltgen in https://github.com/ollama/ollama/pull/19745\r\n* llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in https://github.com/ollama/ollama/pull/20157\r\n\r\n\r\n**Full Ch",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
       "published_at": "2026-12-06 00:41",
-      "tag": "v0.40.22-rc1",
+      "tag": "v0.40.22",
       "source": "release"
     },
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.12",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Use auto as default Turbopack plugin runtime strategy: #103150\n- Clarify ESLint guidance for Route Handlers that redirect off-site: #103171\n- Give Instant Insights entries their own request ID: #102274\n- Rename internal Open Graph image metadata field: #103176\n- Remove experimental.collapseAdapterRoutes flag: #102797\n- fix(standalone): do not copy *.nft.json trace files into standalone output: #102507\n- Support opengraph-video file convention in metadata api: #101761\n- Fix Tu",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.12",
+      "published_at": "2026-12-11 08:22",
+      "tag": "v16.6.0-canary.12",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.11",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- docs: add <AgentsOnly> for guidance written for coding agents: #103132\n- Turbopack cache seeding: compare worktree paths by filesystem identity: #103032\n- Make every new segment a scroll target on navigation: #102084\n- Allow loopback IP origins in dev and explain blocked HMR connections: #102896\n- Fix Turbopack lazy dynamic imports owned by Pages Router _app: #103006\n- Don't announce a dev server that loses the lock, and name the process on a busy port: #101903\n- Fix DevTools",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.10",
       "published_at": "2026-12-09 07:48",
       "tag": "v16.6.0-canary.10",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.9",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Retire experimental.cachedNavigations: #103017\n- Accept bundler-specific config in Request Insights dev server discovery: #103007\n- Avoid another next/image preload for an already-loaded candidate: #102874\n\n### Misc Changes\n\n- [turbopack] Shrink SourceMaps::try_map_async futures: #102922\n- turbo-tasks: move cold generic failure paths out of line to reduce binary size: #103011\n- docs: document experimental.turbopackSeedCacheFromWorktree: #102869\n- Humanize the Request Insights",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.9",
-      "published_at": "2026-12-08 07:48",
-      "tag": "v16.6.0-canary.9",
       "source": "release"
     }
   ]
