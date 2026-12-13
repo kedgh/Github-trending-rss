@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-13 05:21",
+  "updated": "2026-12-13 18:58",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.17",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Expose Next.js configuration warnings through MCP: #103234\n- [static-gen] Batch short routes and simplify adaptive scheduling: #103261\n\n### Misc Changes\n\n- turbo-persistence: add ChunkedLeU32 key hashing, 16 KB small value blocks, and Zstd3 for TaskMeta: #103242\n- turbo-tasks-backend: tolerate missing tasks when canceling at shutdown: #103250\n- test: avoid hardcoding the deploy build directory: #103252\n- Turbopack: refresh stale worker snapshots after createWorker update: #10",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17",
+      "published_at": "2026-12-13 07:53",
+      "tag": "v16.6.0-canary.17",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.16",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- fix: default permanentRedirect to push in Server Actions: #103209\n- Refresh Pages Router data when a change arrives during navigation: #103077\n- Handle Pages Router HMR changes announced before hydration: #103078\n- Per-route prerender-manifest.json: #102670\n\n### Misc Changes\n\n- Turbopack: don't emit raw worker source files from SSR builds: #103072\n- Turbopack: narrow static namespace accesses in module fragments: #103118\n- test: stop Playwright traces on the shared context: #",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.15",
       "published_at": "2026-12-11 21:30",
       "tag": "v16.6.0-canary.15",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.12",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Use auto as default Turbopack plugin runtime strategy: #103150\n- Clarify ESLint guidance for Route Handlers that redirect off-site: #103171\n- Give Instant Insights entries their own request ID: #102274\n- Rename internal Open Graph image metadata field: #103176\n- Remove experimental.collapseAdapterRoutes flag: #102797\n- fix(standalone): do not copy *.nft.json trace files into standalone output: #102507\n- Support opengraph-video file convention in metadata api: #101761\n- Fix Tu",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.12",
-      "published_at": "2026-12-11 08:22",
-      "tag": "v16.6.0-canary.12",
       "source": "release"
     }
   ]
