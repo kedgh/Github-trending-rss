@@ -1,8 +1,26 @@
 {
   "title": "Releases",
-  "updated": "2026-12-14 10:59",
+  "updated": "2026-12-15 07:59",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain-openai==1.8.10",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-openai==1.8.9\n\nrelease(openai): 1.8.10 (#42470)\nfeat(openai): add `OpenAIPromptCachingMiddleware` (#42415)\nchore(model-profiles): refresh model profile data (#42440)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
+      "published_at": "2026-12-15 00:37",
+      "tag": "langchain-openai==1.8.10",
+      "source": "release"
+    },
+    {
+      "name": "langchain-ai/langchain langchain-core==1.9.5",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-core==1.9.4\n\nrelease(core): 1.9.5 (#42478)\nrevert(core): undo the v3 `stream_events` deprecation on chat models (#42475)\nfeat(core): deprecate v3 `stream_events` on chat models (#42404)\nfix(core): end failed runs with an error event in `astream_events` v2 (#41820)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+      "published_at": "2026-12-15 05:09",
+      "tag": "langchain-core==1.9.5",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain-openai==1.8.9",
       "repo": "langchain-ai/langchain",
@@ -10,24 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
       "published_at": "2026-12-12 08:52",
       "tag": "langchain-openai==1.8.9",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-mistralai==1.2.1",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-mistralai==1.2.0\n\nrelease(mistralai): 1.2.1 (#42402)\nfix(mistralai): merge streamed tool call deltas at index 0 (#42399)\nchore(core): bump LangSmith and LangGraph SDK minimums (#42383)\nchore(deps): bump filelock from 4.2.5 to 4.3.0 in /libs/partners/mistralai (#42308)\nrefactor: cleanups after Python 3.10 removal (#41860)\nchore(model-profiles): refresh model profile data (#42259)\nchore(model-profiles): refresh model profile data (#42230)\nchore(model-profiles): refresh mode",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
-      "published_at": "2026-12-11 23:17",
-      "tag": "langchain-mistralai==1.2.1",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-fireworks==1.8.1",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-fireworks==1.8.0\n\nrelease(fireworks): 1.8.1 (#42425)\nchore(model-profiles): refresh model profile data (#42395)\nchore(model-profiles): refresh model profile data (#42374)\nchore(core): bump LangSmith and LangGraph SDK minimums (#42383)\nfeat(fireworks): require a finish signal by default (#42352)\nchore(model-profiles): refresh model profile data (#42282)\nrefactor: cleanups after Python 3.10 removal (#41860)\nchore(model-profiles): refresh model profile data (#42259)\nchore(mo",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1",
-      "published_at": "2026-12-12 07:18",
-      "tag": "langchain-fireworks==1.8.1",
       "source": "release"
     },
     {
@@ -58,6 +58,15 @@
       "source": "release"
     },
     {
+      "name": "ollama/ollama v0.40.23-rc0",
+      "repo": "ollama/ollama",
+      "description": "## What's Changed\r\n* docs: add 5 additional errors and improve context by @anra8571 in https://github.com/ollama/ollama/pull/20368\r\n* mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in https://github.com/ollama/ollama/pull/20343\r\n* docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in https://github.com/ollama/ollama/pull/16218\r\n* docs: adding Teams documentation by @anra8571 in https://github.com/ollama/ollama/pull/20395",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+      "published_at": "2026-12-15 04:48",
+      "tag": "v0.40.23-rc0",
+      "source": "release"
+    },
+    {
       "name": "ollama/ollama v0.40.22",
       "repo": "ollama/ollama",
       "description": "## Conversation paging\r\n\r\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.\r\n\r\nPaging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free. To change the size, expiratio",
@@ -76,39 +85,39 @@
       "source": "release"
     },
     {
-      "name": "ollama/ollama v0.40.20",
-      "repo": "ollama/ollama",
-      "description": "## Medgemma 2\r\n\r\nMedgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.\r\n\r\n```sh\r\nollama run medgemma2\r\n```\r\n\r\n## Molmo 3\r\n\r\nMolmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support for pointing and segmentation. By @pdevine in #20126 and #20131.\r\n\r\n```sh\r\nollama run molmo3\r\n```\r\n\r\nNote: Molmo 3 is supported on Apple silicon in this release. Support f",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
-      "published_at": "2026-11-29 07:06",
-      "tag": "v0.40.20",
-      "source": "release"
-    },
-    {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.9](https://github.com/n8n-io/n8n/compare/n8n@2.50.8...n8n@2.50.9) (2026-12-10)\n\n\n### Bug Fixes\n\n* Bump mysql2, alasql, brace-expansion, domutils and markdown-it ([#46677](https://github.com/n8n-io/n8n/issues/46677)) ([c7a93c1](https://github.com/n8n-io/n8n/commit/c7a93c1813ec284123abccbe38f2282b3635a1a1))\n* **core:** Invalidate project-owner cache when global roles change ([#46933](https://github.com/n8n-io/n8n/issues/46933)) ([1b2d22a](https://github.com/n8n-io/n8n/commit/1b2d22af193a0",
+      "description": "## [2.50.11](https://github.com/n8n-io/n8n/compare/n8n@2.50.10...n8n@2.50.11) (2026-12-14)\n\n\n### Bug Fixes\n\n* **core:** Always pass explicit HTTP and HTTPS agents in OAuth2 token ([#47207](https://github.com/n8n-io/n8n/issues/47207)) ([6338066](https://github.com/n8n-io/n8n/commit/6338066dd7eed22a0659bb13d6905d868b9ba388))\n* **core:** Hide headers used by built-in authentication in resume output of  the Wait node ([#47250](https://github.com/n8n-io/n8n/issues/47250)) ([92f233c](https://github.co",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-10 16:11",
+      "published_at": "2026-12-14 16:23",
       "tag": "v2",
       "source": "release"
     },
     {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.5.6](https://github.com/n8n-io/n8n/compare/n8n@3.5.5...n8n@3.5.6) (2026-12-10)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46984?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubi",
+      "description": "## [3.5.8](https://github.com/n8n-io/n8n/compare/n8n@3.5.7...n8n@3.5.8) (2026-12-14)\n\n\n### Bug Fixes\n\n* **core:** Hide headers used by built-in authentication in resume output of  the Wait node ([#47197](https://github.com/n8n-io/n8n/issues/47197)) ([52e01e4](https://github.com/n8n-io/n8n/commit/52e01e4e531bf8a04be78ce4efcca8c4827f9017))\n* **core:** Let the verified Brave Search package install again ([#47296](https://github.com/n8n-io/n8n/issues/47296)) ([3102bfe](https://github.com/n8n-io/n8n/",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-10 16:42",
+      "published_at": "2026-12-14 16:20",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.5.6",
+      "name": "n8n-io/n8n n8n@3.5.8",
       "repo": "n8n-io/n8n",
-      "description": "## [3.5.6](https://github.com/n8n-io/n8n/compare/n8n@3.5.5...n8n@3.5.6) (2026-12-10)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/46984?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubi",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.6",
-      "published_at": "2026-12-10 16:42",
-      "tag": "n8n@3.5.6",
+      "description": "## [3.5.8](https://github.com/n8n-io/n8n/compare/n8n@3.5.7...n8n@3.5.8) (2026-12-14)\n\n\n### Bug Fixes\n\n* **core:** Hide headers used by built-in authentication in resume output of  the Wait node ([#47197](https://github.com/n8n-io/n8n/issues/47197)) ([52e01e4](https://github.com/n8n-io/n8n/commit/52e01e4e531bf8a04be78ce4efcca8c4827f9017))\n* **core:** Let the verified Brave Search package install again ([#47296](https://github.com/n8n-io/n8n/issues/47296)) ([3102bfe](https://github.com/n8n-io/n8n/",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.8",
+      "published_at": "2026-12-14 16:20",
+      "tag": "n8n@3.5.8",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.19",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Use TypeScript 7 for workspace builds and type checks: #103313\n- Remove the Prettier fallback and format the repository with oxfmt: #103310\n- Turbopack: hand worker threads to the request that created them: #103030\n- [mcp] get_errors: also return build and server errors without a browser: #102897\n- Run Next.js declaration emit, runtime bundling and docs conversion concurrently: #103311\n- Publish Switchyard binaries in @next/swc-* packages: #103287\n- Parse the cookies of a Nex",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.19",
+      "published_at": "2026-12-15 07:50",
+      "tag": "v16.6.0-canary.19",
       "source": "release"
     },
     {
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17",
       "published_at": "2026-12-13 07:53",
       "tag": "v16.6.0-canary.17",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.16",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- fix: default permanentRedirect to push in Server Actions: #103209\n- Refresh Pages Router data when a change arrives during navigation: #103077\n- Handle Pages Router HMR changes announced before hydration: #103078\n- Per-route prerender-manifest.json: #102670\n\n### Misc Changes\n\n- Turbopack: don't emit raw worker source files from SSR builds: #103072\n- Turbopack: narrow static namespace accesses in module fragments: #103118\n- test: stop Playwright traces on the shared context: #",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16",
-      "published_at": "2026-12-12 08:05",
-      "tag": "v16.6.0-canary.16",
       "source": "release"
     }
   ]
