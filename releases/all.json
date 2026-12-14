@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-13 18:58",
+  "updated": "2026-12-14 10:59",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.18",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- [static-gen] Simplify export worker setup: #103282\n- Trace Jest test files and prewarm the Haste index in Storm: #103273\n\n### Misc Changes\n\n- turbo-tasks-backend: encode CellData ids as runs of (type, length): #103271\n\n### Credits \n\nHuge thanks to @timneutkens and @lukesandberg for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18",
+      "published_at": "2026-12-14 07:48",
+      "tag": "v16.6.0-canary.18",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.17",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Expose Next.js configuration warnings through MCP: #103234\n- [static-gen] Batch short routes and simplify adaptive scheduling: #103261\n\n### Misc Changes\n\n- turbo-persistence: add ChunkedLeU32 key hashing, 16 KB small value blocks, and Zstd3 for TaskMeta: #103242\n- turbo-tasks-backend: tolerate missing tasks when canceling at shutdown: #103250\n- test: avoid hardcoding the deploy build directory: #103252\n- Turbopack: refresh stale worker snapshots after createWorker update: #10",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.16",
       "published_at": "2026-12-12 08:05",
       "tag": "v16.6.0-canary.16",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.15",
-      "repo": "vercel/next.js",
-      "description": "### Misc Changes\n\n- Skip already published or staged packages when retrying the release publish: #103213\n\n### Credits \n\nHuge thanks to @sokra for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.15",
-      "published_at": "2026-12-11 21:30",
-      "tag": "v16.6.0-canary.15",
       "source": "release"
     }
   ]
