@@ -1,8 +1,17 @@
 {
   "title": "Releases",
-  "updated": "2026-12-15 07:59",
+  "updated": "2026-12-16 03:00",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain==1.7.0",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain==1.6.0\n\nrelease(langchain): 1.7.0 (#42480)\nperf(langchain): skip scrubbing omitted middleware inputs (#42462)\nfeat(langchain): deprecate the agent's v3 event streaming hooks (#42405)\nfix(langchain): redact `PIIMiddleware` output before it streams or persists (#41580)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+      "published_at": "2026-12-15 08:01",
+      "tag": "langchain==1.7.0",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain-openai==1.8.10",
       "repo": "langchain-ai/langchain",
@@ -19,15 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
       "published_at": "2026-12-15 05:09",
       "tag": "langchain-core==1.9.5",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-openai==1.8.9",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-openai==1.8.8\n\ntest(openai): pin `test_tool_use` to Chat Completions (#42427)\ntest(openai): replace retired gpt-5-nano integration model (#42426)\nrelease(openai): 1.8.9 (#42424)\nchore(core): bump LangSmith and LangGraph SDK minimums (#42383)\nfeat(openai): require a finish signal by default on OpenAI's own API (#42351)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
-      "published_at": "2026-12-12 08:52",
-      "tag": "langchain-openai==1.8.9",
       "source": "release"
     },
     {
@@ -87,28 +87,37 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.11](https://github.com/n8n-io/n8n/compare/n8n@2.50.10...n8n@2.50.11) (2026-12-14)\n\n\n### Bug Fixes\n\n* **core:** Always pass explicit HTTP and HTTPS agents in OAuth2 token ([#47207](https://github.com/n8n-io/n8n/issues/47207)) ([6338066](https://github.com/n8n-io/n8n/commit/6338066dd7eed22a0659bb13d6905d868b9ba388))\n* **core:** Hide headers used by built-in authentication in resume output of  the Wait node ([#47250](https://github.com/n8n-io/n8n/issues/47250)) ([92f233c](https://github.co",
+      "description": "## [2.50.12](https://github.com/n8n-io/n8n/compare/n8n@2.50.11...n8n@2.50.12) (2026-12-15)\n\n\n### Bug Fixes\n\n* **core:** Let the verified Brave Search package install again ([#47434](https://github.com/n8n-io/n8n/issues/47434)) ([66ef7ec](https://github.com/n8n-io/n8n/commit/66ef7ec3f1c19708c91eac4fd781d9f9bbba10b8))\n* **core:** Reject HTTP 200 OAuth2 token responses containing error ([#47470](https://github.com/n8n-io/n8n/issues/47470)) ([a6127a7](https://github.com/n8n-io/n8n/commit/a6127a72e0a",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-14 16:23",
+      "published_at": "2026-12-15 16:37",
       "tag": "v2",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n stable",
+      "name": "n8n-io/n8n n8n@2.50.12",
       "repo": "n8n-io/n8n",
-      "description": "## [3.5.8](https://github.com/n8n-io/n8n/compare/n8n@3.5.7...n8n@3.5.8) (2026-12-14)\n\n\n### Bug Fixes\n\n* **core:** Hide headers used by built-in authentication in resume output of  the Wait node ([#47197](https://github.com/n8n-io/n8n/issues/47197)) ([52e01e4](https://github.com/n8n-io/n8n/commit/52e01e4e531bf8a04be78ce4efcca8c4827f9017))\n* **core:** Let the verified Brave Search package install again ([#47296](https://github.com/n8n-io/n8n/issues/47296)) ([3102bfe](https://github.com/n8n-io/n8n/",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-14 16:20",
-      "tag": "stable",
+      "description": "## [2.50.12](https://github.com/n8n-io/n8n/compare/n8n@2.50.11...n8n@2.50.12) (2026-12-15)\n\n\n### Bug Fixes\n\n* **core:** Let the verified Brave Search package install again ([#47434](https://github.com/n8n-io/n8n/issues/47434)) ([66ef7ec](https://github.com/n8n-io/n8n/commit/66ef7ec3f1c19708c91eac4fd781d9f9bbba10b8))\n* **core:** Reject HTTP 200 OAuth2 token responses containing error ([#47470](https://github.com/n8n-io/n8n/issues/47470)) ([a6127a7](https://github.com/n8n-io/n8n/commit/a6127a72e0a",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.12",
+      "published_at": "2026-12-15 16:37",
+      "tag": "n8n@2.50.12",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.5.8",
+      "name": "n8n-io/n8n n8n@1.123.109",
       "repo": "n8n-io/n8n",
-      "description": "## [3.5.8](https://github.com/n8n-io/n8n/compare/n8n@3.5.7...n8n@3.5.8) (2026-12-14)\n\n\n### Bug Fixes\n\n* **core:** Hide headers used by built-in authentication in resume output of  the Wait node ([#47197](https://github.com/n8n-io/n8n/issues/47197)) ([52e01e4](https://github.com/n8n-io/n8n/commit/52e01e4e531bf8a04be78ce4efcca8c4827f9017))\n* **core:** Let the verified Brave Search package install again ([#47296](https://github.com/n8n-io/n8n/issues/47296)) ([3102bfe](https://github.com/n8n-io/n8n/",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.8",
-      "published_at": "2026-12-14 16:20",
-      "tag": "n8n@3.5.8",
+      "description": "## [1.123.109](https://github.com/n8n-io/n8n/compare/n8n@1.123.108...n8n@1.123.109) (2026-12-15)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47609?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/re",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.109",
+      "published_at": "2026-12-15 17:02",
+      "tag": "n8n@1.123.109",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.20",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Enable Node.js compile cache for next dev: #101802\n- Share next-server runtime bundles across bundlers: #103093\n\n### Misc Changes\n\n- Turbopack: represent the root directory as `/ROOT`: #103229\n- Declare unified dependency for remark-mdx: #103364\n- turbo-tasks: schedule output and collectible invalidations after dirty propagation: #103206\n- docs: clarify when Proxy matchers include subpaths: #103358\n- Update Rust nightly to 2026-12-13: #103298\n- Turbopack: re-run loaders when ",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.20",
+      "published_at": "2026-12-15 20:23",
+      "tag": "v16.6.0-canary.20",
       "source": "release"
     },
     {
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18",
       "published_at": "2026-12-14 07:48",
       "tag": "v16.6.0-canary.18",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.17",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Expose Next.js configuration warnings through MCP: #103234\n- [static-gen] Batch short routes and simplify adaptive scheduling: #103261\n\n### Misc Changes\n\n- turbo-persistence: add ChunkedLeU32 key hashing, 16 KB small value blocks, and Zstd3 for TaskMeta: #103242\n- turbo-tasks-backend: tolerate missing tasks when canceling at shutdown: #103250\n- test: avoid hardcoding the deploy build directory: #103252\n- Turbopack: refresh stale worker snapshots after createWorker update: #10",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.17",
-      "published_at": "2026-12-13 07:53",
-      "tag": "v16.6.0-canary.17",
       "source": "release"
     }
   ]
