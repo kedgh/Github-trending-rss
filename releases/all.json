@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-16 18:41",
+  "updated": "2026-12-17 04:38",
   "count": 15,
   "items": [
     {
@@ -112,30 +112,30 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.23",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Make @next/mcp public again and re-enable its deploy tests: #102467\n- Don't publish a Turbopack dev route removed while compiling: #103325\n- Ignore HMR changes and cleanup from replaced Turbopack change subscriptions: #103323\n- Don't run after() callbacks from dev background validation renders: #103440\n- Use Oxlint for repository JavaScript and TypeScript, keeping ESLint for MDX: #103427\n\n### Misc Changes\n\n- Use TypeScript 7 in create-next-app unless ESLint is enabled: #10344",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.23",
+      "published_at": "2026-12-17 02:57",
+      "tag": "v16.6.0-canary.23",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.22",
+      "repo": "vercel/next.js",
+      "description": "### Misc Changes\n\n- Docs: Address comments on turbopack migration docs: #103421\n- Docs: Fixes and eval-grounded additions for Turbopack migration guide: #103321\n- Docs: Add a migration guide for moving webpack config to turbopack: #103237\n- Run repeated-query-matchers duplicate-value cases in deploy mode: #103411\n- Turbopack: `require()` executed scope hoisted modules too early: #103070\n\n### Credits \n\nHuge thanks to @andrewimm, @jimmyhmiller, @lukesandberg, and @mischnic for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.22",
+      "published_at": "2026-12-16 20:00",
+      "tag": "v16.6.0-canary.22",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.21",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Stop invalidating all Turbo tasks on next, @next/mcp, and @next/third-parties edits: #103403\n- Cache Next.js release code, bundled docs, and DevTools independently: #103404\n- Use Rspack native extractSourceMap instead of source-map-loader: #103402\n- fix(next/image): Validate PNG chunks before resizing with Sharp: #103395\n- fix(next/image): Limit PNG input dimensions before resizing with Sharp: #103394\n- fix(next/image): Sanitize EXIF before passing to Sharp: #103393\n- fix(nex",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.21",
       "published_at": "2026-12-16 07:51",
       "tag": "v16.6.0-canary.21",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.20",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Enable Node.js compile cache for next dev: #101802\n- Share next-server runtime bundles across bundlers: #103093\n\n### Misc Changes\n\n- Turbopack: represent the root directory as `/ROOT`: #103229\n- Declare unified dependency for remark-mdx: #103364\n- turbo-tasks: schedule output and collectible invalidations after dirty propagation: #103206\n- docs: clarify when Proxy matchers include subpaths: #103358\n- Update Rust nightly to 2026-12-13: #103298\n- Turbopack: re-run loaders when ",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.20",
-      "published_at": "2026-12-15 20:23",
-      "tag": "v16.6.0-canary.20",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.5.2",
-      "repo": "vercel/next.js",
-      "description": "This release contains security fixes for the following advisories:\n\n## High\n\n- [Platform credential disclosure via Server Action redirect chains in Next.js App Router](https://github.com/vercel/next.js/security/advisories/GHSA-4f2j-f7g9-g3gf)\n- [Unsafe distDir exposes private build artifacts and Server Action encryption keys](https://github.com/vercel/next.js/security/advisories/GHSA-rq6j-fh97-5944)\n- [Unauthenticated denial of service in Next.js automatic HEAD handling of streaming Route Handle",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
-      "published_at": "2026-12-16 05:23",
-      "tag": "v16.5.2",
       "source": "release"
     }
   ]
