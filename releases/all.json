@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-16 03:00",
+  "updated": "2026-12-16 18:41",
   "count": 15,
   "items": [
     {
@@ -58,12 +58,12 @@
       "source": "release"
     },
     {
-      "name": "ollama/ollama v0.40.23-rc0",
+      "name": "ollama/ollama v0.40.23-rc2",
       "repo": "ollama/ollama",
       "description": "## What's Changed\r\n* docs: add 5 additional errors and improve context by @anra8571 in https://github.com/ollama/ollama/pull/20368\r\n* mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in https://github.com/ollama/ollama/pull/20343\r\n* docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in https://github.com/ollama/ollama/pull/16218\r\n* docs: adding Teams documentation by @anra8571 in https://github.com/ollama/ollama/pull/20395",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
       "published_at": "2026-12-15 04:48",
-      "tag": "v0.40.23-rc0",
+      "tag": "v0.40.23-rc2",
       "source": "release"
     },
     {
@@ -87,28 +87,37 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.12](https://github.com/n8n-io/n8n/compare/n8n@2.50.11...n8n@2.50.12) (2026-12-15)\n\n\n### Bug Fixes\n\n* **core:** Let the verified Brave Search package install again ([#47434](https://github.com/n8n-io/n8n/issues/47434)) ([66ef7ec](https://github.com/n8n-io/n8n/commit/66ef7ec3f1c19708c91eac4fd781d9f9bbba10b8))\n* **core:** Reject HTTP 200 OAuth2 token responses containing error ([#47470](https://github.com/n8n-io/n8n/issues/47470)) ([a6127a7](https://github.com/n8n-io/n8n/commit/a6127a72e0a",
+      "description": "## [2.50.14](https://github.com/n8n-io/n8n/compare/n8n@2.50.13...n8n@2.50.14) (2026-12-16)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47787?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-i",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-15 16:37",
+      "published_at": "2026-12-16 17:35",
       "tag": "v2",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@2.50.12",
+      "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.12](https://github.com/n8n-io/n8n/compare/n8n@2.50.11...n8n@2.50.12) (2026-12-15)\n\n\n### Bug Fixes\n\n* **core:** Let the verified Brave Search package install again ([#47434](https://github.com/n8n-io/n8n/issues/47434)) ([66ef7ec](https://github.com/n8n-io/n8n/commit/66ef7ec3f1c19708c91eac4fd781d9f9bbba10b8))\n* **core:** Reject HTTP 200 OAuth2 token responses containing error ([#47470](https://github.com/n8n-io/n8n/issues/47470)) ([a6127a7](https://github.com/n8n-io/n8n/commit/a6127a72e0a",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.12",
-      "published_at": "2026-12-15 16:37",
-      "tag": "n8n@2.50.12",
+      "description": "## [3.6.5](https://github.com/n8n-io/n8n/compare/n8n@3.6.4...n8n@3.6.5) (2026-12-16)\n\n\n### Bug Fixes\n\n* **editor:** Keep inline text edit text in place when editing starts ([#47626](https://github.com/n8n-io/n8n/issues/47626)) ([3962fb5](https://github.com/n8n-io/n8n/commit/3962fb58f0a1f2672a19cd94aa0db881e869234a))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47780?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-ima",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+      "published_at": "2026-12-16 16:43",
+      "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@1.123.109",
+      "name": "n8n-io/n8n n8n@3.6.5",
       "repo": "n8n-io/n8n",
-      "description": "## [1.123.109](https://github.com/n8n-io/n8n/compare/n8n@1.123.108...n8n@1.123.109) (2026-12-15)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47609?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/re",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.109",
-      "published_at": "2026-12-15 17:02",
-      "tag": "n8n@1.123.109",
+      "description": "## [3.6.5](https://github.com/n8n-io/n8n/compare/n8n@3.6.4...n8n@3.6.5) (2026-12-16)\n\n\n### Bug Fixes\n\n* **editor:** Keep inline text edit text in place when editing starts ([#47626](https://github.com/n8n-io/n8n/issues/47626)) ([3962fb5](https://github.com/n8n-io/n8n/commit/3962fb58f0a1f2672a19cd94aa0db881e869234a))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47780?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-ima",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.5",
+      "published_at": "2026-12-16 16:43",
+      "tag": "n8n@3.6.5",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.21",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Stop invalidating all Turbo tasks on next, @next/mcp, and @next/third-parties edits: #103403\n- Cache Next.js release code, bundled docs, and DevTools independently: #103404\n- Use Rspack native extractSourceMap instead of source-map-loader: #103402\n- fix(next/image): Validate PNG chunks before resizing with Sharp: #103395\n- fix(next/image): Limit PNG input dimensions before resizing with Sharp: #103394\n- fix(next/image): Sanitize EXIF before passing to Sharp: #103393\n- fix(nex",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.21",
+      "published_at": "2026-12-16 07:51",
+      "tag": "v16.6.0-canary.21",
       "source": "release"
     },
     {
@@ -121,21 +130,12 @@
       "source": "release"
     },
     {
-      "name": "vercel/next.js v16.6.0-canary.19",
+      "name": "vercel/next.js v16.5.2",
       "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Use TypeScript 7 for workspace builds and type checks: #103313\n- Remove the Prettier fallback and format the repository with oxfmt: #103310\n- Turbopack: hand worker threads to the request that created them: #103030\n- [mcp] get_errors: also return build and server errors without a browser: #102897\n- Run Next.js declaration emit, runtime bundling and docs conversion concurrently: #103311\n- Publish Switchyard binaries in @next/swc-* packages: #103287\n- Parse the cookies of a Nex",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.19",
-      "published_at": "2026-12-15 07:50",
-      "tag": "v16.6.0-canary.19",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.18",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- [static-gen] Simplify export worker setup: #103282\n- Trace Jest test files and prewarm the Haste index in Storm: #103273\n\n### Misc Changes\n\n- turbo-tasks-backend: encode CellData ids as runs of (type, length): #103271\n\n### Credits \n\nHuge thanks to @timneutkens and @lukesandberg for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.18",
-      "published_at": "2026-12-14 07:48",
-      "tag": "v16.6.0-canary.18",
+      "description": "This release contains security fixes for the following advisories:\n\n## High\n\n- [Platform credential disclosure via Server Action redirect chains in Next.js App Router](https://github.com/vercel/next.js/security/advisories/GHSA-4f2j-f7g9-g3gf)\n- [Unsafe distDir exposes private build artifacts and Server Action encryption keys](https://github.com/vercel/next.js/security/advisories/GHSA-rq6j-fh97-5944)\n- [Unauthenticated denial of service in Next.js automatic HEAD handling of streaming Route Handle",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+      "published_at": "2026-12-16 05:23",
+      "tag": "v16.5.2",
       "source": "release"
     }
   ]
