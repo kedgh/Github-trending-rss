@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-17 04:38",
+  "updated": "2026-12-17 12:01",
   "count": 15,
   "items": [
     {
@@ -58,12 +58,12 @@
       "source": "release"
     },
     {
-      "name": "ollama/ollama v0.40.23-rc2",
+      "name": "ollama/ollama v0.40.23",
       "repo": "ollama/ollama",
-      "description": "## What's Changed\r\n* docs: add 5 additional errors and improve context by @anra8571 in https://github.com/ollama/ollama/pull/20368\r\n* mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in https://github.com/ollama/ollama/pull/20343\r\n* docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in https://github.com/ollama/ollama/pull/16218\r\n* docs: adding Teams documentation by @anra8571 in https://github.com/ollama/ollama/pull/20395",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+      "description": "## Nemotron 3.5 Decision 8B\r\n\r\nNVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.\r\n\r\n```\r\nollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\"\r\n```\r\n\r\n## Clef 2\r\n\r\nCloudflare's [clef-2](https://ollama.com/library/clef-2) is now supported lo",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
       "published_at": "2026-12-15 04:48",
-      "tag": "v0.40.23-rc2",
+      "tag": "v0.40.23",
       "source": "release"
     },
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.24",
+      "repo": "vercel/next.js",
+      "description": "### Misc Changes\n\n- Turbopack: don't select an evaluation fragment of an unsplit module: #103459\n- turbopack: share sourcesContent between minified and unminified source maps: #103448\n- Turbopack: support webpack loader emitFile with sources referencing output assets: #102800\n- turbopack: box the turbopackUse attributes in ReferenceType: #103447\n- Update Turbopack linktime dependencies: #103460\n- Target the rendered fallback in the after() dev validation test: #103446\n- Handle oxfmt ignore direc",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.24",
+      "published_at": "2026-12-17 08:55",
+      "tag": "v16.6.0-canary.24",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.23",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Make @next/mcp public again and re-enable its deploy tests: #102467\n- Don't publish a Turbopack dev route removed while compiling: #103325\n- Ignore HMR changes and cleanup from replaced Turbopack change subscriptions: #103323\n- Don't run after() callbacks from dev background validation renders: #103440\n- Use Oxlint for repository JavaScript and TypeScript, keeping ESLint for MDX: #103427\n\n### Misc Changes\n\n- Use TypeScript 7 in create-next-app unless ESLint is enabled: #10344",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.22",
       "published_at": "2026-12-16 20:00",
       "tag": "v16.6.0-canary.22",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.21",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Stop invalidating all Turbo tasks on next, @next/mcp, and @next/third-parties edits: #103403\n- Cache Next.js release code, bundled docs, and DevTools independently: #103404\n- Use Rspack native extractSourceMap instead of source-map-loader: #103402\n- fix(next/image): Validate PNG chunks before resizing with Sharp: #103395\n- fix(next/image): Limit PNG input dimensions before resizing with Sharp: #103394\n- fix(next/image): Sanitize EXIF before passing to Sharp: #103393\n- fix(nex",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.21",
-      "published_at": "2026-12-16 07:51",
-      "tag": "v16.6.0-canary.21",
       "source": "release"
     }
   ]
