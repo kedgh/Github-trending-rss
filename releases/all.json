@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-17 12:01",
+  "updated": "2026-12-17 20:09",
   "count": 15,
   "items": [
     {
@@ -87,28 +87,28 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.14](https://github.com/n8n-io/n8n/compare/n8n@2.50.13...n8n@2.50.14) (2026-12-16)\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47787?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://www.cubic.dev/buttons/review-in-cubic-dark.svg\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://www.cubic.dev/buttons/review-i",
+      "description": "## [2.50.15](https://github.com/n8n-io/n8n/compare/n8n@2.50.14...n8n@2.50.15) (2026-12-17)\n\n\n### Bug Fixes\n\n* Bump @opentelemetry/resources to 2.12.1 ([#47818](https://github.com/n8n-io/n8n/issues/47818)) ([a9c1ae2](https://github.com/n8n-io/n8n/commit/a9c1ae244389921375f2321c1e1d2549b2b7ebe6))\n* **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47815](https://github.com/n8n-io/n8n/issues/47815)) ([5babb8d](https://github.com/n8n-io/n8n/com",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-16 17:35",
+      "published_at": "2026-12-17 16:18",
       "tag": "v2",
       "source": "release"
     },
     {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.6.5](https://github.com/n8n-io/n8n/compare/n8n@3.6.4...n8n@3.6.5) (2026-12-16)\n\n\n### Bug Fixes\n\n* **editor:** Keep inline text edit text in place when editing starts ([#47626](https://github.com/n8n-io/n8n/issues/47626)) ([3962fb5](https://github.com/n8n-io/n8n/commit/3962fb58f0a1f2672a19cd94aa0db881e869234a))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47780?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-ima",
+      "description": "## [3.6.6](https://github.com/n8n-io/n8n/compare/n8n@3.6.5...n8n@3.6.6) (2026-12-17)\n\n\n### Bug Fixes\n\n* **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47806](https://github.com/n8n-io/n8n/issues/47806)) ([91f0c28](https://github.com/n8n-io/n8n/commit/91f0c2812fcc2af80f3cdf655d620f187a9a1b57))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47945?utm_source=github\" target=\"_blank\" re",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-16 16:43",
+      "published_at": "2026-12-17 16:51",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.6.5",
+      "name": "n8n-io/n8n n8n@3.6.6",
       "repo": "n8n-io/n8n",
-      "description": "## [3.6.5](https://github.com/n8n-io/n8n/compare/n8n@3.6.4...n8n@3.6.5) (2026-12-16)\n\n\n### Bug Fixes\n\n* **editor:** Keep inline text edit text in place when editing starts ([#47626](https://github.com/n8n-io/n8n/issues/47626)) ([3962fb5](https://github.com/n8n-io/n8n/commit/3962fb58f0a1f2672a19cd94aa0db881e869234a))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47780?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-ima",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.5",
-      "published_at": "2026-12-16 16:43",
-      "tag": "n8n@3.6.5",
+      "description": "## [3.6.6](https://github.com/n8n-io/n8n/compare/n8n@3.6.5...n8n@3.6.6) (2026-12-17)\n\n\n### Bug Fixes\n\n* **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47806](https://github.com/n8n-io/n8n/issues/47806)) ([91f0c28](https://github.com/n8n-io/n8n/commit/91f0c2812fcc2af80f3cdf655d620f187a9a1b57))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47945?utm_source=github\" target=\"_blank\" re",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6",
+      "published_at": "2026-12-17 16:51",
+      "tag": "n8n@3.6.6",
       "source": "release"
     },
     {
