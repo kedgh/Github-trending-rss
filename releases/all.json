@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-18 11:23",
+  "updated": "2026-12-18 19:49",
   "count": 15,
   "items": [
     {
@@ -58,12 +58,12 @@
       "source": "release"
     },
     {
-      "name": "ollama/ollama v0.40.24-rc2",
+      "name": "ollama/ollama v0.40.24",
       "repo": "ollama/ollama",
       "description": "## MolmoWeb2\r\n\r\nAi2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.\r\n\r\n```\r\nollama pull molmoweb2:9b\r\n```\r\n\r\nNote: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page.\r\n\r\n## What's Changed\r\n\r\n* Clef 2 now runs on Windows and Linux by [@dhiltgen](https://github.com/dhiltgen) in [#2060",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
       "published_at": "2026-12-18 06:05",
-      "tag": "v0.40.24-rc2",
+      "tag": "v0.40.24",
       "source": "release"
     },
     {
@@ -87,28 +87,28 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.15](https://github.com/n8n-io/n8n/compare/n8n@2.50.14...n8n@2.50.15) (2026-12-17)\n\n\n### Bug Fixes\n\n* Bump @opentelemetry/resources to 2.12.1 ([#47818](https://github.com/n8n-io/n8n/issues/47818)) ([a9c1ae2](https://github.com/n8n-io/n8n/commit/a9c1ae244389921375f2321c1e1d2549b2b7ebe6))\n* **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47815](https://github.com/n8n-io/n8n/issues/47815)) ([5babb8d](https://github.com/n8n-io/n8n/com",
+      "description": "## [2.50.16](https://github.com/n8n-io/n8n/compare/n8n@2.50.15...n8n@2.50.16) (2026-12-18)\n\n\n### Bug Fixes\n\n* **core, AI Agent Node:** Handle multi-block auto-fix replies and deduplicate retried tool actions ([#48083](https://github.com/n8n-io/n8n/issues/48083)) ([089c264](https://github.com/n8n-io/n8n/commit/089c2641f10af120df5c265d75ab32e10961b28f))\n* **core:** Abort and retry stalled Azure Blob requests ([#47003](https://github.com/n8n-io/n8n/issues/47003)) ([e1761af](https://github.com/n8n-i",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-17 16:18",
+      "published_at": "2026-12-18 16:24",
       "tag": "v2",
       "source": "release"
     },
     {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.6.6](https://github.com/n8n-io/n8n/compare/n8n@3.6.5...n8n@3.6.6) (2026-12-17)\n\n\n### Bug Fixes\n\n* **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47806](https://github.com/n8n-io/n8n/issues/47806)) ([91f0c28](https://github.com/n8n-io/n8n/commit/91f0c2812fcc2af80f3cdf655d620f187a9a1b57))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47945?utm_source=github\" target=\"_blank\" re",
+      "description": "## [3.6.8](https://github.com/n8n-io/n8n/compare/n8n@3.6.7...n8n@3.6.8) (2026-12-18)\n\n\n### Bug Fixes\n\n* **Formstack Trigger Node:** Register webhooks with a handshake key ([#48135](https://github.com/n8n-io/n8n/issues/48135)) ([1453f24](https://github.com/n8n-io/n8n/commit/1453f24a975c1caaceba5dcf590a786b9a364864))\n\nDocker images now ship Node.js 26.15.1.\n\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48161?utm_source=github\" target=\"_bla",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-17 16:51",
+      "published_at": "2026-12-18 18:09",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.6.6",
+      "name": "n8n-io/n8n n8n@3.6.8",
       "repo": "n8n-io/n8n",
-      "description": "## [3.6.6](https://github.com/n8n-io/n8n/compare/n8n@3.6.5...n8n@3.6.6) (2026-12-17)\n\n\n### Bug Fixes\n\n* **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47806](https://github.com/n8n-io/n8n/issues/47806)) ([91f0c28](https://github.com/n8n-io/n8n/commit/91f0c2812fcc2af80f3cdf655d620f187a9a1b57))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/47945?utm_source=github\" target=\"_blank\" re",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6",
-      "published_at": "2026-12-17 16:51",
-      "tag": "n8n@3.6.6",
+      "description": "## [3.6.8](https://github.com/n8n-io/n8n/compare/n8n@3.6.7...n8n@3.6.8) (2026-12-18)\n\n\n### Bug Fixes\n\n* **Formstack Trigger Node:** Register webhooks with a handshake key ([#48135](https://github.com/n8n-io/n8n/issues/48135)) ([1453f24](https://github.com/n8n-io/n8n/commit/1453f24a975c1caaceba5dcf590a786b9a364864))\n\nDocker images now ship Node.js 26.15.1.\n\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48161?utm_source=github\" target=\"_bla",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8",
+      "published_at": "2026-12-18 18:09",
+      "tag": "n8n@3.6.8",
       "source": "release"
     },
     {
