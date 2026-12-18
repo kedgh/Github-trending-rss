@@ -1,8 +1,17 @@
 {
   "title": "Releases",
-  "updated": "2026-12-18 19:49",
+  "updated": "2026-12-19 01:10",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain-fireworks==1.8.2",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-fireworks==1.8.1\n\nrelease(fireworks): 1.8.2 (#42533)\nchore(model-profiles): refresh model profile data (#42484)\nchore(model-profiles): refresh model profile data (#42479)\nfix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev (#42467)\nfix(fireworks): send langsmith gateway identity headers (#42468)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2",
+      "published_at": "2026-12-18 22:50",
+      "tag": "langchain-fireworks==1.8.2",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain-openai==1.8.11",
       "repo": "langchain-ai/langchain",
@@ -19,15 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
       "published_at": "2026-12-15 08:01",
       "tag": "langchain==1.7.0",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-openai==1.8.10",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-openai==1.8.9\n\nrelease(openai): 1.8.10 (#42470)\nfeat(openai): add `OpenAIPromptCachingMiddleware` (#42415)\nchore(model-profiles): refresh model profile data (#42440)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
-      "published_at": "2026-12-15 00:37",
-      "tag": "langchain-openai==1.8.10",
       "source": "release"
     },
     {
