@@ -1,8 +1,17 @@
 {
   "title": "Releases",
-  "updated": "2026-12-18 05:39",
+  "updated": "2026-12-18 11:23",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain-openai==1.8.11",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-openai==1.8.10\n\nrelease(openai): 1.8.11 (#42522)\nfeat(openai): stream Responses API custom tool call input deltas (#42388)\nfeat(openai): support persistent reasoning output items (#42490)\nchore(model-profiles): refresh model profile data (#42479)\nfix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev (#42467)\nfix(model-profiles): preserve reasoning effort levels from models.dev (#42476)\nfix(openai): add reasoning effort levels for",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+      "published_at": "2026-12-18 07:52",
+      "tag": "langchain-openai==1.8.11",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain==1.7.0",
       "repo": "langchain-ai/langchain",
@@ -19,15 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
       "published_at": "2026-12-15 00:37",
       "tag": "langchain-openai==1.8.10",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-core==1.9.5",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-core==1.9.4\n\nrelease(core): 1.9.5 (#42478)\nrevert(core): undo the v3 `stream_events` deprecation on chat models (#42475)\nfeat(core): deprecate v3 `stream_events` on chat models (#42404)\nfix(core): end failed runs with an error event in `astream_events` v2 (#41820)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
-      "published_at": "2026-12-15 05:09",
-      "tag": "langchain-core==1.9.5",
       "source": "release"
     },
     {
@@ -58,6 +58,15 @@
       "source": "release"
     },
     {
+      "name": "ollama/ollama v0.40.24-rc2",
+      "repo": "ollama/ollama",
+      "description": "## MolmoWeb2\r\n\r\nAi2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.\r\n\r\n```\r\nollama pull molmoweb2:9b\r\n```\r\n\r\nNote: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page.\r\n\r\n## What's Changed\r\n\r\n* Clef 2 now runs on Windows and Linux by [@dhiltgen](https://github.com/dhiltgen) in [#2060",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "published_at": "2026-12-18 06:05",
+      "tag": "v0.40.24-rc2",
+      "source": "release"
+    },
+    {
       "name": "ollama/ollama v0.40.23",
       "repo": "ollama/ollama",
       "description": "## Nemotron 3.5 Decision 8B\r\n\r\nNVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.\r\n\r\n```\r\nollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\"\r\n```\r\n\r\n## Clef 2\r\n\r\nCloudflare's [clef-2](https://ollama.com/library/clef-2) is now supported lo",
@@ -73,15 +82,6 @@
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
       "published_at": "2026-12-06 00:41",
       "tag": "v0.40.22",
-      "source": "release"
-    },
-    {
-      "name": "ollama/ollama v0.40.21",
-      "repo": "ollama/ollama",
-      "description": "## Qwen4-35B-A3B \r\n\r\nAlibaba's new Qwen4-35B-A3B is now available. \r\n\r\n<img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" />\r\n\r\n## What's Changed\r\n* build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138\r\n* llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145\r\n* docs: document licenses field in show api by @mintlify[bot] in https://github",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
-      "published_at": "2026-12-04 11:20",
-      "tag": "v0.40.21",
       "source": "release"
     },
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.25",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Link Turbopack migration guide from webpack config error: #103516\n- Strip query strings from webpack asset paths in NFT traces: #103515\n- Add deprecation warning when using webpack bundler: #103499\n- Cache Next.js release code, docs and DevTools independently: #103356\n- fix(next-codemod): keep compatible eslint during upgrade: #103496\n- Invalidate the next-swc native cache when Docker build inputs change: #103471\n- Use an array for LoaderTree parallel routes: #103192\n\n### Mis",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
+      "published_at": "2026-12-18 07:47",
+      "tag": "v16.6.0-canary.25",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.24",
       "repo": "vercel/next.js",
       "description": "### Misc Changes\n\n- Turbopack: don't select an evaluation fragment of an unsplit module: #103459\n- turbopack: share sourcesContent between minified and unminified source maps: #103448\n- Turbopack: support webpack loader emitFile with sources referencing output assets: #102800\n- turbopack: box the turbopackUse attributes in ReferenceType: #103447\n- Update Turbopack linktime dependencies: #103460\n- Target the rendered fallback in the after() dev validation test: #103446\n- Handle oxfmt ignore direc",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.23",
       "published_at": "2026-12-17 02:57",
       "tag": "v16.6.0-canary.23",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.22",
-      "repo": "vercel/next.js",
-      "description": "### Misc Changes\n\n- Docs: Address comments on turbopack migration docs: #103421\n- Docs: Fixes and eval-grounded additions for Turbopack migration guide: #103321\n- Docs: Add a migration guide for moving webpack config to turbopack: #103237\n- Run repeated-query-matchers duplicate-value cases in deploy mode: #103411\n- Turbopack: `require()` executed scope hoisted modules too early: #103070\n\n### Credits \n\nHuge thanks to @andrewimm, @jimmyhmiller, @lukesandberg, and @mischnic for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.22",
-      "published_at": "2026-12-16 20:00",
-      "tag": "v16.6.0-canary.22",
       "source": "release"
     }
   ]
