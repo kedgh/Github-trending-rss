@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-19 11:17",
+  "updated": "2026-12-19 19:16",
   "count": 15,
   "items": [
     {
@@ -58,6 +58,15 @@
       "source": "release"
     },
     {
+      "name": "ollama/ollama v0.40.25-rc0",
+      "repo": "ollama/ollama",
+      "description": "## What's Changed\r\n* mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590\r\n* mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649\r\n* cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662\r\n* mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.co",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+      "published_at": "2026-12-19 17:09",
+      "tag": "v0.40.25-rc0",
+      "source": "release"
+    },
+    {
       "name": "ollama/ollama v0.40.24",
       "repo": "ollama/ollama",
       "description": "## MolmoWeb2\r\n\r\nAi2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.\r\n\r\n```\r\nollama pull molmoweb2:9b\r\n```\r\n\r\nNote: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page.\r\n\r\n## What's Changed\r\n\r\n* Clef 2 now runs on Windows and Linux by [@dhiltgen](https://github.com/dhiltgen) in [#2060",
@@ -73,15 +82,6 @@
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
       "published_at": "2026-12-15 04:48",
       "tag": "v0.40.23",
-      "source": "release"
-    },
-    {
-      "name": "ollama/ollama v0.40.22",
-      "repo": "ollama/ollama",
-      "description": "## Conversation paging\r\n\r\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.\r\n\r\nPaging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free. To change the size, expiratio",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "published_at": "2026-12-06 00:41",
-      "tag": "v0.40.22",
       "source": "release"
     },
     {
