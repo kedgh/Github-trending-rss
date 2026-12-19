@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-19 05:28",
+  "updated": "2026-12-19 11:17",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.26",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Move precompiled, test-unit, and native-ts config tests to Vercel CI: #103591\n- Isolate Go test inputs and synchronize flaky Turbopack tests: #103560\n- Move lint jobs and typechecking to Vercel CI: #103565\n- dev: log wall-clock timestamps in the development log file: #103569\n- Fix custom 500 adapter output in compile mode: #103575\n- Use the project’s package manager for agent feedback: #103567\n- Set up Vercel CI: #103433\n- Skip the importModule asset conflict test in Webpack ",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.26",
+      "published_at": "2026-12-19 07:42",
+      "tag": "v16.6.0-canary.26",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.25",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Link Turbopack migration guide from webpack config error: #103516\n- Strip query strings from webpack asset paths in NFT traces: #103515\n- Add deprecation warning when using webpack bundler: #103499\n- Cache Next.js release code, docs and DevTools independently: #103356\n- fix(next-codemod): keep compatible eslint during upgrade: #103496\n- Invalidate the next-swc native cache when Docker build inputs change: #103471\n- Use an array for LoaderTree parallel routes: #103192\n\n### Mis",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.24",
       "published_at": "2026-12-17 08:55",
       "tag": "v16.6.0-canary.24",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.23",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Make @next/mcp public again and re-enable its deploy tests: #102467\n- Don't publish a Turbopack dev route removed while compiling: #103325\n- Ignore HMR changes and cleanup from replaced Turbopack change subscriptions: #103323\n- Don't run after() callbacks from dev background validation renders: #103440\n- Use Oxlint for repository JavaScript and TypeScript, keeping ESLint for MDX: #103427\n\n### Misc Changes\n\n- Use TypeScript 7 in create-next-app unless ESLint is enabled: #10344",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.23",
-      "published_at": "2026-12-17 02:57",
-      "tag": "v16.6.0-canary.23",
       "source": "release"
     }
   ]
