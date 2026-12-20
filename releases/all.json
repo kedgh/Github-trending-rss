@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-20 04:44",
+  "updated": "2026-12-20 10:58",
   "count": 15,
   "items": [
     {
@@ -58,12 +58,12 @@
       "source": "release"
     },
     {
-      "name": "ollama/ollama v0.40.25-rc0",
+      "name": "ollama/ollama v0.40.25",
       "repo": "ollama/ollama",
       "description": "## What's Changed\r\n* mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590\r\n* mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649\r\n* cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662\r\n* mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.co",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
       "published_at": "2026-12-19 17:09",
-      "tag": "v0.40.25-rc0",
+      "tag": "v0.40.25",
       "source": "release"
     },
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.27",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Remove legacy git-clone tests from agents-md-e2e.test.js: #103626\n- Fix concurrent read-modify-write race in DevTools config middleware: #103623\n- Use fake timers in adaptive export crash-recovery unit tests: #103625\n- Lower the default image pixel limit to 8,192 x 8,192 and use a quarter of it for AVIF: #103602\n- fix(next/image): reduce chance of image optimizer cache keys collisions: #103600\n\n### Misc Changes\n\n- Move Rust and Turbopack CI jobs to Vercel CI: #103620\n- Fix ke",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
+      "published_at": "2026-12-20 07:39",
+      "tag": "v16.6.0-canary.27",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.26",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Move precompiled, test-unit, and native-ts config tests to Vercel CI: #103591\n- Isolate Go test inputs and synchronize flaky Turbopack tests: #103560\n- Move lint jobs and typechecking to Vercel CI: #103565\n- dev: log wall-clock timestamps in the development log file: #103569\n- Fix custom 500 adapter output in compile mode: #103575\n- Use the project’s package manager for agent feedback: #103567\n- Set up Vercel CI: #103433\n- Skip the importModule asset conflict test in Webpack ",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
       "published_at": "2026-12-18 07:47",
       "tag": "v16.6.0-canary.25",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.24",
-      "repo": "vercel/next.js",
-      "description": "### Misc Changes\n\n- Turbopack: don't select an evaluation fragment of an unsplit module: #103459\n- turbopack: share sourcesContent between minified and unminified source maps: #103448\n- Turbopack: support webpack loader emitFile with sources referencing output assets: #102800\n- turbopack: box the turbopackUse attributes in ReferenceType: #103447\n- Update Turbopack linktime dependencies: #103460\n- Target the rendered fallback in the after() dev validation test: #103446\n- Handle oxfmt ignore direc",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.24",
-      "published_at": "2026-12-17 08:55",
-      "tag": "v16.6.0-canary.24",
       "source": "release"
     }
   ]
