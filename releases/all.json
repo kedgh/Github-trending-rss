@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-21 04:56",
+  "updated": "2026-12-21 11:20",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.28",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Recover from OOM-killed static workers in next build: #103450\n\n### Credits \n\nHuge thanks to @lukesandberg for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
+      "published_at": "2026-12-21 07:41",
+      "tag": "v16.6.0-canary.28",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.27",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Remove legacy git-clone tests from agents-md-e2e.test.js: #103626\n- Fix concurrent read-modify-write race in DevTools config middleware: #103623\n- Use fake timers in adaptive export crash-recovery unit tests: #103625\n- Lower the default image pixel limit to 8,192 x 8,192 and use a quarter of it for AVIF: #103602\n- fix(next/image): reduce chance of image optimizer cache keys collisions: #103600\n\n### Misc Changes\n\n- Move Rust and Turbopack CI jobs to Vercel CI: #103620\n- Fix ke",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.26",
       "published_at": "2026-12-19 07:42",
       "tag": "v16.6.0-canary.26",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.25",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Link Turbopack migration guide from webpack config error: #103516\n- Strip query strings from webpack asset paths in NFT traces: #103515\n- Add deprecation warning when using webpack bundler: #103499\n- Cache Next.js release code, docs and DevTools independently: #103356\n- fix(next-codemod): keep compatible eslint during upgrade: #103496\n- Invalidate the next-swc native cache when Docker build inputs change: #103471\n- Use an array for LoaderTree parallel routes: #103192\n\n### Mis",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.25",
-      "published_at": "2026-12-18 07:47",
-      "tag": "v16.6.0-canary.25",
       "source": "release"
     }
   ]
