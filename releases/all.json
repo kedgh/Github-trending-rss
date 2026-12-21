@@ -1,33 +1,33 @@
 {
   "title": "Releases",
-  "updated": "2026-12-21 11:20",
+  "updated": "2026-12-21 21:53",
   "count": 15,
   "items": [
     {
-      "name": "langchain-ai/langchain langchain-fireworks==1.8.2",
+      "name": "langchain-ai/langchain langchain==1.7.1",
       "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-fireworks==1.8.1\n\nrelease(fireworks): 1.8.2 (#42533)\nchore(model-profiles): refresh model profile data (#42484)\nchore(model-profiles): refresh model profile data (#42479)\nfix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev (#42467)\nfix(fireworks): send langsmith gateway identity headers (#42468)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2",
-      "published_at": "2026-12-18 22:50",
-      "tag": "langchain-fireworks==1.8.2",
+      "description": "Changes since langchain==1.7.0\n\nrelease(langchain): 1.7.1 (#42573)\nfix(langchain): apply the default trace policy to the `model` node (#42569)\nfix(langchain): detect IPv6 in `PIIMiddleware` (#42521)\nfix(langchain): check new and edited user messages in `PIIMiddleware` (#42519)\nfeat: support Python 3.15 in model-profiles standard-tests, text-splitters and langchain_v1 (#42385)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+      "published_at": "2026-12-21 14:50",
+      "tag": "langchain==1.7.1",
       "source": "release"
     },
     {
-      "name": "langchain-ai/langchain langchain-openai==1.8.11",
+      "name": "langchain-ai/langchain langchain-openrouter==0.3.1",
       "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-openai==1.8.10\n\nrelease(openai): 1.8.11 (#42522)\nfeat(openai): stream Responses API custom tool call input deltas (#42388)\nfeat(openai): support persistent reasoning output items (#42490)\nchore(model-profiles): refresh model profile data (#42479)\nfix(model-profiles,openai,anthropic,fireworks): drop profiles for models removed from models.dev (#42467)\nfix(model-profiles): preserve reasoning effort levels from models.dev (#42476)\nfix(openai): add reasoning effort levels for",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
-      "published_at": "2026-12-18 07:52",
-      "tag": "langchain-openai==1.8.11",
+      "description": "Changes since langchain-openrouter==0.3.0\n\ntest(openrouter): replace retired audio test model (#42579)\nrelease(openrouter): 0.3.1 (#42576)\nchore(model-profiles): refresh model profile data (#42559)\nfeat: support Python 3.15 in partner packages (#42531)\nchore(model-profiles): refresh model profile data (#42529)\nchore(model-profiles): refresh model profile data (#42484)\nchore(model-profiles): refresh model profile data (#42479)\nchore(model-profiles): refresh model profile data (#42440)\nchore(model",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
+      "published_at": "2026-12-21 14:57",
+      "tag": "langchain-openrouter==0.3.1",
       "source": "release"
     },
     {
-      "name": "langchain-ai/langchain langchain==1.7.0",
+      "name": "langchain-ai/langchain langchain-fireworks==1.8.3",
       "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain==1.6.0\n\nrelease(langchain): 1.7.0 (#42480)\nperf(langchain): skip scrubbing omitted middleware inputs (#42462)\nfeat(langchain): deprecate the agent's v3 event streaming hooks (#42405)\nfix(langchain): redact `PIIMiddleware` output before it streams or persists (#41580)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
-      "published_at": "2026-12-15 08:01",
-      "tag": "langchain==1.7.0",
+      "description": "Changes since langchain-fireworks==1.8.2\n\nrelease(fireworks): 1.8.3 (#42577)\nchore(model-profiles): refresh model profile data (#42559)\nfeat: support Python 3.15 in partner packages (#42531)\nchore(model-profiles): refresh model profile data (#42529)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
+      "published_at": "2026-12-21 14:56",
+      "tag": "langchain-fireworks==1.8.3",
       "source": "release"
     },
     {
@@ -87,10 +87,19 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.16](https://github.com/n8n-io/n8n/compare/n8n@2.50.15...n8n@2.50.16) (2026-12-18)\n\n\n### Bug Fixes\n\n* **core, AI Agent Node:** Handle multi-block auto-fix replies and deduplicate retried tool actions ([#48083](https://github.com/n8n-io/n8n/issues/48083)) ([089c264](https://github.com/n8n-io/n8n/commit/089c2641f10af120df5c265d75ab32e10961b28f))\n* **core:** Abort and retry stalled Azure Blob requests ([#47003](https://github.com/n8n-io/n8n/issues/47003)) ([e1761af](https://github.com/n8n-i",
+      "description": "## [2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21)\n\n\n### Bug Fixes\n\n* **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c))\n* **editor:** Keep the \"Shared with me\" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-18 16:24",
+      "published_at": "2026-12-21 16:20",
       "tag": "v2",
+      "source": "release"
+    },
+    {
+      "name": "n8n-io/n8n n8n@2.50.17",
+      "repo": "n8n-io/n8n",
+      "description": "## [2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21)\n\n\n### Bug Fixes\n\n* **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c))\n* **editor:** Keep the \"Shared with me\" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17",
+      "published_at": "2026-12-21 16:20",
+      "tag": "n8n@2.50.17",
       "source": "release"
     },
     {
@@ -100,15 +109,6 @@
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
       "published_at": "2026-12-18 18:09",
       "tag": "stable",
-      "source": "release"
-    },
-    {
-      "name": "n8n-io/n8n n8n@3.6.8",
-      "repo": "n8n-io/n8n",
-      "description": "## [3.6.8](https://github.com/n8n-io/n8n/compare/n8n@3.6.7...n8n@3.6.8) (2026-12-18)\n\n\n### Bug Fixes\n\n* **Formstack Trigger Node:** Register webhooks with a handshake key ([#48135](https://github.com/n8n-io/n8n/issues/48135)) ([1453f24](https://github.com/n8n-io/n8n/commit/1453f24a975c1caaceba5dcf590a786b9a364864))\n\nDocker images now ship Node.js 26.15.1.\n\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48161?utm_source=github\" target=\"_bla",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8",
-      "published_at": "2026-12-18 18:09",
-      "tag": "n8n@3.6.8",
       "source": "release"
     },
     {
