@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-22 13:10",
+  "updated": "2026-12-22 21:14",
   "count": 15,
   "items": [
     {
@@ -87,28 +87,37 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21)\n\n\n### Bug Fixes\n\n* **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c))\n* **editor:** Keep the \"Shared with me\" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io",
+      "description": "## [2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22)\n\n\n### Bug Fixes\n\n* **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dia",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-21 16:20",
+      "published_at": "2026-12-22 16:21",
       "tag": "v2",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@2.50.17",
+      "name": "n8n-io/n8n n8n@2.50.18",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21)\n\n\n### Bug Fixes\n\n* **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c))\n* **editor:** Keep the \"Shared with me\" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17",
-      "published_at": "2026-12-21 16:20",
-      "tag": "n8n@2.50.17",
+      "description": "## [2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22)\n\n\n### Bug Fixes\n\n* **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dia",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.18",
+      "published_at": "2026-12-22 16:21",
+      "tag": "n8n@2.50.18",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n stable",
+      "name": "n8n-io/n8n n8n@3.8.0",
       "repo": "n8n-io/n8n",
-      "description": "## [3.6.8](https://github.com/n8n-io/n8n/compare/n8n@3.6.7...n8n@3.6.8) (2026-12-18)\n\n\n### Bug Fixes\n\n* **Formstack Trigger Node:** Register webhooks with a handshake key ([#48135](https://github.com/n8n-io/n8n/issues/48135)) ([1453f24](https://github.com/n8n-io/n8n/commit/1453f24a975c1caaceba5dcf590a786b9a364864))\n\nDocker images now ship Node.js 26.15.1.\n\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48161?utm_source=github\" target=\"_bla",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-18 18:09",
-      "tag": "stable",
+      "description": "# [3.8.0](https://github.com/n8n-io/n8n/compare/n8n@3.7.0...n8n@3.8.0) (2026-12-22)\n\n\n### Bug Fixes\n\n* **AI Agent Node:** Keep upstream chat model timeouts out of Sentry ([#48201](https://github.com/n8n-io/n8n/issues/48201)) ([f03cf7c](https://github.com/n8n-io/n8n/commit/f03cf7c01d2fb15fef4ce1920384f93ff5a06fc3))\n* **ai-builder:** Apply Assistant context cues for tools that call_tool runs ([#47217](https://github.com/n8n-io/n8n/issues/47217)) ([457296d](https://github.com/n8n-io/n8n/commit/4572",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.0",
+      "published_at": "2026-12-22 16:19",
+      "tag": "n8n@3.8.0",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.30",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Spawn static workers through a fork server with Turbopack: #101586\n\n### Misc Changes\n\n- Turbopack: skip RSC proxies already loaded by the RSC entry before deriving their chunk groups: #103674\n- Turbopack: resolve next/dynamic client metadata in the client context: #103571\n- Split long-running Next.js test suites for file-level parallelism: #103355\n- Replace arbitrary waitFor() calls with deterministic checks across test suites: #103637\n- review: disallow e2e GC tests in test-",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
+      "published_at": "2026-12-22 21:09",
+      "tag": "v16.6.0-canary.30",
       "source": "release"
     },
     {
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
       "published_at": "2026-12-20 07:39",
       "tag": "v16.6.0-canary.27",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.26",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Move precompiled, test-unit, and native-ts config tests to Vercel CI: #103591\n- Isolate Go test inputs and synchronize flaky Turbopack tests: #103560\n- Move lint jobs and typechecking to Vercel CI: #103565\n- dev: log wall-clock timestamps in the development log file: #103569\n- Fix custom 500 adapter output in compile mode: #103575\n- Use the project’s package manager for agent feedback: #103567\n- Set up Vercel CI: #103433\n- Skip the importModule asset conflict test in Webpack ",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.26",
-      "published_at": "2026-12-19 07:42",
-      "tag": "v16.6.0-canary.26",
       "source": "release"
     }
   ]
