@@ -1,8 +1,17 @@
 {
   "title": "Releases",
-  "updated": "2026-12-22 21:14",
+  "updated": "2026-12-23 06:39",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain-anthropic==1.9.3",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-anthropic==1.9.2\n\nrelease(anthropic): 1.9.3 (#42594)\nfix(anthropic,langchain): parse structured output from the last text block (#42593)\nfeat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 (#42592)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
+      "published_at": "2026-12-23 00:07",
+      "tag": "langchain-anthropic==1.9.3",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain==1.7.1",
       "repo": "langchain-ai/langchain",
@@ -19,15 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
       "published_at": "2026-12-21 14:57",
       "tag": "langchain-openrouter==0.3.1",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-fireworks==1.8.3",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-fireworks==1.8.2\n\nrelease(fireworks): 1.8.3 (#42577)\nchore(model-profiles): refresh model profile data (#42559)\nfeat: support Python 3.15 in partner packages (#42531)\nchore(model-profiles): refresh model profile data (#42529)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
-      "published_at": "2026-12-21 14:56",
-      "tag": "langchain-fireworks==1.8.3",
       "source": "release"
     },
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.31",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Clarify prerender debug hints for intercepted routes: #103751\n- perf(server): optimize dynamic route matching, path decoding, and query param normalization: #103709\n- Trace dev compilation in both bundlers and flush traces while running: #103455\n- Record OpenTelemetry SDK spans in Request Insights and preserve dev validation traces: #102424\n- Share a sink-neutral Span with Request Insights: #102322\n- Document fixes for reads that suspend inside a Suspense fallback: #103736\n- ",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.31",
+      "published_at": "2026-12-23 05:08",
+      "tag": "v16.6.0-canary.31",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.30",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Spawn static workers through a fork server with Turbopack: #101586\n\n### Misc Changes\n\n- Turbopack: skip RSC proxies already loaded by the RSC entry before deriving their chunk groups: #103674\n- Turbopack: resolve next/dynamic client metadata in the client context: #103571\n- Split long-running Next.js test suites for file-level parallelism: #103355\n- Replace arbitrary waitFor() calls with deterministic checks across test suites: #103637\n- review: disallow e2e GC tests in test-",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
       "published_at": "2026-12-21 07:41",
       "tag": "v16.6.0-canary.28",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.27",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Remove legacy git-clone tests from agents-md-e2e.test.js: #103626\n- Fix concurrent read-modify-write race in DevTools config middleware: #103623\n- Use fake timers in adaptive export crash-recovery unit tests: #103625\n- Lower the default image pixel limit to 8,192 x 8,192 and use a quarter of it for AVIF: #103602\n- fix(next/image): reduce chance of image optimizer cache keys collisions: #103600\n\n### Misc Changes\n\n- Move Rust and Turbopack CI jobs to Vercel CI: #103620\n- Fix ke",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.27",
-      "published_at": "2026-12-20 07:39",
-      "tag": "v16.6.0-canary.27",
       "source": "release"
     }
   ]
