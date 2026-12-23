@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-23 12:12",
+  "updated": "2026-12-23 20:55",
   "count": 15,
   "items": [
     {
@@ -87,28 +87,37 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22)\n\n\n### Bug Fixes\n\n* **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dia",
+      "description": "## [2.50.19](https://github.com/n8n-io/n8n/compare/n8n@2.50.18...n8n@2.50.19) (2026-12-23)\n\n\n### Bug Fixes\n\n* **Calendly Node:** Use PKCE for OAuth2 connections ([#48486](https://github.com/n8n-io/n8n/issues/48486)) ([49c61a9](https://github.com/n8n-io/n8n/commit/49c61a9abb0575d1f0f11c68bc3e9b19169cfe57))\n* **core:** Show execution data when a sub-workflow uses a team project credential ([#48484](https://github.com/n8n-io/n8n/issues/48484)) ([45b51e3](https://github.com/n8n-io/n8n/commit/45b51e3",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-22 16:21",
+      "published_at": "2026-12-23 17:27",
       "tag": "v2",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@2.50.18",
+      "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22)\n\n\n### Bug Fixes\n\n* **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dia",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.18",
-      "published_at": "2026-12-22 16:21",
-      "tag": "n8n@2.50.18",
+      "description": "## [3.7.5](https://github.com/n8n-io/n8n/compare/n8n@3.7.4...n8n@3.7.5) (2026-12-23)\n\n\n### Bug Fixes\n\n* **ai-builder:** Keep onboarding prompts queued while the Assistant opens ([#48530](https://github.com/n8n-io/n8n/issues/48530)) ([2e7694e](https://github.com/n8n-io/n8n/commit/2e7694ec05e8a79fcfb82dbec7f0ea0497014959))\n* **core:** Read Azure Blob buffers with a single request ([#48362](https://github.com/n8n-io/n8n/issues/48362)) ([4202df4](https://github.com/n8n-io/n8n/commit/4202df420371aee2",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+      "published_at": "2026-12-23 17:36",
+      "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.8.0",
+      "name": "n8n-io/n8n n8n@3.7.5",
       "repo": "n8n-io/n8n",
-      "description": "# [3.8.0](https://github.com/n8n-io/n8n/compare/n8n@3.7.0...n8n@3.8.0) (2026-12-22)\n\n\n### Bug Fixes\n\n* **AI Agent Node:** Keep upstream chat model timeouts out of Sentry ([#48201](https://github.com/n8n-io/n8n/issues/48201)) ([f03cf7c](https://github.com/n8n-io/n8n/commit/f03cf7c01d2fb15fef4ce1920384f93ff5a06fc3))\n* **ai-builder:** Apply Assistant context cues for tools that call_tool runs ([#47217](https://github.com/n8n-io/n8n/issues/47217)) ([457296d](https://github.com/n8n-io/n8n/commit/4572",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.0",
-      "published_at": "2026-12-22 16:19",
-      "tag": "n8n@3.8.0",
+      "description": "## [3.7.5](https://github.com/n8n-io/n8n/compare/n8n@3.7.4...n8n@3.7.5) (2026-12-23)\n\n\n### Bug Fixes\n\n* **ai-builder:** Keep onboarding prompts queued while the Assistant opens ([#48530](https://github.com/n8n-io/n8n/issues/48530)) ([2e7694e](https://github.com/n8n-io/n8n/commit/2e7694ec05e8a79fcfb82dbec7f0ea0497014959))\n* **core:** Read Azure Blob buffers with a single request ([#48362](https://github.com/n8n-io/n8n/issues/48362)) ([4202df4](https://github.com/n8n-io/n8n/commit/4202df420371aee2",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5",
+      "published_at": "2026-12-23 17:36",
+      "tag": "n8n@3.7.5",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.32",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- feat(mcp): stabilize mcpServer and restrict /_next/mcp to loopback peers: #103590\n- Fix escheck-output: avoid ?? in client-bundled route-pattern-normalizer: #103753\n- perf(server): pre-index static assets, static routes, and direct App Route dispatch in router-server: #103708\n\n### Misc Changes\n\n- docs: link Preserving UI state and name useLinkStatus as an alternative: #103756\n\n### Credits \n\nHuge thanks to @andrewimm, @aurorascharff, and @timneutkens for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
+      "published_at": "2026-12-23 16:09",
+      "tag": "v16.6.0-canary.32",
       "source": "release"
     },
     {
@@ -123,19 +132,10 @@
     {
       "name": "vercel/next.js v16.6.0-canary.30",
       "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Spawn static workers through a fork server with Turbopack: #101586\n\n### Misc Changes\n\n- Turbopack: skip RSC proxies already loaded by the RSC entry before deriving their chunk groups: #103674\n- Turbopack: resolve next/dynamic client metadata in the client context: #103571\n- Split long-running Next.js test suites for file-level parallelism: #103355\n- Replace arbitrary waitFor() calls with deterministic checks across test suites: #103637\n- review: disallow e2e GC tests in test-",
+      "description": "### Core Changes\r\n\r\n- perf(server): add buffered sendResponse fast path, use streamToNodeResponse, and lazy-init NextRequest.nextUrl & NextResponse.cookies: #103640\r\n- Enable cross-language LTO for primary native targets: #98001\r\n- Write compact manifests in production builds: #103667\r\n- Fix ReplayableNodeStream per-request memory over-retention: #103642\r\n- Spawn static workers through a fork server with Turbopack: #101586\r\n\r\n### Misc Changes\r\n\r\n- Turbopack: add text/css+isolated content type fo",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
       "published_at": "2026-12-22 21:09",
       "tag": "v16.6.0-canary.30",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.28",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Recover from OOM-killed static workers in next build: #103450\n\n### Credits \n\nHuge thanks to @lukesandberg for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.28",
-      "published_at": "2026-12-21 07:41",
-      "tag": "v16.6.0-canary.28",
       "source": "release"
     }
   ]
