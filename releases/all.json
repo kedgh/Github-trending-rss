@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-23 20:55",
+  "updated": "2026-12-24 06:27",
   "count": 15,
   "items": [
     {
@@ -112,30 +112,30 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.34",
+      "repo": "vercel/next.js",
+      "description": "### Misc Changes\n\n- Add .verify/environment.json for code review verification: #103754\n- skills(next-performance): mention --json for Request Insights details: #103765\n\n### Credits \n\nHuge thanks to @timneutkens and @wbinnssmith for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.34",
+      "published_at": "2026-12-24 02:15",
+      "tag": "v16.6.0-canary.34",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.33",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Isolate config loading for Request Insights server discovery: #103764\n- Turbopack: add Module Federation remote consumption: #97625\n- test: fix remaining flaky PR test suites: #103772\n- perf(server): memoize RouteModule.prepare lookups, avoid empty rewrite clones, and lazy-init AfterContext: #103639\n- Reuse filesystem route matches and share static response delivery in next start: #103760\n- Speed up Vercel CI tests, tighten cache inputs, and fix passedTestKey: #103729\n- Remov",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.33",
+      "published_at": "2026-12-24 01:25",
+      "tag": "v16.6.0-canary.33",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.32",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- feat(mcp): stabilize mcpServer and restrict /_next/mcp to loopback peers: #103590\n- Fix escheck-output: avoid ?? in client-bundled route-pattern-normalizer: #103753\n- perf(server): pre-index static assets, static routes, and direct App Route dispatch in router-server: #103708\n\n### Misc Changes\n\n- docs: link Preserving UI state and name useLinkStatus as an alternative: #103756\n\n### Credits \n\nHuge thanks to @andrewimm, @aurorascharff, and @timneutkens for helping!",
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
       "published_at": "2026-12-23 16:09",
       "tag": "v16.6.0-canary.32",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.31",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Clarify prerender debug hints for intercepted routes: #103751\n- perf(server): optimize dynamic route matching, path decoding, and query param normalization: #103709\n- Trace dev compilation in both bundlers and flush traces while running: #103455\n- Record OpenTelemetry SDK spans in Request Insights and preserve dev validation traces: #102424\n- Share a sink-neutral Span with Request Insights: #102322\n- Document fixes for reads that suspend inside a Suspense fallback: #103736\n- ",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.31",
-      "published_at": "2026-12-23 05:08",
-      "tag": "v16.6.0-canary.31",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.30",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\r\n\r\n- perf(server): add buffered sendResponse fast path, use streamToNodeResponse, and lazy-init NextRequest.nextUrl & NextResponse.cookies: #103640\r\n- Enable cross-language LTO for primary native targets: #98001\r\n- Write compact manifests in production builds: #103667\r\n- Fix ReplayableNodeStream per-request memory over-retention: #103642\r\n- Spawn static workers through a fork server with Turbopack: #101586\r\n\r\n### Misc Changes\r\n\r\n- Turbopack: add text/css+isolated content type fo",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.30",
-      "published_at": "2026-12-22 21:09",
-      "tag": "v16.6.0-canary.30",
       "source": "release"
     }
   ]
