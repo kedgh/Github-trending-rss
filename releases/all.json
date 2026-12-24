@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-24 12:18",
+  "updated": "2026-12-24 20:59",
   "count": 15,
   "items": [
     {
@@ -58,6 +58,15 @@
       "source": "release"
     },
     {
+      "name": "ollama/ollama v0.40.26-rc1",
+      "repo": "ollama/ollama",
+      "description": "## What's Changed\r\n* mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in https://github.com/ollama/ollama/pull/20734\r\n* openai: buffer streamed Responses API text and reasoning by item by @jmorganca in https://github.com/ollama/ollama/pull/20733\r\n* parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in https://github.com/ollama/ollama/pull/20728\r\n* openai: accept blank tool call arguments by @milennalim in https://github.com/ollama/",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+      "published_at": "2026-12-24 12:43",
+      "tag": "v0.40.26-rc1",
+      "source": "release"
+    },
+    {
       "name": "ollama/ollama v0.40.25",
       "repo": "ollama/ollama",
       "description": "## What's Changed\r\n* mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590\r\n* mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649\r\n* cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662\r\n* mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.co",
@@ -76,39 +85,30 @@
       "source": "release"
     },
     {
-      "name": "ollama/ollama v0.40.23",
-      "repo": "ollama/ollama",
-      "description": "## Nemotron 3.5 Decision 8B\r\n\r\nNVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.\r\n\r\n```\r\nollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\"\r\n```\r\n\r\n## Clef 2\r\n\r\nCloudflare's [clef-2](https://ollama.com/library/clef-2) is now supported lo",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
-      "published_at": "2026-12-15 04:48",
-      "tag": "v0.40.23",
-      "source": "release"
-    },
-    {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.19](https://github.com/n8n-io/n8n/compare/n8n@2.50.18...n8n@2.50.19) (2026-12-23)\n\n\n### Bug Fixes\n\n* **Calendly Node:** Use PKCE for OAuth2 connections ([#48486](https://github.com/n8n-io/n8n/issues/48486)) ([49c61a9](https://github.com/n8n-io/n8n/commit/49c61a9abb0575d1f0f11c68bc3e9b19169cfe57))\n* **core:** Show execution data when a sub-workflow uses a team project credential ([#48484](https://github.com/n8n-io/n8n/issues/48484)) ([45b51e3](https://github.com/n8n-io/n8n/commit/45b51e3",
+      "description": "## [2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)\n\n\n### Bug Fixes\n\n* **core:** Send Content-MD5 on S3 DeleteObjects requests ([#48492](https://github.com/n8n-io/n8n/issues/48492)) ([e03db37](https://github.com/n8n-io/n8n/commit/e03db3720deebce03ef37aebf4291b87d4a58d26))\n* **Linear Node:** Mark the API key as required ([#48624](https://github.com/n8n-io/n8n/issues/48624)) ([e81b24f](https://github.com/n8n-io/n8n/commit/e81b24f9aa5c176bd9149d2d20eac4f5c491b",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-23 17:27",
+      "published_at": "2026-12-24 16:18",
       "tag": "v2",
       "source": "release"
     },
     {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.7.5](https://github.com/n8n-io/n8n/compare/n8n@3.7.4...n8n@3.7.5) (2026-12-23)\n\n\n### Bug Fixes\n\n* **ai-builder:** Keep onboarding prompts queued while the Assistant opens ([#48530](https://github.com/n8n-io/n8n/issues/48530)) ([2e7694e](https://github.com/n8n-io/n8n/commit/2e7694ec05e8a79fcfb82dbec7f0ea0497014959))\n* **core:** Read Azure Blob buffers with a single request ([#48362](https://github.com/n8n-io/n8n/issues/48362)) ([4202df4](https://github.com/n8n-io/n8n/commit/4202df420371aee2",
+      "description": "## [3.7.6](https://github.com/n8n-io/n8n/compare/n8n@3.7.5...n8n@3.7.6) (2026-12-24)\n\n\n### Bug Fixes\n\n* **core:** Name the n8n version when a promotion branch has no manifest.json ([#48495](https://github.com/n8n-io/n8n/issues/48495)) ([5436579](https://github.com/n8n-io/n8n/commit/5436579d2bdf22c8794e91826e62eea86f8900ed))\n* **core:** Remove SSO project access when the project roles claim is missing ([#48595](https://github.com/n8n-io/n8n/issues/48595)) ([d93aecb](https://github.com/n8n-io/n8n/",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-23 17:36",
+      "published_at": "2026-12-24 16:27",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.7.5",
+      "name": "n8n-io/n8n n8n@3.7.6",
       "repo": "n8n-io/n8n",
-      "description": "## [3.7.5](https://github.com/n8n-io/n8n/compare/n8n@3.7.4...n8n@3.7.5) (2026-12-23)\n\n\n### Bug Fixes\n\n* **ai-builder:** Keep onboarding prompts queued while the Assistant opens ([#48530](https://github.com/n8n-io/n8n/issues/48530)) ([2e7694e](https://github.com/n8n-io/n8n/commit/2e7694ec05e8a79fcfb82dbec7f0ea0497014959))\n* **core:** Read Azure Blob buffers with a single request ([#48362](https://github.com/n8n-io/n8n/issues/48362)) ([4202df4](https://github.com/n8n-io/n8n/commit/4202df420371aee2",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5",
-      "published_at": "2026-12-23 17:36",
-      "tag": "n8n@3.7.5",
+      "description": "## [3.7.6](https://github.com/n8n-io/n8n/compare/n8n@3.7.5...n8n@3.7.6) (2026-12-24)\n\n\n### Bug Fixes\n\n* **core:** Name the n8n version when a promotion branch has no manifest.json ([#48495](https://github.com/n8n-io/n8n/issues/48495)) ([5436579](https://github.com/n8n-io/n8n/commit/5436579d2bdf22c8794e91826e62eea86f8900ed))\n* **core:** Remove SSO project access when the project roles claim is missing ([#48595](https://github.com/n8n-io/n8n/issues/48595)) ([d93aecb](https://github.com/n8n-io/n8n/",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.6",
+      "published_at": "2026-12-24 16:27",
+      "tag": "n8n@3.7.6",
       "source": "release"
     },
     {
