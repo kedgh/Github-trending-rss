@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-25 06:22",
+  "updated": "2026-12-25 11:59",
   "count": 15,
   "items": [
     {
@@ -60,7 +60,7 @@
     {
       "name": "ollama/ollama v0.40.26",
       "repo": "ollama/ollama",
-      "description": "## What's Changed\r\n* mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in https://github.com/ollama/ollama/pull/20734\r\n* openai: buffer streamed Responses API text and reasoning by item by @jmorganca in https://github.com/ollama/ollama/pull/20733\r\n* parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in https://github.com/ollama/ollama/pull/20728\r\n* openai: accept blank tool call arguments by @milennalim in https://github.com/ollama/",
+      "description": "## What's Changed\r\n\r\n* More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855)\r\n* Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855)\r\n* Faster streaming of long responses through the OpenAI-compatible Responses API (#20733)\r\n* `/v1/chat/completions` no longer returns an error when an earlier tool call has empty arguments (#20595)\r\n* Fixed the macOS install script failing to launch Ollama on",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
       "published_at": "2026-12-24 12:43",
       "tag": "v0.40.26",
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.35",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811\n- Run Switchyard under Go's race detector in CI: #101792\n- Lint Switchyard's Go code in CI: #102266\n- Fix golangci-lint findings in Switchyard's Go code: #103528\n- switchyard: separate picking a handler from forwarding to route.go workers: #103806\n- switchyard: give each part of the Go code its own folder: #103805\n- switchyard: send route.go requests with a body di",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
+      "published_at": "2026-12-25 07:44",
+      "tag": "v16.6.0-canary.35",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.34",
       "repo": "vercel/next.js",
       "description": "### Misc Changes\n\n- Add .verify/environment.json for code review verification: #103754\n- skills(next-performance): mention --json for Request Insights details: #103765\n\n### Credits \n\nHuge thanks to @timneutkens and @wbinnssmith for helping!",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.33",
       "published_at": "2026-12-24 01:25",
       "tag": "v16.6.0-canary.33",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.32",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- feat(mcp): stabilize mcpServer and restrict /_next/mcp to loopback peers: #103590\n- Fix escheck-output: avoid ?? in client-bundled route-pattern-normalizer: #103753\n- perf(server): pre-index static assets, static routes, and direct App Route dispatch in router-server: #103708\n\n### Misc Changes\n\n- docs: link Preserving UI state and name useLinkStatus as an alternative: #103756\n\n### Credits \n\nHuge thanks to @andrewimm, @aurorascharff, and @timneutkens for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.32",
-      "published_at": "2026-12-23 16:09",
-      "tag": "v16.6.0-canary.32",
       "source": "release"
     }
   ]
