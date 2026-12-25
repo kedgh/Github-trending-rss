@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-25 11:59",
+  "updated": "2026-12-25 20:52",
   "count": 15,
   "items": [
     {
@@ -31,6 +31,15 @@
       "source": "release"
     },
     {
+      "name": "langgenius/dify 1.21.1",
+      "repo": "langgenius/dify",
+      "description": "**Dify 1.21.1 lets you build and test apps from Claude Code or Codex and choose what each connected MCP agent can access.** Point and Talk turns a spoken or typed request into edits on your workflow canvas. Studio opens faster, and long-running Celery workers get a fix for a Redis memory leak. If you run a rolling deployment, review the worker upgrade order before you start.\r\n\r\n[Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "published_at": "2026-12-25 12:20",
+      "tag": "1.21.1",
+      "source": "release"
+    },
+    {
       "name": "langgenius/dify 1.21.0",
       "repo": "langgenius/dify",
       "description": "**Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.\n\n\n[Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvem",
@@ -46,15 +55,6 @@
       "url": "https://github.com/langgenius/dify/releases/tag/1.20.0",
       "published_at": "2026-11-18 17:55",
       "tag": "1.20.0",
-      "source": "release"
-    },
-    {
-      "name": "langgenius/dify 1.19.0",
-      "repo": "langgenius/dify",
-      "description": "**Dify 1.19.0 brings nested workflow tracing to your observability tools.** Follow a workflow into the Workflow Tools it calls, inspect the steps inside each invocation, and keep the LLM context alongside the execution tree.\r\n\r\nThis release also makes Workflow Tools portable with App packages, adds Skill Hub automation, and makes Agent files easier to upload and preview. The bundled plugin daemon is upgraded to **0.6.14-local**.\r\n\r\n[Release highlights](#user-content-release-highlights) · [Upgrad",
-      "url": "https://github.com/langgenius/dify/releases/tag/1.19.0",
-      "published_at": "2026-11-04 15:36",
-      "tag": "1.19.0",
       "source": "release"
     },
     {
