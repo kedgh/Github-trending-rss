@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-26 06:20",
+  "updated": "2026-12-26 11:57",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.36",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- docs: explain file-based social image origins: #103881\n- Fix route announcements after browser translation: #103053\n- Stabilize the agentFeedback config option: #102960\n- refactor(server): fold prepareAppRouteFast into prepareImplBody and unify app-route execution: #103812\n\n### Misc Changes\n\n- docs: say when connection() and no-store aren't needed with Cache Components: #103900\n- docs: say that a returned failure is cached in `use cache`: #103880\n- docs: show how to select th",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.36",
+      "published_at": "2026-12-26 07:46",
+      "tag": "v16.6.0-canary.36",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.35",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811\n- Run Switchyard under Go's race detector in CI: #101792\n- Lint Switchyard's Go code in CI: #102266\n- Fix golangci-lint findings in Switchyard's Go code: #103528\n- switchyard: separate picking a handler from forwarding to route.go workers: #103806\n- switchyard: give each part of the Go code its own folder: #103805\n- switchyard: send route.go requests with a body di",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.34",
       "published_at": "2026-12-24 02:15",
       "tag": "v16.6.0-canary.34",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.33",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Isolate config loading for Request Insights server discovery: #103764\n- Turbopack: add Module Federation remote consumption: #97625\n- test: fix remaining flaky PR test suites: #103772\n- perf(server): memoize RouteModule.prepare lookups, avoid empty rewrite clones, and lazy-init AfterContext: #103639\n- Reuse filesystem route matches and share static response delivery in next start: #103760\n- Speed up Vercel CI tests, tighten cache inputs, and fix passedTestKey: #103729\n- Remov",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.33",
-      "published_at": "2026-12-24 01:25",
-      "tag": "v16.6.0-canary.33",
       "source": "release"
     }
   ]
