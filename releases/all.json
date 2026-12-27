@@ -1,8 +1,17 @@
 {
   "title": "Releases",
-  "updated": "2026-12-27 05:15",
+  "updated": "2026-12-27 11:39",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain-core==1.9.7",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-core==1.9.6\n\nrelease(core): 1.9.7 (#42663)\nfix(core): default to empty properties in `BaseTool.args` (#39916)\nchore(core): add @override annotations (#42582)\nchore(core): bump mypy to 2.5 (#42538)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "published_at": "2026-12-27 06:43",
+      "tag": "langchain-core==1.9.7",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain-anthropic==1.9.3",
       "repo": "langchain-ai/langchain",
@@ -19,15 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
       "published_at": "2026-12-21 14:50",
       "tag": "langchain==1.7.1",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain-openrouter==0.3.1",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain-openrouter==0.3.0\n\ntest(openrouter): replace retired audio test model (#42579)\nrelease(openrouter): 0.3.1 (#42576)\nchore(model-profiles): refresh model profile data (#42559)\nfeat: support Python 3.15 in partner packages (#42531)\nchore(model-profiles): refresh model profile data (#42529)\nchore(model-profiles): refresh model profile data (#42484)\nchore(model-profiles): refresh model profile data (#42479)\nchore(model-profiles): refresh model profile data (#42440)\nchore(model",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
-      "published_at": "2026-12-21 14:57",
-      "tag": "langchain-openrouter==0.3.1",
       "source": "release"
     },
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.37",
+      "repo": "vercel/next.js",
+      "description": "### Misc Changes\n\n- docs: explain how the route announcer affects Playwright tests: #103915\n- docs: add missing imports to auth and webhook examples: #103909\n\n### Credits \n\nHuge thanks to @aurorascharff for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.37",
+      "published_at": "2026-12-27 07:44",
+      "tag": "v16.6.0-canary.37",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.36",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- docs: explain file-based social image origins: #103881\n- Fix route announcements after browser translation: #103053\n- Stabilize the agentFeedback config option: #102960\n- refactor(server): fold prepareAppRouteFast into prepareImplBody and unify app-route execution: #103812\n\n### Misc Changes\n\n- docs: say when connection() and no-store aren't needed with Cache Components: #103900\n- docs: say that a returned failure is cached in `use cache`: #103880\n- docs: show how to select th",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
       "published_at": "2026-12-25 07:44",
       "tag": "v16.6.0-canary.35",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.34",
-      "repo": "vercel/next.js",
-      "description": "### Misc Changes\n\n- Add .verify/environment.json for code review verification: #103754\n- skills(next-performance): mention --json for Request Insights details: #103765\n\n### Credits \n\nHuge thanks to @timneutkens and @wbinnssmith for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.34",
-      "published_at": "2026-12-24 02:15",
-      "tag": "v16.6.0-canary.34",
       "source": "release"
     }
   ]
