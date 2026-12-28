@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-28 05:44",
+  "updated": "2026-12-28 12:01",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.38",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Warn in Turbopack when root app/not-found is defined without a root layout: #103886\n- fix(next-codemod): write Yarn resolutions to workspace root package.json: #103891\n- Set cwd and NODE_ENV and fall back safely when next upgrade loads next.config: #103888\n- fix(next-codemod): report clear error when react is aliased via npm:: #103890\n- fix(next-codemod): avoid false warning after ESLint flat-config migration: #103892\n- UTF-8 encode non-Latin-1 segments before btoa in segment",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38",
+      "published_at": "2026-12-28 07:53",
+      "tag": "v16.6.0-canary.38",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.37",
       "repo": "vercel/next.js",
       "description": "### Misc Changes\n\n- docs: explain how the route announcer affects Playwright tests: #103915\n- docs: add missing imports to auth and webhook examples: #103909\n\n### Credits \n\nHuge thanks to @aurorascharff for helping!",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.36",
       "published_at": "2026-12-26 07:46",
       "tag": "v16.6.0-canary.36",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.35",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- refactor(server): unify sendResponse with preset-header writeHead and deduplicate lazy Response helpers: #103811\n- Run Switchyard under Go's race detector in CI: #101792\n- Lint Switchyard's Go code in CI: #102266\n- Fix golangci-lint findings in Switchyard's Go code: #103528\n- switchyard: separate picking a handler from forwarding to route.go workers: #103806\n- switchyard: give each part of the Go code its own folder: #103805\n- switchyard: send route.go requests with a body di",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.35",
-      "published_at": "2026-12-25 07:44",
-      "tag": "v16.6.0-canary.35",
       "source": "release"
     }
   ]
