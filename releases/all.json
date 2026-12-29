@@ -1,8 +1,17 @@
 {
   "title": "Releases",
-  "updated": "2026-12-29 09:23",
+  "updated": "2026-12-29 22:17",
   "count": 15,
   "items": [
+    {
+      "name": "langchain-ai/langchain langchain-core==1.9.8",
+      "repo": "langchain-ai/langchain",
+      "description": "Changes since langchain-core==1.9.7\n\nrelease(core): 1.9.8 (#42700)\nfix(core): keep declared message fields when converting message dicts (#42696)",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "published_at": "2026-12-29 10:04",
+      "tag": "langchain-core==1.9.8",
+      "source": "release"
+    },
     {
       "name": "langchain-ai/langchain langchain-core==1.9.7",
       "repo": "langchain-ai/langchain",
@@ -19,15 +28,6 @@
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
       "published_at": "2026-12-23 00:07",
       "tag": "langchain-anthropic==1.9.3",
-      "source": "release"
-    },
-    {
-      "name": "langchain-ai/langchain langchain==1.7.1",
-      "repo": "langchain-ai/langchain",
-      "description": "Changes since langchain==1.7.0\n\nrelease(langchain): 1.7.1 (#42573)\nfix(langchain): apply the default trace policy to the `model` node (#42569)\nfix(langchain): detect IPv6 in `PIIMiddleware` (#42521)\nfix(langchain): check new and edited user messages in `PIIMiddleware` (#42519)\nfeat: support Python 3.15 in model-profiles standard-tests, text-splitters and langchain_v1 (#42385)",
-      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
-      "published_at": "2026-12-21 14:50",
-      "tag": "langchain==1.7.1",
       "source": "release"
     },
     {
@@ -87,28 +87,28 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)\n\n\n### Bug Fixes\n\n* **core:** Send Content-MD5 on S3 DeleteObjects requests ([#48492](https://github.com/n8n-io/n8n/issues/48492)) ([e03db37](https://github.com/n8n-io/n8n/commit/e03db3720deebce03ef37aebf4291b87d4a58d26))\n* **Linear Node:** Mark the API key as required ([#48624](https://github.com/n8n-io/n8n/issues/48624)) ([e81b24f](https://github.com/n8n-io/n8n/commit/e81b24f9aa5c176bd9149d2d20eac4f5c491b",
+      "description": "## [2.50.21](https://github.com/n8n-io/n8n/compare/n8n@2.50.20...n8n@2.50.21) (2026-12-29)\n\n\n### Features\n\n* **core:** Let pruning remove workflow versions saved over MCP ([#48857](https://github.com/n8n-io/n8n/issues/48857)) ([182104f](https://github.com/n8n-io/n8n/commit/182104f6fbb8e895467273adfc5c2ef99cb2ae77))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48891?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-imag",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-24 16:18",
+      "published_at": "2026-12-29 16:19",
       "tag": "v2",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n stable",
+      "name": "n8n-io/n8n n8n@2.50.21",
       "repo": "n8n-io/n8n",
-      "description": "## [3.7.6](https://github.com/n8n-io/n8n/compare/n8n@3.7.5...n8n@3.7.6) (2026-12-24)\n\n\n### Bug Fixes\n\n* **core:** Name the n8n version when a promotion branch has no manifest.json ([#48495](https://github.com/n8n-io/n8n/issues/48495)) ([5436579](https://github.com/n8n-io/n8n/commit/5436579d2bdf22c8794e91826e62eea86f8900ed))\n* **core:** Remove SSO project access when the project roles claim is missing ([#48595](https://github.com/n8n-io/n8n/issues/48595)) ([d93aecb](https://github.com/n8n-io/n8n/",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-24 16:27",
-      "tag": "stable",
+      "description": "## [2.50.21](https://github.com/n8n-io/n8n/compare/n8n@2.50.20...n8n@2.50.21) (2026-12-29)\n\n\n### Features\n\n* **core:** Let pruning remove workflow versions saved over MCP ([#48857](https://github.com/n8n-io/n8n/issues/48857)) ([182104f](https://github.com/n8n-io/n8n/commit/182104f6fbb8e895467273adfc5c2ef99cb2ae77))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48891?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-imag",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.21",
+      "published_at": "2026-12-29 16:19",
+      "tag": "n8n@2.50.21",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.7.6",
+      "name": "n8n-io/n8n n8n@1.123.113",
       "repo": "n8n-io/n8n",
-      "description": "## [3.7.6](https://github.com/n8n-io/n8n/compare/n8n@3.7.5...n8n@3.7.6) (2026-12-24)\n\n\n### Bug Fixes\n\n* **core:** Name the n8n version when a promotion branch has no manifest.json ([#48495](https://github.com/n8n-io/n8n/issues/48495)) ([5436579](https://github.com/n8n-io/n8n/commit/5436579d2bdf22c8794e91826e62eea86f8900ed))\n* **core:** Remove SSO project access when the project roles claim is missing ([#48595](https://github.com/n8n-io/n8n/issues/48595)) ([d93aecb](https://github.com/n8n-io/n8n/",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.6",
-      "published_at": "2026-12-24 16:27",
-      "tag": "n8n@3.7.6",
+      "description": "## [1.123.113](https://github.com/n8n-io/n8n/compare/n8n@1.123.112...n8n@1.123.113) (2026-12-29)\n\n\n### Bug Fixes\n\n* Bump axios, undici, vue-i18n, vite and other dependencies on 1.x ([#48026](https://github.com/n8n-io/n8n/issues/48026)) ([fa529d1](https://github.com/n8n-io/n8n/commit/fa529d1bfa95441388874255391508ae2dbb8a72))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48890?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" da",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.113",
+      "published_at": "2026-12-29 17:15",
+      "tag": "n8n@1.123.113",
       "source": "release"
     },
     {
