@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-30 21:27",
+  "updated": "2026-12-31 07:53",
   "count": 15,
   "items": [
     {
@@ -96,19 +96,28 @@
     {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.7.7](https://github.com/n8n-io/n8n/compare/n8n@3.7.6...n8n@3.7.7) (2026-12-30)\n\n\n### Bug Fixes\n\n* **editor:** Keep expressions when typing with an IME ([#48894](https://github.com/n8n-io/n8n/issues/48894)) ([5fc7125](https://github.com/n8n-io/n8n/commit/5fc7125be8a5ca70db2c0ddc057f7f39d8482184))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48987?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true",
+      "description": "## [3.7.8](https://github.com/n8n-io/n8n/compare/n8n@3.7.7...n8n@3.7.8) (2026-12-30)\n\n\n### Bug Fixes\n\n* **core:** Run Assistant agent tests when safe testing is off ([#49015](https://github.com/n8n-io/n8n/issues/49015)) ([5a24683](https://github.com/n8n-io/n8n/commit/5a24683165a1f09e4fa1a62808af92f711a2ca71))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/49016?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dial",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-30 16:29",
+      "published_at": "2026-12-30 22:05",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.7.7",
+      "name": "n8n-io/n8n n8n@3.7.8",
       "repo": "n8n-io/n8n",
-      "description": "## [3.7.7](https://github.com/n8n-io/n8n/compare/n8n@3.7.6...n8n@3.7.7) (2026-12-30)\n\n\n### Bug Fixes\n\n* **editor:** Keep expressions when typing with an IME ([#48894](https://github.com/n8n-io/n8n/issues/48894)) ([5fc7125](https://github.com/n8n-io/n8n/commit/5fc7125be8a5ca70db2c0ddc057f7f39d8482184))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48987?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.7",
-      "published_at": "2026-12-30 16:29",
-      "tag": "n8n@3.7.7",
+      "description": "## [3.7.8](https://github.com/n8n-io/n8n/compare/n8n@3.7.7...n8n@3.7.8) (2026-12-30)\n\n\n### Bug Fixes\n\n* **core:** Run Assistant agent tests when safe testing is off ([#49015](https://github.com/n8n-io/n8n/issues/49015)) ([5a24683](https://github.com/n8n-io/n8n/commit/5a24683165a1f09e4fa1a62808af92f711a2ca71))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/49016?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dial",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8",
+      "published_at": "2026-12-30 22:05",
+      "tag": "n8n@3.7.8",
+      "source": "release"
+    },
+    {
+      "name": "vercel/next.js v16.6.0-canary.41",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- perf(next): optimize HTML streaming pipeline, inline Flight escaper, and pipeToNodeResponse: #103969\n- perf(server): skip compression on static 304 responses and streamline router-server static dispatch: #104028\n- perf(client): lazy-load server-action-reducer on ACTION_SERVER_ACTION: #104008\n- perf(server): defer compression on small App Routes and optimize static App Route dispatch: #104015\n- perf(client): use named React imports in App Router client runtime: #104007\n\n### Mi",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41",
+      "published_at": "2026-12-31 07:42",
+      "tag": "v16.6.0-canary.41",
       "source": "release"
     },
     {
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
       "published_at": "2026-12-29 07:45",
       "tag": "v16.6.0-canary.39",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.38",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Warn in Turbopack when root app/not-found is defined without a root layout: #103886\n- fix(next-codemod): write Yarn resolutions to workspace root package.json: #103891\n- Set cwd and NODE_ENV and fall back safely when next upgrade loads next.config: #103888\n- fix(next-codemod): report clear error when react is aliased via npm:: #103890\n- fix(next-codemod): avoid false warning after ESLint flat-config migration: #103892\n- UTF-8 encode non-Latin-1 segments before btoa in segment",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38",
-      "published_at": "2026-12-28 07:53",
-      "tag": "v16.6.0-canary.38",
       "source": "release"
     }
   ]
