@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-30 12:20",
+  "updated": "2026-12-30 21:27",
   "count": 15,
   "items": [
     {
@@ -87,28 +87,28 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.21](https://github.com/n8n-io/n8n/compare/n8n@2.50.20...n8n@2.50.21) (2026-12-29)\n\n\n### Features\n\n* **core:** Let pruning remove workflow versions saved over MCP ([#48857](https://github.com/n8n-io/n8n/issues/48857)) ([182104f](https://github.com/n8n-io/n8n/commit/182104f6fbb8e895467273adfc5c2ef99cb2ae77))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48891?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-imag",
+      "description": "## [2.50.22](https://github.com/n8n-io/n8n/compare/n8n@2.50.21...n8n@2.50.22) (2026-12-30)\n\n\n### Bug Fixes\n\n* **core, editor:** Fix slow workflow lists that filter by trigger node type ([#48914](https://github.com/n8n-io/n8n/issues/48914)) ([4e405b0](https://github.com/n8n-io/n8n/commit/4e405b09e342ecd74e8b094dfb5dc25943437ee0))\n* **editor:** Keep expressions when typing with an IME ([#48895](https://github.com/n8n-io/n8n/issues/48895)) ([48cc127](https://github.com/n8n-io/n8n/commit/48cc127030e",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-29 16:19",
+      "published_at": "2026-12-30 16:18",
       "tag": "v2",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@2.50.21",
+      "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.21](https://github.com/n8n-io/n8n/compare/n8n@2.50.20...n8n@2.50.21) (2026-12-29)\n\n\n### Features\n\n* **core:** Let pruning remove workflow versions saved over MCP ([#48857](https://github.com/n8n-io/n8n/issues/48857)) ([182104f](https://github.com/n8n-io/n8n/commit/182104f6fbb8e895467273adfc5c2ef99cb2ae77))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48891?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-imag",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.21",
-      "published_at": "2026-12-29 16:19",
-      "tag": "n8n@2.50.21",
+      "description": "## [3.7.7](https://github.com/n8n-io/n8n/compare/n8n@3.7.6...n8n@3.7.7) (2026-12-30)\n\n\n### Bug Fixes\n\n* **editor:** Keep expressions when typing with an IME ([#48894](https://github.com/n8n-io/n8n/issues/48894)) ([5fc7125](https://github.com/n8n-io/n8n/commit/5fc7125be8a5ca70db2c0ddc057f7f39d8482184))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48987?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
+      "published_at": "2026-12-30 16:29",
+      "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@1.123.113",
+      "name": "n8n-io/n8n n8n@3.7.7",
       "repo": "n8n-io/n8n",
-      "description": "## [1.123.113](https://github.com/n8n-io/n8n/compare/n8n@1.123.112...n8n@1.123.113) (2026-12-29)\n\n\n### Bug Fixes\n\n* Bump axios, undici, vue-i18n, vite and other dependencies on 1.x ([#48026](https://github.com/n8n-io/n8n/issues/48026)) ([fa529d1](https://github.com/n8n-io/n8n/commit/fa529d1bfa95441388874255391508ae2dbb8a72))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48890?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" da",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.113",
-      "published_at": "2026-12-29 17:15",
-      "tag": "n8n@1.123.113",
+      "description": "## [3.7.7](https://github.com/n8n-io/n8n/compare/n8n@3.7.6...n8n@3.7.7) (2026-12-30)\n\n\n### Bug Fixes\n\n* **editor:** Keep expressions when typing with an IME ([#48894](https://github.com/n8n-io/n8n/issues/48894)) ([5fc7125](https://github.com/n8n-io/n8n/commit/5fc7125be8a5ca70db2c0ddc057f7f39d8482184))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/48987?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dialog=\"true",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.7",
+      "published_at": "2026-12-30 16:29",
+      "tag": "n8n@3.7.7",
       "source": "release"
     },
     {
