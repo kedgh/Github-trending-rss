@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-30 06:57",
+  "updated": "2026-12-30 12:20",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.40",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Run TypeScript 7's native compiler without its Node.js wrapper: #103975\n- perf(turbopack): resolve Next.js client code to next/dist/esm with CJS-compat bridges: #103972\n- Avoid running `tsc --showConfig` before type checking: #95754\n\n### Misc Changes\n\n- perf(polyfill-module): prune polyfills native in modern browser baseline: #103971\n\n### Credits \n\nHuge thanks to @lukesandberg and @timneutkens for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.40",
+      "published_at": "2026-12-30 07:44",
+      "tag": "v16.6.0-canary.40",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.39",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Allow ESM default re-exports in middleware/proxy export validation: #103882\n- fix(next-codemod): skip JS files in types-react-codemod and warn on client imports in proxy: #103893\n- Skip colocated test and mock files in Pages Router validator typegen: #103884\n- Do not inject strictNullChecks when tsconfig explicitly sets strict: false: #103885\n- test: fix remaining PR CI flaky tests: #103897\n- Allow supportsResponseStreaming and additional config options in ApiRouteConfig: #10",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.38",
       "published_at": "2026-12-28 07:53",
       "tag": "v16.6.0-canary.38",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.37",
-      "repo": "vercel/next.js",
-      "description": "### Misc Changes\n\n- docs: explain how the route announcer affects Playwright tests: #103915\n- docs: add missing imports to auth and webhook examples: #103909\n\n### Credits \n\nHuge thanks to @aurorascharff for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.37",
-      "published_at": "2026-12-27 07:44",
-      "tag": "v16.6.0-canary.37",
       "source": "release"
     }
   ]
