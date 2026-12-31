@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2026-12-31 12:31",
+  "updated": "2026-12-31 21:42",
   "count": 15,
   "items": [
     {
@@ -87,28 +87,28 @@
     {
       "name": "n8n-io/n8n v2",
       "repo": "n8n-io/n8n",
-      "description": "## [2.50.22](https://github.com/n8n-io/n8n/compare/n8n@2.50.21...n8n@2.50.22) (2026-12-30)\n\n\n### Bug Fixes\n\n* **core, editor:** Fix slow workflow lists that filter by trigger node type ([#48914](https://github.com/n8n-io/n8n/issues/48914)) ([4e405b0](https://github.com/n8n-io/n8n/commit/4e405b09e342ecd74e8b094dfb5dc25943437ee0))\n* **editor:** Keep expressions when typing with an IME ([#48895](https://github.com/n8n-io/n8n/issues/48895)) ([48cc127](https://github.com/n8n-io/n8n/commit/48cc127030e",
+      "description": "## [2.50.23](https://github.com/n8n-io/n8n/compare/n8n@2.50.22...n8n@2.50.23) (2026-12-31)\n\n\n### Bug Fixes\n\n* **API, core:** Handle executions whose stored data is missing ([#49030](https://github.com/n8n-io/n8n/issues/49030)) ([e11365c](https://github.com/n8n-io/n8n/commit/e11365c7681064c94b7fff66413e4257c9c6e155))\n* **core:** Limit error size in `job-finished` message in queue mode ([#49004](https://github.com/n8n-io/n8n/issues/49004)) ([1e5ca3d](https://github.com/n8n-io/n8n/commit/1e5ca3dfc3",
       "url": "https://github.com/n8n-io/n8n/releases/tag/v2",
-      "published_at": "2026-12-30 16:18",
+      "published_at": "2026-12-31 16:20",
       "tag": "v2",
       "source": "release"
     },
     {
       "name": "n8n-io/n8n stable",
       "repo": "n8n-io/n8n",
-      "description": "## [3.7.8](https://github.com/n8n-io/n8n/compare/n8n@3.7.7...n8n@3.7.8) (2026-12-30)\n\n\n### Bug Fixes\n\n* **core:** Run Assistant agent tests when safe testing is off ([#49015](https://github.com/n8n-io/n8n/issues/49015)) ([5a24683](https://github.com/n8n-io/n8n/commit/5a24683165a1f09e4fa1a62808af92f711a2ca71))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/49016?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dial",
+      "description": "## [3.7.9](https://github.com/n8n-io/n8n/compare/n8n@3.7.8...n8n@3.7.9) (2026-12-31)\n\n\n### Bug Fixes\n\n* **API, core:** Handle executions whose stored data is missing ([#49027](https://github.com/n8n-io/n8n/issues/49027)) ([a91de76](https://github.com/n8n-io/n8n/commit/a91de76adbed5764f362637bf32fcaf0d3df030e))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/49058?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dia",
       "url": "https://github.com/n8n-io/n8n/releases/tag/stable",
-      "published_at": "2026-12-30 22:05",
+      "published_at": "2026-12-31 16:22",
       "tag": "stable",
       "source": "release"
     },
     {
-      "name": "n8n-io/n8n n8n@3.7.8",
+      "name": "n8n-io/n8n n8n@3.7.9",
       "repo": "n8n-io/n8n",
-      "description": "## [3.7.8](https://github.com/n8n-io/n8n/compare/n8n@3.7.7...n8n@3.7.8) (2026-12-30)\n\n\n### Bug Fixes\n\n* **core:** Run Assistant agent tests when safe testing is off ([#49015](https://github.com/n8n-io/n8n/issues/49015)) ([5a24683](https://github.com/n8n-io/n8n/commit/5a24683165a1f09e4fa1a62808af92f711a2ca71))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/49016?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dial",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8",
-      "published_at": "2026-12-30 22:05",
-      "tag": "n8n@3.7.8",
+      "description": "## [3.7.9](https://github.com/n8n-io/n8n/compare/n8n@3.7.8...n8n@3.7.9) (2026-12-31)\n\n\n### Bug Fixes\n\n* **API, core:** Handle executions whose stored data is missing ([#49027](https://github.com/n8n-io/n8n/issues/49027)) ([a91de76](https://github.com/n8n-io/n8n/commit/a91de76adbed5764f362637bf32fcaf0d3df030e))\n\n<!-- This is an auto-generated description by cubic. -->\n<a href=\"https://cubic.dev/pr/n8n-io/n8n/pull/49058?utm_source=github\" target=\"_blank\" rel=\"noopener noreferrer\" data-no-image-dia",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.9",
+      "published_at": "2026-12-31 16:22",
+      "tag": "n8n@3.7.9",
       "source": "release"
     },
     {
