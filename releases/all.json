@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2027-01-01 06:59",
+  "updated": "2027-01-01 12:47",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.42",
+      "repo": "vercel/next.js",
+      "description": "### Core Changes\n\n- Fix webpack federation fixture with React 18: #103797\n- Fix classic Turbopack Module Federation compatibility: #103814\n\n### Misc Changes\n\n- turbo-persistence: fix misaligned thread-local LZ4 table on macOS: #104039\n- turbo-persistence: write the SST files of a commit in parallel: #104031\n\n### Credits \n\nHuge thanks to @sokra and @lukesandberg for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.42",
+      "published_at": "2027-01-01 07:44",
+      "tag": "v16.6.0-canary.42",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.41",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- perf(next): optimize HTML streaming pipeline, inline Flight escaper, and pipeToNodeResponse: #103969\n- perf(server): skip compression on static 304 responses and streamline router-server static dispatch: #104028\n- perf(client): lazy-load server-action-reducer on ACTION_SERVER_ACTION: #104008\n- perf(server): defer compression on small App Routes and optimize static App Route dispatch: #104015\n- perf(client): use named React imports in App Router client runtime: #104007\n\n### Mi",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.40",
       "published_at": "2026-12-30 07:44",
       "tag": "v16.6.0-canary.40",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.39",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Allow ESM default re-exports in middleware/proxy export validation: #103882\n- fix(next-codemod): skip JS files in types-react-codemod and warn on client imports in proxy: #103893\n- Skip colocated test and mock files in Pages Router validator typegen: #103884\n- Do not inject strictNullChecks when tsconfig explicitly sets strict: false: #103885\n- test: fix remaining PR CI flaky tests: #103897\n- Allow supportsResponseStreaming and additional config options in ApiRouteConfig: #10",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.39",
-      "published_at": "2026-12-29 07:45",
-      "tag": "v16.6.0-canary.39",
       "source": "release"
     }
   ]
