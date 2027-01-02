@@ -1,6 +1,6 @@
 {
   "title": "Releases",
-  "updated": "2027-01-02 07:02",
+  "updated": "2027-01-02 12:15",
   "count": 15,
   "items": [
     {
@@ -112,6 +112,15 @@
       "source": "release"
     },
     {
+      "name": "vercel/next.js v16.6.0-canary.43",
+      "repo": "vercel/next.js",
+      "description": "### Misc Changes\n\n- build(next-swc): deduplicate browserslist/wasmparser and size-optimize cold crates: #103932\n\n### Credits \n\nHuge thanks to @timneutkens for helping!",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.43",
+      "published_at": "2027-01-02 07:43",
+      "tag": "v16.6.0-canary.43",
+      "source": "release"
+    },
+    {
       "name": "vercel/next.js v16.6.0-canary.42",
       "repo": "vercel/next.js",
       "description": "### Core Changes\n\n- Fix webpack federation fixture with React 18: #103797\n- Fix classic Turbopack Module Federation compatibility: #103814\n\n### Misc Changes\n\n- turbo-persistence: fix misaligned thread-local LZ4 table on macOS: #104039\n- turbo-persistence: write the SST files of a commit in parallel: #104031\n\n### Credits \n\nHuge thanks to @sokra and @lukesandberg for helping!",
@@ -127,15 +136,6 @@
       "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.41",
       "published_at": "2026-12-31 07:42",
       "tag": "v16.6.0-canary.41",
-      "source": "release"
-    },
-    {
-      "name": "vercel/next.js v16.6.0-canary.40",
-      "repo": "vercel/next.js",
-      "description": "### Core Changes\n\n- Run TypeScript 7's native compiler without its Node.js wrapper: #103975\n- perf(turbopack): resolve Next.js client code to next/dist/esm with CJS-compat bridges: #103972\n- Avoid running `tsc --showConfig` before type checking: #95754\n\n### Misc Changes\n\n- perf(polyfill-module): prune polyfills native in modern browser baseline: #103971\n\n### Credits \n\nHuge thanks to @lukesandberg and @timneutkens for helping!",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.40",
-      "published_at": "2026-12-30 07:44",
-      "tag": "v16.6.0-canary.40",
       "source": "release"
     }
   ]
